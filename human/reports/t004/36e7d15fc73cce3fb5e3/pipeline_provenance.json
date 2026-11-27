@@ -1,0 +1,119 @@
+{
+  "mirror_pdf": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-report-v2\\output\\review-local\\t004_report.pdf",
+  "mirror_version_dir": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-report-v2\\output\\review-local\\t004\\36e7d15fc73cce3fb5e3",
+  "notebook_source_sha256": "2c397c9b8fa15da273f4fca0d1acc516eb37300411e0fb8f48f8b9caef9155cc",
+  "participant": "t004",
+  "pipeline_source_sha256": "2c8be5826c8d3ccb8c79b2131e19869b78e550f53a6703e88ab80d858a047da5",
+  "plan_sha256": "96c7cfd17faedc09ab9805075a0f3e408ae976c4cc5fb42a1d2ab2280a112c65",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "report_sha256": "20a416d096ebe12395195bf884df99ce8135d04cdd1f80515e3ee5194f78e616",
+  "schema": "cops-human-report-pipeline-run-v1",
+  "scientific_reuse": [
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\e8b0f75af42a5ecb5ec0",
+      "stage": "qc"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\6ec9c7991032d50027d6",
+      "stage": "timing"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\07e3ade51569d1043a2c",
+      "stage": "session_input"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\a37b6806a583ff04d053",
+      "stage": "qc"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\0e68c7a447a49e9a712d",
+      "stage": "timing"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\7c385fdd9748f4085006",
+      "stage": "session_input"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\e0363487d7c2876db597",
+      "stage": "qc"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\6ea57fb7f96b9e72f918",
+      "stage": "timing"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\ea1c70cd3fb1e31e9e7a",
+      "stage": "session_input"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\6e9297655f84d819fc3e",
+      "stage": "qc"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\79e6a2460d6cc52c1ad7",
+      "stage": "timing"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\352f9e63100c674bf3e0",
+      "stage": "session_input"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\dbd9f477e2832b6b1344",
+      "stage": "qc"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\fb6ffeee4b7de8ff6e09",
+      "stage": "timing"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\a91d86a7f931c5419059",
+      "stage": "session_input"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\pool\\99a81f57bba72c8ae127",
+      "stage": "pool"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\model_input\\1039f4737fbb664bb4b2",
+      "stage": "model_input"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f",
+      "stage": "fit"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\ccg\\f32a36110704f63ac7ca",
+      "stage": "ccg"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\figures\\8d3a7d56d3657e51af9c",
+      "stage": "figures"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\behavior\\62a8ae893390691ad52f",
+      "stage": "behavior"
+    }
+  ],
+  "stable_pdf": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-report-v2\\output\\review\\t004_report.pdf"
+}

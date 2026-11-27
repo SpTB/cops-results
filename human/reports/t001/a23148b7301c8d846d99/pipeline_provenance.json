@@ -1,0 +1,74 @@
+{
+  "mirror_pdf": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-standard-report\\output\\local-results\\t001_report.pdf",
+  "mirror_version_dir": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-standard-report\\output\\local-results\\t001\\a23148b7301c8d846d99",
+  "notebook_source_sha256": "2b849a3a77c662fe27b8a0d11a4efed794590eb848f9f7a3b0667f358b6a1905",
+  "participant": "t001",
+  "pipeline_source_sha256": "a24c1f5c5f6ef40abc83c60dd1df487cdd92eb2b27c72d1d8120e003917c6c8e",
+  "plan_sha256": "ace4cd84131486d74d6683923fd06fb1387e475344707ff23a683e96e5fbaa7b",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "report_sha256": "8f22aec26c24067fd2bdc2fa895652d780a20861b081c078354681b9aa3003f9",
+  "schema": "cops-human-report-pipeline-run-v1",
+  "scientific_reuse": [
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1532\\qc",
+      "stage": "qc"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1532\\timing",
+      "stage": "timing"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1532\\inputs",
+      "stage": "session_input"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1617\\qc",
+      "stage": "qc"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1617\\timing",
+      "stage": "timing"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1617\\inputs",
+      "stage": "session_input"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\pooled_source",
+      "stage": "pool"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\inputs",
+      "stage": "model_input"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\fit",
+      "stage": "fit"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\ccg",
+      "stage": "ccg"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\figures",
+      "stage": "figures"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-standard-report\\cache\\behavior\\ff071609a15fcc1e8c73",
+      "stage": "behavior"
+    }
+  ],
+  "stable_pdf": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-standard-report\\output\\reports\\t001_report.pdf"
+}

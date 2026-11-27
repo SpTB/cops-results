@@ -1,0 +1,181 @@
+{
+  "schema": "cops-standard-human-report-generation-v1",
+  "participant": "t001",
+  "analysis_date": "2026-11-27",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "sources": [
+    {
+      "path": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-standard-report\\cops-analysis\\human\\build_standard_human_report.py",
+      "sha256": "f6cde89bd187484e5bbf95c3be9c8608078239b07480614bec96a10a8c7d4bf4"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-standard-report\\cops-analysis\\human\\render_human_qc_pdf.py",
+      "sha256": "1a935883347bee2aa3a9a42d5d12da2e9c1efdb1dea86d8bb05a1ae94be66fe7"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-standard-report\\cops-analysis\\human\\standard_report_data.py",
+      "sha256": "bade54c1a272a0b695b24d049ed0ff72621790988496dc02419e402ec7a1a8f8"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-standard-report\\cops-analysis\\human\\standard_report_behavior.py",
+      "sha256": "828a3889dbfe54d30baa5d25e71ed22e4319784d9870d9e28d40ea476fc6c0b9"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-standard-report\\cops-analysis\\human\\build_human_sm3_plots.py",
+      "sha256": "70569af0021d32d0a9d57fb12b2434a96e0637e9464da5a7572e9a36f213869e"
+    }
+  ],
+  "bundle_sha256": "58047a4ed0c6e162b3a72c810aa2489bf52b28232bcdc000f582f4079f8a1432",
+  "reused_sm3_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\fit",
+  "scientific_stage_reuse": [
+    {
+      "stage": "qc",
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1532\\qc"
+    },
+    {
+      "stage": "timing",
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1532\\timing"
+    },
+    {
+      "stage": "session_input",
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1532\\inputs"
+    },
+    {
+      "stage": "qc",
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1617\\qc"
+    },
+    {
+      "stage": "timing",
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1617\\timing"
+    },
+    {
+      "stage": "session_input",
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1617\\inputs"
+    },
+    {
+      "stage": "pool",
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\pooled_source"
+    },
+    {
+      "stage": "model_input",
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\inputs"
+    },
+    {
+      "stage": "fit",
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\fit"
+    },
+    {
+      "stage": "ccg",
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\ccg"
+    },
+    {
+      "stage": "figures",
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\figures"
+    },
+    {
+      "stage": "behavior",
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-standard-report\\cache\\behavior\\ff071609a15fcc1e8c73"
+    }
+  ],
+  "rendered": true,
+  "planned_page_count": 12,
+  "inputs": [
+    {
+      "path": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-standard-report\\cops-analysis\\human\\standard_report_data.py",
+      "sha256": "bade54c1a272a0b695b24d049ed0ff72621790988496dc02419e402ec7a1a8f8",
+      "bytes": 53614
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1532\\qc\\session_qc.json",
+      "sha256": "02bb0bb7e221d680aabf3c568380ec736b16ed55e31d89f337b0d5f23569c9aa",
+      "bytes": 10178
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1532\\qc\\trials.csv",
+      "sha256": "73eeae3d506c2bccbb93020612d82eafd8795298e24496485111809b3c8a517e",
+      "bytes": 11429
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1532\\qc\\calibration_validation.csv",
+      "sha256": "c986bcef0727e18a2b0777675c4c7e4c5336f99f416905f81371a16d990dec8f",
+      "bytes": 15719
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1617\\qc\\session_qc.json",
+      "sha256": "d28a2b9e87f89824e59d4d15e7a3aed6b84c435dab89bb5c67ed8dd780dba9a3",
+      "bytes": 9349
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1617\\qc\\trials.csv",
+      "sha256": "1f298e6e21b6bec094e67a4fa8aab64986000004767087a4d971868b6c603602",
+      "bytes": 14135
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-24_pilot_analysis\\session_1617\\qc\\calibration_validation.csv",
+      "sha256": "e2176cf5f6da03b8a3cc48f4d8c37454cc89686b3d092e7290149622256a7d33",
+      "bytes": 7897
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t001\\t01_15.31.EyeCal.mat",
+      "sha256": "c55930e27abcdf1f38dde310ddb1260ea8fea36be383faeb64e50bce6e8c5ada",
+      "bytes": 547112
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t001\\t01_15.45.EyeCal.mat",
+      "sha256": "00c9cc113ef080e4924ead68094858526b976310e079abdcdccebe0595fa6bef",
+      "bytes": 603479
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t001\\t001_16.16.EyeCal.mat",
+      "sha256": "ea3f2f8b03c00953efa11c0434d507e86b31d033373b016d0f7458284d9adae9",
+      "bytes": 613123
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\fit\\fit_config.json",
+      "sha256": "5a8551f56aaddc08e18628d1e7c2556ff9d1a537d8ab2b4eaa4a6bbbc39e51b1",
+      "bytes": 2624
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\fit\\sm3_model.joblib",
+      "sha256": "e82ec7ad1d969232114a486e1044ab9cd6d034e2811cb51cf0086c49bf7e1bd6",
+      "bytes": 8213097
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\fit\\folds.csv",
+      "sha256": "4e215e3b01e63cb8b9db40123e97dacd6b0fe5557bec213583bcce271a343d7c",
+      "bytes": 2241
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\ccg\\sm3_ccg_summary.json",
+      "sha256": "b5768b4785b6a65221695d090e07fd8e03f139fbb4c39074b31ca6eaa7488b4c",
+      "bytes": 11121
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\figures\\sm3_ccg_bootstrap.csv",
+      "sha256": "1207bc1aa6d16cbb1be85d62ef4ee8d4713c7a54f26204ac6b1bd82748caab22",
+      "bytes": 93552
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\figures\\sm3_plot_summary.json",
+      "sha256": "ee23bc2ea8c4e75948c0220e2e828973375ec5f58e3b2c711fe64f6bb8a716d1",
+      "bytes": 27846
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\t001\\2026-11-27_pooled_sm3\\ccg\\condition_groups.csv",
+      "sha256": "6b7d26114df58b10df6066a0e624c083d01ff7e4eea2e25e7401b3b58e8cc6bc",
+      "bytes": 311
+    }
+  ]
+}

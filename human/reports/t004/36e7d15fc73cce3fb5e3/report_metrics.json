@@ -1,0 +1,2910 @@
+{
+  "schema": "cops-standard-human-report-metrics-v1",
+  "participant": "t004",
+  "page_titles": [
+    "t004 | Session quality report",
+    "Clocks and recording quality",
+    "SM3 fit: data, cross-validation and convergence",
+    "SM3 final all-trial parameters and interpretation",
+    "SM3 held-out tracking and nontracking time",
+    "SM3 held-out switching and observed bouts",
+    "SM3-based CCG across target visibility",
+    "Illustrative native gaze",
+    "Choosing the target closer to reward",
+    "Tracking-state gaze bias by visibility and coherence",
+    "Calibration epoch 1: t004_12.42.EyeCal.mat",
+    "Calibration epoch 2: t004_15.02.EyeCal.mat",
+    "Calibration epoch 3: t004_15.50.EyeCal.mat",
+    "Calibration epoch 4: t004_16.21.EyeCal.mat",
+    "Calibration epoch 5: t004_17.25.EyeCal.mat",
+    "Methods and reproducibility"
+  ],
+  "page_count_planned": 16,
+  "quality_and_model": {
+    "participant": "t004",
+    "nSessions": 1,
+    "nRecordings": 6,
+    "nContributingRecordings": 5,
+    "selectionSummary": {
+      "aborted_or_unscored_main": 6,
+      "completed_main_attempts": 47,
+      "main_attempts": 53,
+      "one_target_main": 4,
+      "sm3_eligible_trials": 43,
+      "unsupported_target_main": 4
+    },
+    "sessionDates": [
+      "2026-11-25"
+    ],
+    "recordingDates": [
+      "2026-11-25",
+      "2026-11-25",
+      "2026-11-25",
+      "2026-11-25",
+      "2026-11-25"
+    ],
+    "nSavedTrials": 59,
+    "nSavedTrialsScope": "All inventoried recordings, including zero-eligible recordings",
+    "phaseCounts": {
+      "main": 53,
+      "pre": 6
+    },
+    "nContributingSavedTrials": 57,
+    "contributingPhaseCounts": {
+      "main": 52,
+      "pre": 5
+    },
+    "foldPolicy": "condition_balanced",
+    "foldPolicyNote": "Condition-stratified whole trials; a recording/condition cell has fewer than two trials or only one recording is selected",
+    "nMainTrials": 43,
+    "nNativeMainSamples": 416536,
+    "weightedFiniteNativeFraction": 0.997503217008854,
+    "conditionCounts": [
+      {
+        "background": 1,
+        "visibility": 0.6,
+        "nTrialsRequested": 3,
+        "groupIndex": 1
+      },
+      {
+        "background": 1,
+        "visibility": 0.7,
+        "nTrialsRequested": 11,
+        "groupIndex": 2
+      },
+      {
+        "background": 1,
+        "visibility": 0.8,
+        "nTrialsRequested": 8,
+        "groupIndex": 3
+      },
+      {
+        "background": 1,
+        "visibility": 0.9,
+        "nTrialsRequested": 4,
+        "groupIndex": 4
+      },
+      {
+        "background": 1,
+        "visibility": 1.0,
+        "nTrialsRequested": 10,
+        "groupIndex": 5
+      },
+      {
+        "background": -1,
+        "visibility": 1.0,
+        "nTrialsRequested": 7,
+        "groupIndex": 6
+      }
+    ],
+    "nRecordingSpecificRewardBlocks": 5,
+    "rewardCentersPx": [
+      {
+        "rewardCenterDisplayXpx": 788.0,
+        "rewardCenterDisplayYpx": 633.0
+      },
+      {
+        "rewardCenterDisplayXpx": 1018.0,
+        "rewardCenterDisplayYpx": 626.0
+      },
+      {
+        "rewardCenterDisplayXpx": 980.0,
+        "rewardCenterDisplayYpx": 539.0
+      },
+      {
+        "rewardCenterDisplayXpx": 1268.0,
+        "rewardCenterDisplayYpx": 410.0
+      }
+    ],
+    "storedQcRewardCentersPx": [
+      {
+        "rewardCenterXpx": 368,
+        "rewardCenterYpx": 633
+      },
+      {
+        "rewardCenterXpx": 598,
+        "rewardCenterYpx": 626
+      },
+      {
+        "rewardCenterXpx": 560,
+        "rewardCenterYpx": 539
+      },
+      {
+        "rewardCenterXpx": 848,
+        "rewardCenterYpx": 410
+      }
+    ],
+    "rewardCenterSource": "Frozen model input trialMeta.rewardCenterPx from getGaussianCenterPx; absolute display pixels.",
+    "calibrationEpochs": [
+      {
+        "epochId": 1,
+        "calibrationSavedAtPTB": 1795628568.5098238,
+        "calibrationFile": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_12.42.EyeCal\\t004_12.42.EyeCal.mat",
+        "sourceSha256": "31710f645badef291c09aa8c2a4f007bc7f2379c30182f77e7fd9017d90fbc0f",
+        "rawSourceSha256": "75aa80c972a36a5536cebb16145dfc6997e50bdf8e3372e44ebc55b7873a9481",
+        "firstOriginalTrialIndex": 2,
+        "lastOriginalTrialIndex": 9,
+        "originalTrialIndices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "nMainTrials": 8,
+        "validationPresentations": 50,
+        "medianRightRadialErrorDeg": 0.8274240004333697,
+        "medianLeftRadialErrorDeg": 0.8638363410879352,
+        "maxRightRadialErrorDeg": 1.8016887897580725,
+        "maxLeftRadialErrorDeg": 1.6967411834529103,
+        "sourceEpochId": 1,
+        "sessionIndex": 1,
+        "sessionId": "2026-11-25_1243",
+        "globalTrialIndices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "epochId": 2,
+        "calibrationSavedAtPTB": 1795636966.672989,
+        "calibrationFile": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.02.EyeCal\\t004_15.02.EyeCal.mat",
+        "sourceSha256": "50b35339a9ad250291dd8c2e301c9f9c133c6efe9f9888c7a4010784a8ab86e7",
+        "rawSourceSha256": "9779409a62bb24779e75a16900c05e304f4f2cc73fb4797d8b0ee8deee1a2f92",
+        "firstOriginalTrialIndex": 2,
+        "lastOriginalTrialIndex": 14,
+        "originalTrialIndices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14
+        ],
+        "nMainTrials": 12,
+        "validationPresentations": 50,
+        "medianRightRadialErrorDeg": 0.5611740478120609,
+        "medianLeftRadialErrorDeg": 1.0770309959156015,
+        "maxRightRadialErrorDeg": 2.525260059172926,
+        "maxLeftRadialErrorDeg": 2.613079060148812,
+        "sourceEpochId": 1,
+        "sessionIndex": 2,
+        "sessionId": "2026-11-25_1503",
+        "globalTrialIndices": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ]
+      },
+      {
+        "epochId": 3,
+        "calibrationSavedAtPTB": 1795639802.0535705,
+        "calibrationFile": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.50.EyeCal\\t004_15.50.EyeCal.mat",
+        "sourceSha256": "92e49cb7925929b6f0a6f5be933b9aadaff31d3327c74759c39133ff00bd2781",
+        "rawSourceSha256": "3a7f328191180ff63bd1ba3fa66c95d730b11fe41a63b41a3bcb2440d36f7cc6",
+        "firstOriginalTrialIndex": 2,
+        "lastOriginalTrialIndex": 9,
+        "originalTrialIndices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "nMainTrials": 8,
+        "validationPresentations": 50,
+        "medianRightRadialErrorDeg": 0.6846581317828742,
+        "medianLeftRadialErrorDeg": 0.8545254184437182,
+        "maxRightRadialErrorDeg": 2.018873309438115,
+        "maxLeftRadialErrorDeg": 2.4915440331252805,
+        "sourceEpochId": 1,
+        "sessionIndex": 3,
+        "sessionId": "2026-11-25_1550",
+        "globalTrialIndices": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ]
+      },
+      {
+        "epochId": 4,
+        "calibrationSavedAtPTB": 1795641718.0598123,
+        "calibrationFile": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_16.21.EyeCal\\t004_16.21.EyeCal.mat",
+        "sourceSha256": "b8398b818cfc8e78f548fa3be5be42a3415d756ab9d23648571792bea8ba13b8",
+        "rawSourceSha256": "8cac08ea75aefbed4854df45e686cd70baa56a0a41af978c047abc6cfbc05563",
+        "firstOriginalTrialIndex": 2,
+        "lastOriginalTrialIndex": 8,
+        "originalTrialIndices": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        "nMainTrials": 6,
+        "validationPresentations": 50,
+        "medianRightRadialErrorDeg": 1.0730639016620707,
+        "medianLeftRadialErrorDeg": 0.5878078034785046,
+        "maxRightRadialErrorDeg": 1.744540922440928,
+        "maxLeftRadialErrorDeg": 1.4826093398764997,
+        "sourceEpochId": 1,
+        "sessionIndex": 4,
+        "sessionId": "2026-11-25_1622",
+        "globalTrialIndices": [
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      },
+      {
+        "epochId": 5,
+        "calibrationSavedAtPTB": 1795645559.5588107,
+        "calibrationFile": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_17.25.EyeCal\\t004_17.25.EyeCal.mat",
+        "sourceSha256": "fed96ef46cdd6b0f474cbd3d932307e2693569fadb36f480d65762308d2c271d",
+        "rawSourceSha256": "e5bbb85b5b4300c298f524678b1f361ee3d51f6eb52334d62f533cab2783bc20",
+        "firstOriginalTrialIndex": 2,
+        "lastOriginalTrialIndex": 10,
+        "originalTrialIndices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "nMainTrials": 9,
+        "validationPresentations": 50,
+        "medianRightRadialErrorDeg": 1.0669260307326571,
+        "medianLeftRadialErrorDeg": 0.68643685417074,
+        "maxRightRadialErrorDeg": 2.1844620435674393,
+        "maxLeftRadialErrorDeg": 1.9047415633497458,
+        "sourceEpochId": 1,
+        "sessionIndex": 5,
+        "sessionId": "2026-11-25_1726",
+        "globalTrialIndices": [
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43
+        ]
+      }
+    ],
+    "timing": {
+      "sources": [
+        {
+          "sessionId": "2026-11-25_1243",
+          "nActiveIntervals": 15657,
+          "nLateIntervals": 1404,
+          "missedRefreshSlots": 1595,
+          "summaryPath": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\6ec9c7991032d50027d6\\timing_summary.json",
+          "maximumPositiveScheduleDriftMs": 575.0108083089193,
+          "maximumFinalScheduleDriftMs": 16.80070559183733
+        },
+        {
+          "sessionId": "2026-11-25_1503",
+          "nActiveIntervals": 25836,
+          "nLateIntervals": 39,
+          "missedRefreshSlots": 39,
+          "summaryPath": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\0e68c7a447a49e9a712d\\timing_summary.json",
+          "maximumPositiveScheduleDriftMs": 16.73130989074778,
+          "maximumFinalScheduleDriftMs": 8.47393671671526
+        },
+        {
+          "sessionId": "2026-11-25_1550",
+          "nActiveIntervals": 15518,
+          "nLateIntervals": 1623,
+          "missedRefreshSlots": 1732,
+          "summaryPath": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\6ea57fb7f96b9e72f918\\timing_summary.json",
+          "maximumPositiveScheduleDriftMs": 41.754770278931375,
+          "maximumFinalScheduleDriftMs": 8.454386393228932
+        },
+        {
+          "sessionId": "2026-11-25_1622",
+          "nActiveIntervals": 12911,
+          "nLateIntervals": 26,
+          "missedRefreshSlots": 26,
+          "summaryPath": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\79e6a2460d6cc52c1ad7\\timing_summary.json",
+          "maximumPositiveScheduleDriftMs": 16.739447911580996,
+          "maximumFinalScheduleDriftMs": 0.140968958536547
+        },
+        {
+          "sessionId": "2026-11-25_1726",
+          "nActiveIntervals": 19353,
+          "nLateIntervals": 51,
+          "missedRefreshSlots": 52,
+          "summaryPath": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\fb6ffeee4b7de8ff6e09\\timing_summary.json",
+          "maximumPositiveScheduleDriftMs": 16.76594416300503,
+          "maximumFinalScheduleDriftMs": 8.45748583475725
+        }
+      ],
+      "nSourcesSupplied": 5,
+      "nSourcesExpected": 5,
+      "allSourcesSupplied": true,
+      "nActiveIntervals": 89275,
+      "nLateIntervals": 3143,
+      "medianActiveIntervalMs": 8.3334445953369,
+      "nInteriorTargetIntervals": 23134,
+      "medianInteriorTargetIntervalMs": 33.333539962768555,
+      "medianFinalScheduleDriftMs": 0.1342932383217032,
+      "maximumPositiveScheduleDriftMs": 575.0108083089193
+    },
+    "fit": {
+      "schema": "human-standard-fit-audit-v1",
+      "config": {
+        "background_noise_gt": null,
+        "base_defaults": {
+          "beta_velocity_bounds": [
+            0.0,
+            3.0
+          ],
+          "initial_sensory_sd": 0.001,
+          "p_switch_bounds": [
+            0.0001,
+            0.5
+          ],
+          "sensorimotor_latency_bounds_ms": [
+            60.0,
+            200.0
+          ],
+          "sensory_sd_bounds": [
+            0.001,
+            30.0
+          ],
+          "sigma_bounds": [
+            0.001,
+            15.0
+          ]
+        },
+        "block_cycles": 128,
+        "block_tol": 1e-06,
+        "engine": "Existing tid.py CPU/Numba + SciPy L-BFGS-B; no JAX/GPU",
+        "folds_sha256": "7f6f266e1e884d52f1e201e0723558ced3fa429e7264f58d411ce163d4d6ca3c",
+        "heldout_cell_policy": "Zero test trials in a condition/fold are allowed; every training condition and overall test fold remains nonempty",
+        "input_export_sha256": "28276a60122c7bd171e18ce24c48580becb8337d7b9eb699ef5b94822eebf7b6",
+        "maxiter": 160,
+        "n_folds": 5,
+        "n_trials": 43,
+        "numba_available": true,
+        "platform": "Windows-10-10.0.26100-SP0",
+        "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+        "raw_source_sha256": "2d9505ae3162449812d7fa378b23b2cf784be4074403bd49f8d5e2e7e99c5708",
+        "schema": "human-direct-sm3-cv-v1",
+        "scientific_note": "All-2T joint sensory/motor/latency pilot fit without one-target calibration. Condition speed/process-Q scaling uses only known target motion across the export.",
+        "seed": 20261124,
+        "sm3_defaults": {
+          "difficulty_slope_bounds": [
+            0.0,
+            3.0
+          ],
+          "exclusion_radius": 4.0,
+          "hazard_rate_bounds": [
+            0.001,
+            20.0
+          ],
+          "initial_acquisition_rate": 2.0,
+          "initial_loss_rate": 0.1,
+          "initial_tracking_probability": 0.99,
+          "integration_step": 0.2,
+          "near_target_floor": 0.01,
+          "transition_width": 0.5
+        },
+        "source_hashes": {
+          "human\\fit_human_sm3.py": "6eaa56ae33ce84db9a457e8efd357a97eb95f95b141bb3347d194e480994a446",
+          "human\\sm3_full_fit.py": "d46aa2f4b57a29e65395d35014e097f7e14e506bae6d39738faf3eda8a25d3bc",
+          "lqg-main\\notebooks\\cops_eye.py": "52271416d3e2f7103073bcb63124a474d9d19f75f3a96d6d9d9b8ea4b92768c1",
+          "lqg-main\\notebooks\\sm.py": "e803b8cb3cdfb3d011740cb42c154d27958cdbfb937439b0ef376cfcfe84c23b",
+          "lqg-main\\notebooks\\tid.py": "3c5563cd4517a57359f807115f341887d4598e062437293b104d4dedd901a219"
+        },
+        "sparse_heldout_condition_cells": true,
+        "starts": [
+          {
+            "initial_sensorimotor_latency_ms": 130.0,
+            "start_beta_velocity": 0.15,
+            "start_sensory_sd": 1.0,
+            "start_sigma": 2.5
+          },
+          {
+            "initial_sensorimotor_latency_ms": 90.0,
+            "start_beta_velocity": 0.05,
+            "start_sensory_sd": 0.5,
+            "start_sigma": 1.0
+          },
+          {
+            "initial_sensorimotor_latency_ms": 180.0,
+            "start_beta_velocity": 0.4,
+            "start_sensory_sd": 2.0,
+            "start_sigma": 5.0
+          }
+        ],
+        "versions": {
+          "joblib": "1.5.3",
+          "numba": "0.66.0",
+          "numpy": "2.4.6",
+          "scipy": "1.17.1"
+        }
+      },
+      "cvMetrics": {
+        "n_observations": 23141,
+        "nll_per_observation": 3.399878228240304,
+        "mean_p_nontracking": 0.10795421490211962
+      },
+      "nTrials": 43,
+      "trialIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "nSteps": 23220,
+      "nScoredSteps": 23141,
+      "nMaskedSteps": 79,
+      "selectedFolds": [
+        {
+          "fold": 1,
+          "nTrainTrials": 34,
+          "nTestTrials": 9,
+          "nTestObservations": 4858,
+          "heldOutNll": 3.2493799545408484,
+          "selectedStart": 2,
+          "cycles": 32,
+          "latencyMs": 200.0,
+          "betaVelocity": 0.5056295529593866,
+          "sigmaMotorDeg": 0.3864292736447582,
+          "theta": [
+            0.4999804729044402,
+            0.1194164906239449,
+            0.6066706804071608,
+            -1.8480352142813172,
+            0.0,
+            0.42054602433913146
+          ]
+        },
+        {
+          "fold": 2,
+          "nTrainTrials": 35,
+          "nTestTrials": 8,
+          "nTestObservations": 4315,
+          "heldOutNll": 3.2221521516407052,
+          "selectedStart": 2,
+          "cycles": 29,
+          "latencyMs": 200.0,
+          "betaVelocity": 0.4263696555314779,
+          "sigmaMotorDeg": 0.37398030634579915,
+          "theta": [
+            0.5450351245613793,
+            0.05057102795583932,
+            0.6552644861278957,
+            -1.8821540126472036,
+            0.0,
+            0.29862616188611274
+          ]
+        },
+        {
+          "fold": 3,
+          "nTrainTrials": 35,
+          "nTestTrials": 8,
+          "nTestObservations": 4307,
+          "heldOutNll": 3.413884105206005,
+          "selectedStart": 2,
+          "cycles": 27,
+          "latencyMs": 200.0,
+          "betaVelocity": 0.4391879290943247,
+          "sigmaMotorDeg": 0.3563183065767774,
+          "theta": [
+            0.8026610264935562,
+            0.10874636812435741,
+            0.5922401745646518,
+            -1.9353657712902654,
+            0.0,
+            0.4322939069271959
+          ]
+        },
+        {
+          "fold": 4,
+          "nTrainTrials": 34,
+          "nTestTrials": 9,
+          "nTestObservations": 4807,
+          "heldOutNll": 3.6357837864736813,
+          "selectedStart": 1,
+          "cycles": 27,
+          "latencyMs": 200.0,
+          "betaVelocity": 0.8207016702931266,
+          "sigmaMotorDeg": 0.358932094530318,
+          "theta": [
+            0.6614997258028424,
+            0.05581766836255176,
+            0.6562649597430653,
+            -1.9801966086186784,
+            0.0,
+            0.3562150790644631
+          ]
+        },
+        {
+          "fold": 5,
+          "nTrainTrials": 34,
+          "nTestTrials": 9,
+          "nTestObservations": 4854,
+          "heldOutNll": 3.462442567679964,
+          "selectedStart": 3,
+          "cycles": 45,
+          "latencyMs": 200.0,
+          "betaVelocity": 0.5888864177935821,
+          "sigmaMotorDeg": 0.36745842361234726,
+          "theta": [
+            0.4746795555071624,
+            0.057756298145049054,
+            0.6846453273820847,
+            -1.97958544796912,
+            0.0,
+            0.33031261444801957
+          ]
+        }
+      ],
+      "allStarts": [
+        {
+          "start": 1,
+          "sha256": "dd86e8a4f019bc59a0012f17ee14d6f35c31dbbca39a7e5dea7ac5e0c2a926f5",
+          "folds": [
+            {
+              "fold": 1,
+              "cycles": 30,
+              "trainObjective": 3.4141660684865602,
+              "lastImprovement": 3.1234355479803355e-06,
+              "stoppingThreshold": 3.414169191922108e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 2,
+              "cycles": 39,
+              "trainObjective": 3.413729701159161,
+              "lastImprovement": 3.3809059685196985e-06,
+              "stoppingThreshold": 3.413733082065129e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 3,
+              "cycles": 38,
+              "trainObjective": 3.370932323805991,
+              "lastImprovement": 3.3323949280017473e-06,
+              "stoppingThreshold": 3.370935656200919e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 4,
+              "cycles": 27,
+              "trainObjective": 3.3130708851699544,
+              "lastImprovement": 3.101217707968118e-06,
+              "stoppingThreshold": 3.3130739863876624e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 5,
+              "cycles": 26,
+              "trainObjective": 3.3578141319035684,
+              "lastImprovement": 2.905014836240838e-06,
+              "stoppingThreshold": 3.3578170369184046e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            }
+          ],
+          "heldOutNll": 3.399897748192214,
+          "filteredMapAgreementWithSelected": 0.9996542932457543
+        },
+        {
+          "start": 2,
+          "sha256": "8e15a432fb151ab0b8dd81918767f57f2bdd5a4db59eaa4bb50304998cac6219",
+          "folds": [
+            {
+              "fold": 1,
+              "cycles": 32,
+              "trainObjective": 3.4141651139773947,
+              "lastImprovement": 2.999604055364813e-06,
+              "stoppingThreshold": 3.41416811358145e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 2,
+              "cycles": 29,
+              "trainObjective": 3.4136996009409017,
+              "lastImprovement": 3.1715506940699356e-06,
+              "stoppingThreshold": 3.413702772491596e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 3,
+              "cycles": 27,
+              "trainObjective": 3.370913865187205,
+              "lastImprovement": 2.576359979578058e-06,
+              "stoppingThreshold": 3.370916441547184e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 4,
+              "cycles": 47,
+              "trainObjective": 3.3130743541944447,
+              "lastImprovement": 3.161178541155607e-06,
+              "stoppingThreshold": 3.313077515372986e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 5,
+              "cycles": 26,
+              "trainObjective": 3.357817084974777,
+              "lastImprovement": 2.941690848690115e-06,
+              "stoppingThreshold": 3.3578200266656255e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            }
+          ],
+          "heldOutNll": 3.3992897090386296,
+          "filteredMapAgreementWithSelected": 0.9997407199343157
+        },
+        {
+          "start": 3,
+          "sha256": "ca4862490869ee9ef7e34b786cafede27a68dcd47f6b1a8e9af9762ce34ee460",
+          "folds": [
+            {
+              "fold": 1,
+              "cycles": 56,
+              "trainObjective": 3.4141708776952497,
+              "lastImprovement": 3.2581686331134563e-06,
+              "stoppingThreshold": 3.4141741358638827e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 2,
+              "cycles": 73,
+              "trainObjective": 3.413729991688032,
+              "lastImprovement": 3.233470791119686e-06,
+              "stoppingThreshold": 3.413733225158823e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 3,
+              "cycles": 58,
+              "trainObjective": 3.370935268920582,
+              "lastImprovement": 3.3500011209497416e-06,
+              "stoppingThreshold": 3.370938618921703e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 4,
+              "cycles": 54,
+              "trainObjective": 3.313168038472165,
+              "lastImprovement": 3.1164956131313204e-06,
+              "stoppingThreshold": 3.313171154967778e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 5,
+              "cycles": 45,
+              "trainObjective": 3.3578134096523473,
+              "lastImprovement": 2.6155264625238317e-06,
+              "stoppingThreshold": 3.3578160251788098e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            }
+          ],
+          "heldOutNll": 3.4016252232430464,
+          "filteredMapAgreementWithSelected": 0.9983578929173329
+        }
+      ],
+      "conditionPerformance": [
+        {
+          "background": -1.0,
+          "visibility": 1.0,
+          "nObservations": 3771,
+          "heldOutNll": 2.1066700384635006
+        },
+        {
+          "background": 1.0,
+          "visibility": 0.6,
+          "nObservations": 1613,
+          "heldOutNll": 4.906410300216748
+        },
+        {
+          "background": 1.0,
+          "visibility": 0.7,
+          "nObservations": 5898,
+          "heldOutNll": 4.144543024983567
+        },
+        {
+          "background": 1.0,
+          "visibility": 0.8,
+          "nObservations": 4318,
+          "heldOutNll": 3.670229982564075
+        },
+        {
+          "background": 1.0,
+          "visibility": 0.9,
+          "nObservations": 2160,
+          "heldOutNll": 3.093470567142596
+        },
+        {
+          "background": 1.0,
+          "visibility": 1.0,
+          "nObservations": 5381,
+          "heldOutNll": 2.9444016538414135
+        }
+      ],
+      "parameterBoundHits": [
+        {
+          "fold": 1,
+          "condition": 1,
+          "parameter": "p_switch",
+          "bound": "lower",
+          "value": 0.0001
+        },
+        {
+          "fold": 1,
+          "condition": 1,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 1,
+          "condition": 2,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 1,
+          "condition": 3,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 1,
+          "condition": 4,
+          "parameter": "p_switch",
+          "bound": "lower",
+          "value": 0.0001
+        },
+        {
+          "fold": 1,
+          "condition": 4,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 1,
+          "condition": 5,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 1,
+          "condition": 6,
+          "parameter": "sensory_sd_zero_speed",
+          "bound": "upper",
+          "value": 30.000000000000004
+        },
+        {
+          "fold": 1,
+          "condition": 6,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 2,
+          "condition": 1,
+          "parameter": "p_switch",
+          "bound": "lower",
+          "value": 0.0001
+        },
+        {
+          "fold": 2,
+          "condition": 1,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 2,
+          "condition": 2,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 2,
+          "condition": 3,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 2,
+          "condition": 4,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 2,
+          "condition": 5,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 2,
+          "condition": 6,
+          "parameter": "sensory_sd_zero_speed",
+          "bound": "upper",
+          "value": 30.000000000000004
+        },
+        {
+          "fold": 2,
+          "condition": 6,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 3,
+          "condition": 1,
+          "parameter": "p_switch",
+          "bound": "lower",
+          "value": 0.0001
+        },
+        {
+          "fold": 3,
+          "condition": 1,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 3,
+          "condition": 2,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 3,
+          "condition": 3,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 3,
+          "condition": 4,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 3,
+          "condition": 5,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 3,
+          "condition": 6,
+          "parameter": "sensory_sd_zero_speed",
+          "bound": "upper",
+          "value": 30.000000000000004
+        },
+        {
+          "fold": 3,
+          "condition": 6,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 4,
+          "condition": 1,
+          "parameter": "p_switch",
+          "bound": "lower",
+          "value": 0.0001
+        },
+        {
+          "fold": 4,
+          "condition": 1,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 4,
+          "condition": 2,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 4,
+          "condition": 3,
+          "parameter": "p_switch",
+          "bound": "lower",
+          "value": 0.0001
+        },
+        {
+          "fold": 4,
+          "condition": 3,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 4,
+          "condition": 4,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 4,
+          "condition": 5,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 4,
+          "condition": 6,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 5,
+          "condition": 1,
+          "parameter": "p_switch",
+          "bound": "lower",
+          "value": 0.0001
+        },
+        {
+          "fold": 5,
+          "condition": 1,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 5,
+          "condition": 2,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 5,
+          "condition": 3,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 5,
+          "condition": 4,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 5,
+          "condition": 5,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 5,
+          "condition": 6,
+          "parameter": "sensory_sd_zero_speed",
+          "bound": "upper",
+          "value": 30.000000000000004
+        },
+        {
+          "fold": 5,
+          "condition": 6,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        }
+      ],
+      "hazardThetaBoundHits": [
+        {
+          "fold": 1,
+          "parameter": "loss background slope",
+          "bound": "lower",
+          "value": 0.0
+        },
+        {
+          "fold": 2,
+          "parameter": "loss background slope",
+          "bound": "lower",
+          "value": 0.0
+        },
+        {
+          "fold": 3,
+          "parameter": "loss background slope",
+          "bound": "lower",
+          "value": 0.0
+        },
+        {
+          "fold": 4,
+          "parameter": "loss background slope",
+          "bound": "lower",
+          "value": 0.0
+        },
+        {
+          "fold": 5,
+          "parameter": "loss background slope",
+          "bound": "lower",
+          "value": 0.0
+        }
+      ],
+      "occupancy": [
+        {
+          "estimate": "filtered",
+          "nLeft": 11470,
+          "nRight": 9231,
+          "nNonTracking": 2440,
+          "nScored": 23141,
+          "nMissing": 79
+        },
+        {
+          "estimate": "smoothed",
+          "nLeft": 11434,
+          "nRight": 9212,
+          "nNonTracking": 2495,
+          "nScored": 23141,
+          "nMissing": 79
+        }
+      ],
+      "fitConfigSha256": "31f4fc2cc0bb6f3d397d92f45ea9d74ecb608d84e4b922f23ca0f7476b44fca1",
+      "inputSha256": "28276a60122c7bd171e18ce24c48580becb8337d7b9eb699ef5b94822eebf7b6",
+      "sourceSha256": "2d9505ae3162449812d7fa378b23b2cf784be4074403bd49f8d5e2e7e99c5708",
+      "inferenceCaveat": "Held-out parameters exclude the whole trial. States still use that trial's gaze; zero-phase preprocessing uses future samples. This is not independent gaze validation.",
+      "finalAllTrials": {
+        "schema": "human-final-all-trials-parameter-audit-v1",
+        "nTrials": 43,
+        "trialIds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43
+        ],
+        "selectedStart": 2,
+        "trainingNll": 3.3770501994424915,
+        "inSampleNll": 3.3770501994424915,
+        "convergence": {
+          "completed_cycles": 28,
+          "converged": true,
+          "last_cycle_improvement": 2.971102370352696e-06,
+          "optimizer_success": true,
+          "reached_cycle_budget": false,
+          "stopping_threshold": 3.3770531705448616e-06
+        },
+        "allStartsConverged": true,
+        "allInnerOptimizersSuccessful": true,
+        "sharedParameters": {
+          "beta_velocity": 0.43742933184541005,
+          "sigma_motor": 0.36896762630497415,
+          "sensorimotor_latency_ms": 200.0
+        },
+        "scalarParameterBoundHits": [
+          {
+            "condition": 1,
+            "parameter": "p_switch",
+            "bound": "lower",
+            "value": 0.0001
+          },
+          {
+            "condition": 1,
+            "parameter": "sensorimotor_latency_ms",
+            "bound": "upper",
+            "value": 200.0
+          },
+          {
+            "condition": 2,
+            "parameter": "sensorimotor_latency_ms",
+            "bound": "upper",
+            "value": 200.0
+          },
+          {
+            "condition": 3,
+            "parameter": "sensorimotor_latency_ms",
+            "bound": "upper",
+            "value": 200.0
+          },
+          {
+            "condition": 4,
+            "parameter": "sensorimotor_latency_ms",
+            "bound": "upper",
+            "value": 200.0
+          },
+          {
+            "condition": 5,
+            "parameter": "sensorimotor_latency_ms",
+            "bound": "upper",
+            "value": 200.0
+          },
+          {
+            "condition": 6,
+            "parameter": "sensory_sd_zero_speed",
+            "bound": "upper",
+            "value": 30.0
+          },
+          {
+            "condition": 6,
+            "parameter": "sensorimotor_latency_ms",
+            "bound": "upper",
+            "value": 200.0
+          }
+        ],
+        "hazardTheta": [
+          0.5907334716023052,
+          0.07526119129706854,
+          0.6252524320892845,
+          -1.9290415817931685,
+          0.0,
+          0.36470252782471985
+        ],
+        "hazardThetaBoundHits": [
+          {
+            "parameter": "loss background slope",
+            "bound": "lower",
+            "value": 0.0
+          }
+        ],
+        "provenance": [
+          {
+            "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f\\all_trials\\sm3_model.joblib",
+            "sha256": "c28cedb3218b2af006c9d96b45f7eb98102c96235f832333b97663808931f4e2"
+          },
+          {
+            "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f\\all_trials\\parameters_by_condition.csv",
+            "sha256": "a7274f5ec084ed3a3d8b647a9fa0810b302995ae1f50fafcfd6b02345d1f80bc"
+          },
+          {
+            "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f\\all_trials\\fit_config.json",
+            "sha256": "67436bb6985fb28fd189d976698cc9d0fd2fe444daaed6f3d17e0213c83ba9c2"
+          },
+          {
+            "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f\\all_trials\\fit_diagnostics.json",
+            "sha256": "adb47b7491795bc7ebaa0aa203c1c474bb8c683838b27f56e8443f4cefb9fd3a"
+          },
+          {
+            "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f\\all_trials\\optimization_history.json",
+            "sha256": "58abe52505d6085834c0fa6868f09f0cade65108e2afd4735288c9d440b62235"
+          }
+        ]
+      },
+      "foldSessionCounts": [
+        {
+          "fold": 1,
+          "sessionId": "2026-11-25_1243",
+          "heldOutTrials": 1
+        },
+        {
+          "fold": 1,
+          "sessionId": "2026-11-25_1503",
+          "heldOutTrials": 4
+        },
+        {
+          "fold": 1,
+          "sessionId": "2026-11-25_1550",
+          "heldOutTrials": 2
+        },
+        {
+          "fold": 1,
+          "sessionId": "2026-11-25_1622",
+          "heldOutTrials": 1
+        },
+        {
+          "fold": 1,
+          "sessionId": "2026-11-25_1726",
+          "heldOutTrials": 1
+        },
+        {
+          "fold": 2,
+          "sessionId": "2026-11-25_1243",
+          "heldOutTrials": 1
+        },
+        {
+          "fold": 2,
+          "sessionId": "2026-11-25_1503",
+          "heldOutTrials": 2
+        },
+        {
+          "fold": 2,
+          "sessionId": "2026-11-25_1550",
+          "heldOutTrials": 2
+        },
+        {
+          "fold": 2,
+          "sessionId": "2026-11-25_1622",
+          "heldOutTrials": 1
+        },
+        {
+          "fold": 2,
+          "sessionId": "2026-11-25_1726",
+          "heldOutTrials": 2
+        },
+        {
+          "fold": 3,
+          "sessionId": "2026-11-25_1243",
+          "heldOutTrials": 3
+        },
+        {
+          "fold": 3,
+          "sessionId": "2026-11-25_1503",
+          "heldOutTrials": 1
+        },
+        {
+          "fold": 3,
+          "sessionId": "2026-11-25_1550",
+          "heldOutTrials": 2
+        },
+        {
+          "fold": 3,
+          "sessionId": "2026-11-25_1726",
+          "heldOutTrials": 2
+        },
+        {
+          "fold": 4,
+          "sessionId": "2026-11-25_1243",
+          "heldOutTrials": 2
+        },
+        {
+          "fold": 4,
+          "sessionId": "2026-11-25_1503",
+          "heldOutTrials": 2
+        },
+        {
+          "fold": 4,
+          "sessionId": "2026-11-25_1550",
+          "heldOutTrials": 1
+        },
+        {
+          "fold": 4,
+          "sessionId": "2026-11-25_1622",
+          "heldOutTrials": 2
+        },
+        {
+          "fold": 4,
+          "sessionId": "2026-11-25_1726",
+          "heldOutTrials": 2
+        },
+        {
+          "fold": 5,
+          "sessionId": "2026-11-25_1243",
+          "heldOutTrials": 1
+        },
+        {
+          "fold": 5,
+          "sessionId": "2026-11-25_1503",
+          "heldOutTrials": 3
+        },
+        {
+          "fold": 5,
+          "sessionId": "2026-11-25_1550",
+          "heldOutTrials": 1
+        },
+        {
+          "fold": 5,
+          "sessionId": "2026-11-25_1622",
+          "heldOutTrials": 2
+        },
+        {
+          "fold": 5,
+          "sessionId": "2026-11-25_1726",
+          "heldOutTrials": 2
+        }
+      ]
+    },
+    "states": {
+      "schema": "cops-human-heldout-state-statistics-v1",
+      "estimate": "filtered",
+      "nTrials": 43,
+      "occupancy": [
+        {
+          "groupIndex": 0,
+          "label": "Overall",
+          "background": null,
+          "visibility": null,
+          "coherence": null,
+          "nTrials": 43,
+          "rawGoSec": 777.7914786338806,
+          "scoredSec": 775.1581168174744,
+          "maskedSec": 2.63336181640625,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 383.759747416974,
+          "expectedRightSec": 309.1160639168639,
+          "expectedNontrackingSec": 82.28230548363642,
+          "mapLeftSec": 383.8502588272095,
+          "mapRightSec": 309.0798120498657,
+          "mapNontrackingSec": 82.22804594039917,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 23141.0,
+          "nMaskedSteps": 79.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 692.8758113338379,
+          "mapTrackingSec": 692.9300708770752,
+          "posteriorTrackingFraction": 0.8938509399586002,
+          "posteriorNontrackingFraction": 0.10614906004139972,
+          "mapTrackingFraction": 0.8939209379913372,
+          "mapNontrackingFraction": 0.10607906200866284
+        },
+        {
+          "groupIndex": 1,
+          "label": "v=0.6",
+          "background": 1.0,
+          "visibility": 0.6,
+          "coherence": 1.0,
+          "nTrials": 3,
+          "rawGoSec": 54.257753133773804,
+          "scoredSec": 54.016088247299194,
+          "maskedSec": 0.24166488647460938,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 27.19518674447079,
+          "expectedRightSec": 17.89865988380417,
+          "expectedNontrackingSec": 8.922241619024229,
+          "mapLeftSec": 27.20854139328003,
+          "mapRightSec": 17.944753885269165,
+          "mapNontrackingSec": 8.86279296875,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 1613.0,
+          "nMaskedSteps": 7.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 45.09384662827496,
+          "mapTrackingSec": 45.153295278549194,
+          "posteriorTrackingFraction": 0.8348225147630837,
+          "posteriorNontrackingFraction": 0.16517748523691628,
+          "mapTrackingFraction": 0.8359230877998067,
+          "mapNontrackingFraction": 0.16407691220019324
+        },
+        {
+          "groupIndex": 2,
+          "label": "v=0.7",
+          "background": 1.0,
+          "visibility": 0.7,
+          "coherence": 1.0,
+          "nTrials": 11,
+          "rawGoSec": 198.9688901901245,
+          "scoredSec": 197.56885981559753,
+          "maskedSec": 1.4000303745269775,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 85.36539656573034,
+          "expectedRightSec": 72.42813913216331,
+          "expectedNontrackingSec": 39.77532411770388,
+          "mapLeftSec": 85.4423303604126,
+          "mapRightSec": 72.42458629608154,
+          "mapNontrackingSec": 39.701943159103394,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 5898.0,
+          "nMaskedSteps": 42.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 157.79353569789365,
+          "mapTrackingSec": 157.86691665649414,
+          "posteriorTrackingFraction": 0.7986761468642958,
+          "posteriorNontrackingFraction": 0.20132385313570417,
+          "mapTrackingFraction": 0.7990475665235932,
+          "mapNontrackingFraction": 0.20095243347640673
+        },
+        {
+          "groupIndex": 3,
+          "label": "v=0.8",
+          "background": 1.0,
+          "visibility": 0.8,
+          "coherence": 1.0,
+          "nTrials": 8,
+          "rawGoSec": 144.7091097831726,
+          "scoredSec": 144.6424424648285,
+          "maskedSec": 0.06666731834411621,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 51.03943944111207,
+          "expectedRightSec": 71.52092725882157,
+          "expectedNontrackingSec": 22.082075764894842,
+          "mapLeftSec": 51.15802550315857,
+          "mapRightSec": 71.48560070991516,
+          "mapNontrackingSec": 21.99881625175476,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 4318.0,
+          "nMaskedSteps": 2.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 122.56036669993364,
+          "mapTrackingSec": 122.64362621307373,
+          "posteriorTrackingFraction": 0.8473333594994819,
+          "posteriorNontrackingFraction": 0.1526666405005181,
+          "mapTrackingFraction": 0.847908982475154,
+          "mapNontrackingFraction": 0.15209101752484602
+        },
+        {
+          "groupIndex": 4,
+          "label": "v=0.9",
+          "background": 1.0,
+          "visibility": 0.9,
+          "coherence": 1.0,
+          "nTrials": 4,
+          "rawGoSec": 72.36541819572449,
+          "scoredSec": 72.36541819572449,
+          "maskedSec": 0.0,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 41.446144682441854,
+          "expectedRightSec": 26.804467808298995,
+          "expectedNontrackingSec": 4.1148057049836435,
+          "mapLeftSec": 41.411062717437744,
+          "mapRightSec": 26.748595476150513,
+          "mapNontrackingSec": 4.2057600021362305,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 2160.0,
+          "nMaskedSteps": 0.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 68.25061249074085,
+          "mapTrackingSec": 68.15965819358826,
+          "posteriorTrackingFraction": 0.9431385072099707,
+          "posteriorNontrackingFraction": 0.056861492790029305,
+          "mapTrackingFraction": 0.9418816320419645,
+          "mapNontrackingFraction": 0.05811836795803546
+        },
+        {
+          "groupIndex": 5,
+          "label": "v=1",
+          "background": 1.0,
+          "visibility": 1.0,
+          "coherence": 1.0,
+          "nTrials": 10,
+          "rawGoSec": 180.8798086643219,
+          "scoredSec": 180.2548053264618,
+          "maskedSec": 0.6250033378601074,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 106.96060737443577,
+          "expectedRightSec": 69.29458253521092,
+          "expectedNontrackingSec": 3.999615416815078,
+          "mapLeftSec": 106.9189612865448,
+          "mapRightSec": 69.29607272148132,
+          "mapNontrackingSec": 4.039771318435669,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 5381.0,
+          "nMaskedSteps": 19.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 176.25518990964667,
+          "mapTrackingSec": 176.21503400802612,
+          "posteriorTrackingFraction": 0.9778113243107647,
+          "posteriorNontrackingFraction": 0.022188675689235153,
+          "mapTrackingFraction": 0.9775885513225615,
+          "mapNontrackingFraction": 0.022411448677438515
+        },
+        {
+          "groupIndex": 6,
+          "label": "No bg",
+          "background": -1.0,
+          "visibility": 1.0,
+          "coherence": 1.0,
+          "nTrials": 7,
+          "rawGoSec": 126.6104986667633,
+          "scoredSec": 126.31050276756287,
+          "maskedSec": 0.29999589920043945,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 71.75297260878315,
+          "expectedRightSec": 51.16928729856494,
+          "expectedNontrackingSec": 3.388242860214752,
+          "mapLeftSec": 71.71133756637573,
+          "mapRightSec": 51.18020296096802,
+          "mapNontrackingSec": 3.418962240219116,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 3771.0,
+          "nMaskedSteps": 9.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 122.92225990734809,
+          "mapTrackingSec": 122.89154052734375,
+          "posteriorTrackingFraction": 0.9731752879928771,
+          "posteriorNontrackingFraction": 0.026824712007122727,
+          "mapTrackingFraction": 0.9729320827222839,
+          "mapNontrackingFraction": 0.027067917277716052
+        }
+      ],
+      "transitions": [
+        {
+          "groupIndex": 0,
+          "label": "Overall",
+          "background": null,
+          "visibility": null,
+          "coherence": null,
+          "nTrials": 43,
+          "nEligiblePairs": 23070.0,
+          "pairElapsedSec": 770.8229995965958,
+          "expectedTrackingOriginSec": 689.8974087603857,
+          "expectedNontrackingOriginSec": 80.92559083621006,
+          "expectedTargetSwitches": 6.712755688700576,
+          "expectedTrackingLosses": 37.18408259671252,
+          "expectedTrackingAcquisitions": 60.576823091652464,
+          "mapTrackingOriginSec": 690.1409978866577,
+          "mapNontrackingOriginSec": 80.68200170993805,
+          "mapTargetSwitches": 26.0,
+          "mapTrackingLosses": 102.0,
+          "mapTrackingAcquisitions": 121.0,
+          "expectedTargetSwitchesPerTrackingSec": 0.009730078129677454,
+          "expectedTrackingLossesPerTrackingSec": 0.05389798849009339,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 0.7485496548830562,
+          "mapTargetSwitchesPerTrackingSec": 0.03767346104581081,
+          "mapTrackingLossesPerTrackingSec": 0.14779588564125778,
+          "mapTrackingAcquisitionsPerNontrackingSec": 1.499714898435592
+        },
+        {
+          "groupIndex": 1,
+          "label": "v=0.6",
+          "background": 1.0,
+          "visibility": 0.6,
+          "coherence": 1.0,
+          "nTrials": 3,
+          "nEligiblePairs": 1606.0,
+          "pairElapsedSec": 53.6450001001358,
+          "expectedTrackingOriginSec": 44.928518986744784,
+          "expectedNontrackingOriginSec": 8.716481113391026,
+          "expectedTargetSwitches": 2.2711445479326087,
+          "expectedTrackingLosses": 1.7284399612135883,
+          "expectedTrackingAcquisitions": 2.6477708373627227,
+          "mapTrackingOriginSec": 45.01099956035614,
+          "mapNontrackingOriginSec": 8.634000539779663,
+          "mapTargetSwitches": 8.0,
+          "mapTrackingLosses": 11.0,
+          "mapTrackingAcquisitions": 11.0,
+          "expectedTargetSwitchesPerTrackingSec": 0.05055017612760977,
+          "expectedTrackingLossesPerTrackingSec": 0.0384708866482674,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 0.3037660270146153,
+          "mapTargetSwitchesPerTrackingSec": 0.17773433334384503,
+          "mapTrackingLossesPerTrackingSec": 0.24438470834778692,
+          "mapTrackingAcquisitionsPerNontrackingSec": 1.2740328135630063
+        },
+        {
+          "groupIndex": 2,
+          "label": "v=0.7",
+          "background": 1.0,
+          "visibility": 0.7,
+          "coherence": 1.0,
+          "nTrials": 11,
+          "nEligiblePairs": 5875.0,
+          "pairElapsedSec": 196.29999995231628,
+          "expectedTrackingOriginSec": 157.1462841666538,
+          "expectedNontrackingOriginSec": 39.153715785662506,
+          "expectedTargetSwitches": 2.878647950227241,
+          "expectedTrackingLosses": 11.185923567429425,
+          "expectedTrackingAcquisitions": 17.753179627683803,
+          "mapTrackingOriginSec": 157.2480001449585,
+          "mapNontrackingOriginSec": 39.05199980735779,
+          "mapTargetSwitches": 6.0,
+          "mapTrackingLosses": 36.0,
+          "mapTrackingAcquisitions": 42.0,
+          "expectedTargetSwitchesPerTrackingSec": 0.018318269283252232,
+          "expectedTrackingLossesPerTrackingSec": 0.07118159762254857,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 0.45342260042110094,
+          "mapTargetSwitchesPerTrackingSec": 0.03815628812111392,
+          "mapTrackingLossesPerTrackingSec": 0.22893772872668353,
+          "mapTrackingAcquisitionsPerNontrackingSec": 1.0754890967731383
+        },
+        {
+          "groupIndex": 3,
+          "label": "v=0.8",
+          "background": 1.0,
+          "visibility": 0.8,
+          "coherence": 1.0,
+          "nTrials": 8,
+          "nEligiblePairs": 4309.0,
+          "pairElapsedSec": 143.98200023174286,
+          "expectedTrackingOriginSec": 122.15450628778201,
+          "expectedNontrackingOriginSec": 21.827493943960818,
+          "expectedTargetSwitches": 0.700353470367404,
+          "expectedTrackingLosses": 5.907385551870615,
+          "expectedTrackingAcquisitions": 9.11970106230563,
+          "mapTrackingOriginSec": 122.30599915981293,
+          "mapNontrackingOriginSec": 21.67600107192993,
+          "mapTargetSwitches": 6.0,
+          "mapTrackingLosses": 18.0,
+          "mapTrackingAcquisitions": 19.0,
+          "expectedTargetSwitchesPerTrackingSec": 0.005733341254864978,
+          "expectedTrackingLossesPerTrackingSec": 0.04835994783486326,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 0.41780797583631213,
+          "mapTargetSwitchesPerTrackingSec": 0.04905728289059649,
+          "mapTrackingLossesPerTrackingSec": 0.14717184867178948,
+          "mapTrackingAcquisitionsPerNontrackingSec": 0.8765454447501707
+        },
+        {
+          "groupIndex": 4,
+          "label": "v=0.9",
+          "background": 1.0,
+          "visibility": 0.9,
+          "coherence": 1.0,
+          "nTrials": 4,
+          "nEligiblePairs": 2156.0,
+          "pairElapsedSec": 72.0460000038147,
+          "expectedTrackingOriginSec": 67.88556280694948,
+          "expectedNontrackingOriginSec": 4.160437196865213,
+          "expectedTargetSwitches": 0.08133970185158224,
+          "expectedTrackingLosses": 4.2256588574235625,
+          "expectedTrackingAcquisitions": 8.528006980473497,
+          "mapTrackingOriginSec": 67.80099987983704,
+          "mapNontrackingOriginSec": 4.245000123977661,
+          "mapTargetSwitches": 0.0,
+          "mapTrackingLosses": 12.0,
+          "mapTrackingAcquisitions": 16.0,
+          "expectedTargetSwitchesPerTrackingSec": 0.0011981885173861363,
+          "expectedTrackingLossesPerTrackingSec": 0.062246797149496116,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 2.0497862548914667,
+          "mapTargetSwitchesPerTrackingSec": 0.0,
+          "mapTrackingLossesPerTrackingSec": 0.17698854030571035,
+          "mapTrackingAcquisitionsPerNontrackingSec": 3.769140054819984
+        },
+        {
+          "groupIndex": 5,
+          "label": "v=1",
+          "background": 1.0,
+          "visibility": 1.0,
+          "coherence": 1.0,
+          "nTrials": 10,
+          "nEligiblePairs": 5365.0,
+          "pairElapsedSec": 179.25699937343597,
+          "expectedTrackingOriginSec": 175.40912425926686,
+          "expectedNontrackingOriginSec": 3.8478751141690886,
+          "expectedTargetSwitches": 0.7812423365670186,
+          "expectedTrackingLosses": 5.225970207460621,
+          "expectedTrackingAcquisitions": 11.82211867411763,
+          "mapTrackingOriginSec": 175.36099934577942,
+          "mapNontrackingOriginSec": 3.896000027656555,
+          "mapTargetSwitches": 6.0,
+          "mapTrackingLosses": 11.0,
+          "mapTrackingAcquisitions": 18.0,
+          "expectedTargetSwitchesPerTrackingSec": 0.0044538295249241895,
+          "expectedTrackingLossesPerTrackingSec": 0.02979303516581198,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 3.072375875865842,
+          "mapTargetSwitchesPerTrackingSec": 0.034215133481128895,
+          "mapTrackingLossesPerTrackingSec": 0.06272774471540297,
+          "mapTrackingAcquisitionsPerNontrackingSec": 4.620123170488529
+        },
+        {
+          "groupIndex": 6,
+          "label": "No bg",
+          "background": -1.0,
+          "visibility": 1.0,
+          "coherence": 1.0,
+          "nTrials": 7,
+          "nEligiblePairs": 3759.0,
+          "pairElapsedSec": 125.59299993515015,
+          "expectedTrackingOriginSec": 122.37341225298873,
+          "expectedNontrackingOriginSec": 3.2195876821614093,
+          "expectedTargetSwitches": 2.768175472208476e-05,
+          "expectedTrackingLosses": 8.910704451314711,
+          "expectedTrackingAcquisitions": 10.706045909709179,
+          "mapTrackingOriginSec": 122.4139997959137,
+          "mapNontrackingOriginSec": 3.17900013923645,
+          "mapTargetSwitches": 0.0,
+          "mapTrackingLosses": 14.0,
+          "mapTrackingAcquisitions": 15.0,
+          "expectedTargetSwitchesPerTrackingSec": 2.2620726359135e-07,
+          "expectedTrackingLossesPerTrackingSec": 0.07281569000374985,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 3.3252847776215484,
+          "mapTargetSwitchesPerTrackingSec": 0.0,
+          "mapTrackingLossesPerTrackingSec": 0.11436600407911297,
+          "mapTrackingAcquisitionsPerNontrackingSec": 4.718464719414194
+        }
+      ],
+      "bouts": [
+        {
+          "representation": "three_state",
+          "state": "L",
+          "nBouts": 96,
+          "medianObservedSec": 2.6166850328445435,
+          "meanObservedSec": 3.9984401961167655,
+          "nEdgeCensored": 31
+        },
+        {
+          "representation": "three_state",
+          "state": "N",
+          "nBouts": 152,
+          "medianObservedSec": 0.2958340644836426,
+          "meanObservedSec": 0.5409739864499945,
+          "nEdgeCensored": 76
+        },
+        {
+          "representation": "three_state",
+          "state": "R",
+          "nBouts": 72,
+          "medianObservedSec": 2.6724475622177124,
+          "meanObservedSec": 4.292775167359246,
+          "nEdgeCensored": 23
+        },
+        {
+          "representation": "tracking",
+          "state": "Nontracking",
+          "nBouts": 152,
+          "medianObservedSec": 0.2958340644836426,
+          "meanObservedSec": 0.5409739864499945,
+          "nEdgeCensored": 76
+        },
+        {
+          "representation": "tracking",
+          "state": "Tracking",
+          "nBouts": 142,
+          "medianObservedSec": 3.278734803199768,
+          "meanObservedSec": 4.879789231528698,
+          "nEdgeCensored": 53
+        }
+      ],
+      "replayTestRows": [
+        {
+          "fold": 1,
+          "conditionIndex": 1,
+          "test_rows": [
+            35
+          ],
+          "trial_idx": [
+            36
+          ]
+        },
+        {
+          "fold": 1,
+          "conditionIndex": 2,
+          "test_rows": [
+            14,
+            19
+          ],
+          "trial_idx": [
+            15,
+            20
+          ]
+        },
+        {
+          "fold": 1,
+          "conditionIndex": 3,
+          "test_rows": [
+            21
+          ],
+          "trial_idx": [
+            22
+          ]
+        },
+        {
+          "fold": 1,
+          "conditionIndex": 4,
+          "test_rows": [
+            10,
+            26
+          ],
+          "trial_idx": [
+            11,
+            27
+          ]
+        },
+        {
+          "fold": 1,
+          "conditionIndex": 5,
+          "test_rows": [
+            4,
+            29
+          ],
+          "trial_idx": [
+            5,
+            30
+          ]
+        },
+        {
+          "fold": 1,
+          "conditionIndex": 6,
+          "test_rows": [
+            15
+          ],
+          "trial_idx": [
+            16
+          ]
+        },
+        {
+          "fold": 2,
+          "conditionIndex": 1,
+          "test_rows": [
+            22
+          ],
+          "trial_idx": [
+            23
+          ]
+        },
+        {
+          "fold": 2,
+          "conditionIndex": 2,
+          "test_rows": [
+            3,
+            17
+          ],
+          "trial_idx": [
+            4,
+            18
+          ]
+        },
+        {
+          "fold": 2,
+          "conditionIndex": 3,
+          "test_rows": [
+            8
+          ],
+          "trial_idx": [
+            9
+          ]
+        },
+        {
+          "fold": 2,
+          "conditionIndex": 4,
+          "test_rows": [
+            42
+          ],
+          "trial_idx": [
+            43
+          ]
+        },
+        {
+          "fold": 2,
+          "conditionIndex": 5,
+          "test_rows": [
+            23,
+            30,
+            38
+          ],
+          "trial_idx": [
+            24,
+            31,
+            39
+          ]
+        },
+        {
+          "fold": 3,
+          "conditionIndex": 1,
+          "test_rows": [
+            1,
+            6
+          ],
+          "trial_idx": [
+            2,
+            7
+          ]
+        },
+        {
+          "fold": 3,
+          "conditionIndex": 2,
+          "test_rows": [
+            7,
+            27
+          ],
+          "trial_idx": [
+            8,
+            28
+          ]
+        },
+        {
+          "fold": 3,
+          "conditionIndex": 4,
+          "test_rows": [
+            11,
+            39
+          ],
+          "trial_idx": [
+            12,
+            40
+          ]
+        },
+        {
+          "fold": 3,
+          "conditionIndex": 5,
+          "test_rows": [
+            25,
+            36
+          ],
+          "trial_idx": [
+            26,
+            37
+          ]
+        },
+        {
+          "fold": 4,
+          "conditionIndex": 1,
+          "test_rows": [
+            0,
+            40
+          ],
+          "trial_idx": [
+            1,
+            41
+          ]
+        },
+        {
+          "fold": 4,
+          "conditionIndex": 2,
+          "test_rows": [
+            12,
+            41
+          ],
+          "trial_idx": [
+            13,
+            42
+          ]
+        },
+        {
+          "fold": 4,
+          "conditionIndex": 3,
+          "test_rows": [
+            31
+          ],
+          "trial_idx": [
+            32
+          ]
+        },
+        {
+          "fold": 4,
+          "conditionIndex": 4,
+          "test_rows": [
+            5
+          ],
+          "trial_idx": [
+            6
+          ]
+        },
+        {
+          "fold": 4,
+          "conditionIndex": 5,
+          "test_rows": [
+            16,
+            28
+          ],
+          "trial_idx": [
+            17,
+            29
+          ]
+        },
+        {
+          "fold": 4,
+          "conditionIndex": 6,
+          "test_rows": [
+            24
+          ],
+          "trial_idx": [
+            25
+          ]
+        },
+        {
+          "fold": 5,
+          "conditionIndex": 1,
+          "test_rows": [
+            34
+          ],
+          "trial_idx": [
+            35
+          ]
+        },
+        {
+          "fold": 5,
+          "conditionIndex": 2,
+          "test_rows": [
+            32,
+            37
+          ],
+          "trial_idx": [
+            33,
+            38
+          ]
+        },
+        {
+          "fold": 5,
+          "conditionIndex": 3,
+          "test_rows": [
+            33
+          ],
+          "trial_idx": [
+            34
+          ]
+        },
+        {
+          "fold": 5,
+          "conditionIndex": 4,
+          "test_rows": [
+            13,
+            20
+          ],
+          "trial_idx": [
+            14,
+            21
+          ]
+        },
+        {
+          "fold": 5,
+          "conditionIndex": 5,
+          "test_rows": [
+            2,
+            9
+          ],
+          "trial_idx": [
+            3,
+            10
+          ]
+        },
+        {
+          "fold": 5,
+          "conditionIndex": 6,
+          "test_rows": [
+            18
+          ],
+          "trial_idx": [
+            19
+          ]
+        }
+      ],
+      "methods": {
+        "occupancy": "Posterior probabilities weighted by actual frame-step GO durations; native clock gap time and masked model observations remain separate.",
+        "transitions": "Authentic filtered pairwise joints at t: P(S[t-1],S[t]|observations through t), never products of marginals. Both adjacent saved steps must be scored; nonpositive times, step discontinuities and native tracker gaps break support. Valid delayed display steps are retained.",
+        "exposure": "Origin-state exposure is sum(pairwise origin probability times actual model-timestamp interval). Rates are expected events per corresponding origin-state second; row-normalized matrix uses expected origin-transition counts.",
+        "bouts": "Observed strict-MAP run fragments; missing/tied/gap/trial edges censor runs. Durations use displayed-step support. Not inferred from fitted p_switch and not saccade durations."
+      },
+      "provenance": [
+        {
+          "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f\\sm3_model.joblib",
+          "sha256": "aaaaf8fb28ecd49e5b895f4c3c1297937354e9555de6b39c1fa31d26dd9f7390"
+        },
+        {
+          "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f\\fit_config.json",
+          "sha256": "31f4fc2cc0bb6f3d397d92f45ea9d74ecb608d84e4b922f23ca0f7476b44fca1"
+        },
+        {
+          "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f\\heldout_predictions.mat",
+          "sha256": "21855a61c852c6499fbf22c55590c1f14af752ff6e77a2d5256655fdacb64d66"
+        },
+        {
+          "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\model_input\\1039f4737fbb664bb4b2\\session_model_inputs.mat",
+          "sha256": "28276a60122c7bd171e18ce24c48580becb8337d7b9eb699ef5b94822eebf7b6"
+        },
+        {
+          "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\pool\\99a81f57bba72c8ae127\\pooled_session.mat",
+          "sha256": "2d9505ae3162449812d7fa378b23b2cf784be4074403bd49f8d5e2e7e99c5708"
+        },
+        {
+          "path": "C:\\Users\\zajkowskiwk\\Documents\\cops-analysis\\human\\standard_report_states.py",
+          "sha256": "f16078b3be6fbe4a72c47f6d4a40028bd6c1191bc73ddc40800354a738b132eb"
+        },
+        {
+          "path": "C:\\Users\\zajkowskiwk\\Documents\\cops-analysis\\human\\sm3_replay.py",
+          "sha256": "d9d202d1d0bfaf2c0c0cfb3d6ff1fd11f4a28fc1b95be183b6663f6ca36921bf"
+        },
+        {
+          "path": "C:\\Users\\zajkowskiwk\\Documents\\cops-analysis\\lqg-main\\notebooks\\tid.py",
+          "sha256": "3c5563cd4517a57359f807115f341887d4598e062437293b104d4dedd901a219"
+        }
+      ]
+    }
+  },
+  "behavior": {
+    "schema": "cops-human-native-behavior-summary-v1",
+    "nTrials": 43,
+    "bootstrap": {
+      "unit": "whole original trial within condition",
+      "repetitions": 1000,
+      "seed": 20261124,
+      "keepUndefinedTrialsInResampling": true,
+      "ciMinimumEligibleTrials": 2
+    },
+    "coherenceLevels": [
+      1.0
+    ],
+    "conditionEstimates": [
+      {
+        "groupIndex": 1,
+        "background": 1.0,
+        "visibility": 0.6,
+        "coherence": 1.0,
+        "metric": "tracking_choice",
+        "denominatorCount": 22529,
+        "numeratorCount": 17198.0,
+        "exposureWeightedFraction": 0.7633716543122198,
+        "mean": 0.7761807626754079,
+        "lower95": 0.565493364108482,
+        "upper95": 0.944680286548156,
+        "nTrialsTotal": 3,
+        "nEligibleTrials": 3,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 1,
+        "background": 1.0,
+        "visibility": 0.6,
+        "coherence": 1.0,
+        "metric": "saccade_choice",
+        "denominatorCount": 15,
+        "numeratorCount": 12.0,
+        "exposureWeightedFraction": 0.8,
+        "mean": 0.8333333333333334,
+        "lower95": 0.5,
+        "upper95": 1.0,
+        "nTrialsTotal": 3,
+        "nEligibleTrials": 3,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 1,
+        "background": 1.0,
+        "visibility": 0.6,
+        "coherence": 1.0,
+        "metric": "reward_bias",
+        "denominatorCount": 22529,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": 2.611825451817227,
+        "lower95": 2.06366194826213,
+        "upper95": 3.41060867695511,
+        "nTrialsTotal": 3,
+        "nEligibleTrials": 3,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 1,
+        "background": 1.0,
+        "visibility": 0.6,
+        "coherence": 1.0,
+        "metric": "screen_bias",
+        "denominatorCount": 22529,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": 2.46924602712331,
+        "lower95": 1.79133626901048,
+        "upper95": 3.53220278682585,
+        "nTrialsTotal": 3,
+        "nEligibleTrials": 3,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 1,
+        "background": 1.0,
+        "visibility": 0.6,
+        "coherence": 1.0,
+        "metric": "specific_bias",
+        "denominatorCount": 22529,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": 0.40133445562220454,
+        "lower95": -0.0257193442430345,
+        "upper95": 0.800715729162901,
+        "nTrialsTotal": 3,
+        "nEligibleTrials": 3,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 1,
+        "background": 1.0,
+        "visibility": 0.6,
+        "coherence": 1.0,
+        "metric": "saccade_choice_qc",
+        "denominatorCount": 15,
+        "numeratorCount": 12.0,
+        "exposureWeightedFraction": 0.8,
+        "mean": 0.8333333333333334,
+        "lower95": 0.5,
+        "upper95": 1.0,
+        "nTrialsTotal": 3,
+        "nEligibleTrials": 3,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 2,
+        "background": 1.0,
+        "visibility": 0.7,
+        "coherence": 1.0,
+        "metric": "tracking_choice",
+        "denominatorCount": 78887,
+        "numeratorCount": 47643.0,
+        "exposureWeightedFraction": 0.6039398126434014,
+        "mean": 0.6056868604873986,
+        "lower95": 0.477804214191946,
+        "upper95": 0.7096090974252771,
+        "nTrialsTotal": 11,
+        "nEligibleTrials": 11,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 2,
+        "background": 1.0,
+        "visibility": 0.7,
+        "coherence": 1.0,
+        "metric": "saccade_choice",
+        "denominatorCount": 59,
+        "numeratorCount": 31.0,
+        "exposureWeightedFraction": 0.5254237288135594,
+        "mean": 0.6216450216450217,
+        "lower95": 0.43891774891774893,
+        "upper95": 0.7922294372294373,
+        "nTrialsTotal": 11,
+        "nEligibleTrials": 11,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 2,
+        "background": 1.0,
+        "visibility": 0.7,
+        "coherence": 1.0,
+        "metric": "reward_bias",
+        "denominatorCount": 78887,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": 0.8891195926144043,
+        "lower95": 0.57450000268605,
+        "upper95": 1.174778135951311,
+        "nTrialsTotal": 11,
+        "nEligibleTrials": 11,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 2,
+        "background": 1.0,
+        "visibility": 0.7,
+        "coherence": 1.0,
+        "metric": "screen_bias",
+        "denominatorCount": 78887,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": 0.7970231185851815,
+        "lower95": 0.40582340755897095,
+        "upper95": 1.186202841518793,
+        "nTrialsTotal": 11,
+        "nEligibleTrials": 11,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 2,
+        "background": 1.0,
+        "visibility": 0.7,
+        "coherence": 1.0,
+        "metric": "specific_bias",
+        "denominatorCount": 78887,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": 0.28501660575359183,
+        "lower95": -0.0825690256417024,
+        "upper95": 0.6716947724332161,
+        "nTrialsTotal": 11,
+        "nEligibleTrials": 11,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 2,
+        "background": 1.0,
+        "visibility": 0.7,
+        "coherence": 1.0,
+        "metric": "saccade_choice_qc",
+        "denominatorCount": 59,
+        "numeratorCount": 31.0,
+        "exposureWeightedFraction": 0.5254237288135594,
+        "mean": 0.6216450216450217,
+        "lower95": 0.43891774891774893,
+        "upper95": 0.7922294372294373,
+        "nTrialsTotal": 11,
+        "nEligibleTrials": 11,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 3,
+        "background": 1.0,
+        "visibility": 0.8,
+        "coherence": 1.0,
+        "metric": "tracking_choice",
+        "denominatorCount": 61313,
+        "numeratorCount": 40355.0,
+        "exposureWeightedFraction": 0.658180157552232,
+        "mean": 0.6706847951823891,
+        "lower95": 0.5463782448756627,
+        "upper95": 0.7833932194183475,
+        "nTrialsTotal": 8,
+        "nEligibleTrials": 8,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 3,
+        "background": 1.0,
+        "visibility": 0.8,
+        "coherence": 1.0,
+        "metric": "saccade_choice",
+        "denominatorCount": 31,
+        "numeratorCount": 16.0,
+        "exposureWeightedFraction": 0.5161290322580645,
+        "mean": 0.5270833333333333,
+        "lower95": 0.43333333333333324,
+        "upper95": 0.6229687500000001,
+        "nTrialsTotal": 8,
+        "nEligibleTrials": 8,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 3,
+        "background": 1.0,
+        "visibility": 0.8,
+        "coherence": 1.0,
+        "metric": "reward_bias",
+        "denominatorCount": 61313,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": 1.051498186970663,
+        "lower95": 0.7068380105296819,
+        "upper95": 1.3848528459229075,
+        "nTrialsTotal": 8,
+        "nEligibleTrials": 8,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 3,
+        "background": 1.0,
+        "visibility": 0.8,
+        "coherence": 1.0,
+        "metric": "screen_bias",
+        "denominatorCount": 61313,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": 0.9485587313848076,
+        "lower95": 0.6625395821715584,
+        "upper95": 1.2400041959898178,
+        "nTrialsTotal": 8,
+        "nEligibleTrials": 8,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 3,
+        "background": 1.0,
+        "visibility": 0.8,
+        "coherence": 1.0,
+        "metric": "specific_bias",
+        "denominatorCount": 61313,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": 0.2706662566007359,
+        "lower95": -0.0677772583651847,
+        "upper95": 0.6232468564497246,
+        "nTrialsTotal": 8,
+        "nEligibleTrials": 8,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 3,
+        "background": 1.0,
+        "visibility": 0.8,
+        "coherence": 1.0,
+        "metric": "saccade_choice_qc",
+        "denominatorCount": 31,
+        "numeratorCount": 16.0,
+        "exposureWeightedFraction": 0.5161290322580645,
+        "mean": 0.5270833333333333,
+        "lower95": 0.43333333333333335,
+        "upper95": 0.62296875,
+        "nTrialsTotal": 8,
+        "nEligibleTrials": 8,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 4,
+        "background": 1.0,
+        "visibility": 0.9,
+        "coherence": 1.0,
+        "metric": "tracking_choice",
+        "denominatorCount": 34069,
+        "numeratorCount": 18648.0,
+        "exposureWeightedFraction": 0.5473597698787754,
+        "mean": 0.5502698743610277,
+        "lower95": 0.312915574159896,
+        "upper95": 0.7876241745621595,
+        "nTrialsTotal": 4,
+        "nEligibleTrials": 4,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 4,
+        "background": 1.0,
+        "visibility": 0.9,
+        "coherence": 1.0,
+        "metric": "saccade_choice",
+        "denominatorCount": 19,
+        "numeratorCount": 11.0,
+        "exposureWeightedFraction": 0.5789473684210527,
+        "mean": 0.5654761904761905,
+        "lower95": 0.380952380952381,
+        "upper95": 0.75,
+        "nTrialsTotal": 4,
+        "nEligibleTrials": 4,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 4,
+        "background": 1.0,
+        "visibility": 0.9,
+        "coherence": 1.0,
+        "metric": "reward_bias",
+        "denominatorCount": 34069,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": 0.45785419590441145,
+        "lower95": -0.14043736852542105,
+        "upper95": 1.056145760334244,
+        "nTrialsTotal": 4,
+        "nEligibleTrials": 4,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 4,
+        "background": 1.0,
+        "visibility": 0.9,
+        "coherence": 1.0,
+        "metric": "screen_bias",
+        "denominatorCount": 34069,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": 0.7180571285975508,
+        "lower95": 0.18421768418220472,
+        "upper95": 1.1189559688645725,
+        "nTrialsTotal": 4,
+        "nEligibleTrials": 4,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 4,
+        "background": 1.0,
+        "visibility": 0.9,
+        "coherence": 1.0,
+        "metric": "specific_bias",
+        "denominatorCount": 34069,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": -0.310210151575114,
+        "lower95": -0.7720890923245582,
+        "upper95": 0.1375119980962095,
+        "nTrialsTotal": 4,
+        "nEligibleTrials": 4,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 4,
+        "background": 1.0,
+        "visibility": 0.9,
+        "coherence": 1.0,
+        "metric": "saccade_choice_qc",
+        "denominatorCount": 19,
+        "numeratorCount": 11.0,
+        "exposureWeightedFraction": 0.5789473684210527,
+        "mean": 0.5654761904761905,
+        "lower95": 0.38095238095238093,
+        "upper95": 0.75,
+        "nTrialsTotal": 4,
+        "nEligibleTrials": 4,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 5,
+        "background": 1.0,
+        "visibility": 1.0,
+        "coherence": 1.0,
+        "metric": "tracking_choice",
+        "denominatorCount": 88051,
+        "numeratorCount": 68240.0,
+        "exposureWeightedFraction": 0.7750053946008563,
+        "mean": 0.7736334569167347,
+        "lower95": 0.5931291604080238,
+        "upper95": 0.9167294696991073,
+        "nTrialsTotal": 10,
+        "nEligibleTrials": 10,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 5,
+        "background": 1.0,
+        "visibility": 1.0,
+        "coherence": 1.0,
+        "metric": "saccade_choice",
+        "denominatorCount": 31,
+        "numeratorCount": 26.0,
+        "exposureWeightedFraction": 0.8387096774193549,
+        "mean": 0.905,
+        "lower95": 0.8,
+        "upper95": 0.9804999999999996,
+        "nTrialsTotal": 10,
+        "nEligibleTrials": 10,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 5,
+        "background": 1.0,
+        "visibility": 1.0,
+        "coherence": 1.0,
+        "metric": "reward_bias",
+        "denominatorCount": 88051,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": 0.8204672356035108,
+        "lower95": 0.47979567335883117,
+        "upper95": 1.1539577527154756,
+        "nTrialsTotal": 10,
+        "nEligibleTrials": 10,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 5,
+        "background": 1.0,
+        "visibility": 1.0,
+        "coherence": 1.0,
+        "metric": "screen_bias",
+        "denominatorCount": 88051,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": 0.8024882858535728,
+        "lower95": 0.48120644154590647,
+        "upper95": 1.1307610961298287,
+        "nTrialsTotal": 10,
+        "nEligibleTrials": 10,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 5,
+        "background": 1.0,
+        "visibility": 1.0,
+        "coherence": 1.0,
+        "metric": "specific_bias",
+        "denominatorCount": 88051,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": 0.16436510895830123,
+        "lower95": -0.08895641358083978,
+        "upper95": 0.4606890598382952,
+        "nTrialsTotal": 10,
+        "nEligibleTrials": 10,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 5,
+        "background": 1.0,
+        "visibility": 1.0,
+        "coherence": 1.0,
+        "metric": "saccade_choice_qc",
+        "denominatorCount": 31,
+        "numeratorCount": 26.0,
+        "exposureWeightedFraction": 0.8387096774193549,
+        "mean": 0.905,
+        "lower95": 0.8,
+        "upper95": 0.9804999999999996,
+        "nTrialsTotal": 10,
+        "nEligibleTrials": 10,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 6,
+        "background": -1.0,
+        "visibility": 1.0,
+        "coherence": 1.0,
+        "metric": "tracking_choice",
+        "denominatorCount": 61430,
+        "numeratorCount": 30531.0,
+        "exposureWeightedFraction": 0.49700472082044606,
+        "mean": 0.4961118105663379,
+        "lower95": 0.23664343438664748,
+        "upper95": 0.7804230909970815,
+        "nTrialsTotal": 7,
+        "nEligibleTrials": 7,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 6,
+        "background": -1.0,
+        "visibility": 1.0,
+        "coherence": 1.0,
+        "metric": "saccade_choice",
+        "denominatorCount": 14,
+        "numeratorCount": 8.0,
+        "exposureWeightedFraction": 0.5714285714285714,
+        "mean": 0.6,
+        "lower95": 0.3283571428571429,
+        "upper95": 0.8501785714285712,
+        "nTrialsTotal": 7,
+        "nEligibleTrials": 6,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 6,
+        "background": -1.0,
+        "visibility": 1.0,
+        "coherence": 1.0,
+        "metric": "reward_bias",
+        "denominatorCount": 61430,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": 0.23411638932387108,
+        "lower95": 0.1036520190955958,
+        "upper95": 0.3512426134712209,
+        "nTrialsTotal": 7,
+        "nEligibleTrials": 7,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 6,
+        "background": -1.0,
+        "visibility": 1.0,
+        "coherence": 1.0,
+        "metric": "screen_bias",
+        "denominatorCount": 61430,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": 0.1722085187280362,
+        "lower95": 0.06028542801862186,
+        "upper95": 0.27531461405509605,
+        "nTrialsTotal": 7,
+        "nEligibleTrials": 7,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 6,
+        "background": -1.0,
+        "visibility": 1.0,
+        "coherence": 1.0,
+        "metric": "specific_bias",
+        "denominatorCount": 61430,
+        "numeratorCount": null,
+        "exposureWeightedFraction": null,
+        "mean": 0.1609616807029079,
+        "lower95": 0.013783233789662515,
+        "upper95": 0.29991796688049255,
+        "nTrialsTotal": 7,
+        "nEligibleTrials": 7,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      },
+      {
+        "groupIndex": 6,
+        "background": -1.0,
+        "visibility": 1.0,
+        "coherence": 1.0,
+        "metric": "saccade_choice_qc",
+        "denominatorCount": 13,
+        "numeratorCount": 8.0,
+        "exposureWeightedFraction": 0.6153846153846154,
+        "mean": 0.6277777777777778,
+        "lower95": 0.3379761904761905,
+        "upper95": 0.875,
+        "nTrialsTotal": 7,
+        "nEligibleTrials": 6,
+        "nBootstrapFinite": 1000,
+        "ciAvailable": true
+      }
+    ],
+    "exclusions": {
+      "nInvalidOrOutOfBounds": 1800,
+      "nModelMissing": 0,
+      "nMAPTiedMax": 0,
+      "nMAPNonTracking": 40724,
+      "nRewardTieOrInvalid": 0,
+      "nBothEntered": 1,
+      "nNeitherEntered": 649,
+      "nSaccadeRewardTie": 0,
+      "nInvalidTargetGeometry": 0,
+      "nZeroRewardAxis": 0
+    },
+    "saccadeSensitivity": {
+      "peakLimitDegPerSec": 1000.0,
+      "thresholdRole": "declared operational QC sensitivity; not a validated physiological cutoff",
+      "appliedToPrimary": false,
+      "nPrimaryEntryEvents": 169,
+      "nSensitivityEntryEvents": 168,
+      "nEntriesAboveLimit": 1,
+      "nEntriesMissingPeak": 0,
+      "nAllDetectorEventsAboveLimit": 6,
+      "nPrimaryEligibleTrials": 42,
+      "nSensitivityEligibleTrials": 42
+    },
+    "counts": {
+      "nativeGoSamples": 388803,
+      "modeledNativeSamples": 388803,
+      "unmodeledNativeSamples": 0,
+      "trackingEligible": 346279,
+      "detectorEvents": 819,
+      "targetEntryEvents": 169
+    },
+    "sourceMetadata": {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\behavior\\62a8ae893390691ad52f\\behavior_metadata.json",
+      "sha256": "4f69c5a23785a03d02893b5e8569757eca146925e71ff5c341bb0ff16543156b"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "schema": "human-final-all-trials-parameter-audit-v1",
+  "nTrials": 43,
+  "trialIds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+  ],
+  "selectedStart": 2,
+  "trainingNll": 3.3770501994424915,
+  "inSampleNll": 3.3770501994424915,
+  "convergence": {
+    "completed_cycles": 28,
+    "converged": true,
+    "last_cycle_improvement": 2.971102370352696e-06,
+    "optimizer_success": true,
+    "reached_cycle_budget": false,
+    "stopping_threshold": 3.3770531705448616e-06
+  },
+  "allStartsConverged": true,
+  "allInnerOptimizersSuccessful": true,
+  "sharedParameters": {
+    "beta_velocity": 0.43742933184541005,
+    "sigma_motor": 0.36896762630497415,
+    "sensorimotor_latency_ms": 200.0
+  },
+  "scalarParameterBoundHits": [
+    {
+      "condition": 1,
+      "parameter": "p_switch",
+      "bound": "lower",
+      "value": 0.0001
+    },
+    {
+      "condition": 1,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "condition": 2,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "condition": 3,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "condition": 4,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "condition": 5,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "condition": 6,
+      "parameter": "sensory_sd_zero_speed",
+      "bound": "upper",
+      "value": 30.0
+    },
+    {
+      "condition": 6,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    }
+  ],
+  "hazardTheta": [
+    0.5907334716023052,
+    0.07526119129706854,
+    0.6252524320892845,
+    -1.9290415817931685,
+    0.0,
+    0.36470252782471985
+  ],
+  "hazardThetaBoundHits": [
+    {
+      "parameter": "loss background slope",
+      "bound": "lower",
+      "value": 0.0
+    }
+  ],
+  "provenance": [
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f\\all_trials\\sm3_model.joblib",
+      "sha256": "c28cedb3218b2af006c9d96b45f7eb98102c96235f832333b97663808931f4e2"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f\\all_trials\\parameters_by_condition.csv",
+      "sha256": "a7274f5ec084ed3a3d8b647a9fa0810b302995ae1f50fafcfd6b02345d1f80bc"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f\\all_trials\\fit_config.json",
+      "sha256": "67436bb6985fb28fd189d976698cc9d0fd2fe444daaed6f3d17e0213c83ba9c2"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f\\all_trials\\fit_diagnostics.json",
+      "sha256": "adb47b7491795bc7ebaa0aa203c1c474bb8c683838b27f56e8443f4cefb9fd3a"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f\\all_trials\\optimization_history.json",
+      "sha256": "58abe52505d6085834c0fa6868f09f0cade65108e2afd4735288c9d440b62235"
+    }
+  ]
+}

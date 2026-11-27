@@ -1,0 +1,3248 @@
+{
+  "all_trial_fit_convergence_validation": {
+    "all_trial_fit_converged": true,
+    "completed_cycles": 28,
+    "held_out": false,
+    "n_starts": 3,
+    "n_trials": 43,
+    "selected_start": 2
+  },
+  "analysis_date": "2026-11-27",
+  "behavior": {
+    "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\behavior\\62a8ae893390691ad52f",
+    "metadata_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\behavior\\62a8ae893390691ad52f\\behavior_metadata.json"
+  },
+  "cache_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache",
+  "cache_rejections": [
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\fb6ffeee4b7de8ff6e09\\timing_summary.json",
+      "reason": "Different recording",
+      "stage": "timing"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\79e6a2460d6cc52c1ad7\\timing_summary.json",
+      "reason": "Different recording",
+      "stage": "timing"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\ea1c70cd3fb1e31e9e7a\\session_model_inputs_metadata.json",
+      "reason": "Different source",
+      "stage": "session_input"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\a91d86a7f931c5419059\\session_model_inputs_metadata.json",
+      "reason": "Different source",
+      "stage": "session_input"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\7c385fdd9748f4085006\\session_model_inputs_metadata.json",
+      "reason": "Different source",
+      "stage": "session_input"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\352f9e63100c674bf3e0\\session_model_inputs_metadata.json",
+      "reason": "Different source",
+      "stage": "session_input"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\e8b0f75af42a5ecb5ec0\\session_qc.json",
+      "reason": "Different recording",
+      "stage": "qc"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\e0363487d7c2876db597\\session_qc.json",
+      "reason": "Different recording",
+      "stage": "qc"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\dbd9f477e2832b6b1344\\session_qc.json",
+      "reason": "Different recording",
+      "stage": "qc"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\fb6ffeee4b7de8ff6e09\\timing_summary.json",
+      "reason": "Different recording",
+      "stage": "timing"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\79e6a2460d6cc52c1ad7\\timing_summary.json",
+      "reason": "Different recording",
+      "stage": "timing"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\6ec9c7991032d50027d6\\timing_summary.json",
+      "reason": "Different recording",
+      "stage": "timing"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\6ea57fb7f96b9e72f918\\timing_summary.json",
+      "reason": "Different recording",
+      "stage": "timing"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\ea1c70cd3fb1e31e9e7a\\session_model_inputs_metadata.json",
+      "reason": "Different source",
+      "stage": "session_input"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\a91d86a7f931c5419059\\session_model_inputs_metadata.json",
+      "reason": "Different source",
+      "stage": "session_input"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\e8b0f75af42a5ecb5ec0\\session_qc.json",
+      "reason": "Different recording",
+      "stage": "qc"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\fb6ffeee4b7de8ff6e09\\timing_summary.json",
+      "reason": "Different recording",
+      "stage": "timing"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\79e6a2460d6cc52c1ad7\\timing_summary.json",
+      "reason": "Different recording",
+      "stage": "timing"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\6ec9c7991032d50027d6\\timing_summary.json",
+      "reason": "Different recording",
+      "stage": "timing"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\e8b0f75af42a5ecb5ec0\\session_qc.json",
+      "reason": "Different recording",
+      "stage": "qc"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\e0363487d7c2876db597\\session_qc.json",
+      "reason": "Different recording",
+      "stage": "qc"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\dbd9f477e2832b6b1344\\session_qc.json",
+      "reason": "Different recording",
+      "stage": "qc"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\a37b6806a583ff04d053\\session_qc.json",
+      "reason": "Different recording",
+      "stage": "qc"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\fb6ffeee4b7de8ff6e09\\timing_summary.json",
+      "reason": "Different recording",
+      "stage": "timing"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\ea1c70cd3fb1e31e9e7a\\session_model_inputs_metadata.json",
+      "reason": "Different source",
+      "stage": "session_input"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\a91d86a7f931c5419059\\session_model_inputs_metadata.json",
+      "reason": "Different source",
+      "stage": "session_input"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\7c385fdd9748f4085006\\session_model_inputs_metadata.json",
+      "reason": "Different source",
+      "stage": "session_input"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\e8b0f75af42a5ecb5ec0\\session_qc.json",
+      "reason": "Different recording",
+      "stage": "qc"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\e0363487d7c2876db597\\session_qc.json",
+      "reason": "Different recording",
+      "stage": "qc"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\ea1c70cd3fb1e31e9e7a\\session_model_inputs_metadata.json",
+      "reason": "Different source",
+      "stage": "session_input"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\ea1c70cd3fb1e31e9e7a\\session_model_inputs_metadata.json",
+      "reason": "Different pooled source",
+      "stage": "model_input"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\a91d86a7f931c5419059\\session_model_inputs_metadata.json",
+      "reason": "Different pooled source",
+      "stage": "model_input"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\7c385fdd9748f4085006\\session_model_inputs_metadata.json",
+      "reason": "Different pooled source",
+      "stage": "model_input"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\352f9e63100c674bf3e0\\session_model_inputs_metadata.json",
+      "reason": "Different pooled source",
+      "stage": "model_input"
+    },
+    {
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\07e3ade51569d1043a2c\\session_model_inputs_metadata.json",
+      "reason": "Different pooled source",
+      "stage": "model_input"
+    }
+  ],
+  "completed_at_utc": "2026-11-27T19:45:37.025801+00:00",
+  "day_groups": [
+    {
+      "contributing_recording_ids": [
+        "2026-11-25_1243",
+        "2026-11-25_1503",
+        "2026-11-25_1550",
+        "2026-11-25_1622",
+        "2026-11-25_1726"
+      ],
+      "n_contributing_recordings": 5,
+      "n_main_trials": 43,
+      "n_recordings": 6,
+      "recording_ids": [
+        "2026-11-25_1243",
+        "2026-11-25_1503",
+        "2026-11-25_1525",
+        "2026-11-25_1550",
+        "2026-11-25_1622",
+        "2026-11-25_1726"
+      ],
+      "session_date": "2026-11-25"
+    }
+  ],
+  "excluded_files": [
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\dailyLog.mat",
+      "reason": "companion companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_12.42.EyeCal\\t004_12.42.EyeCal.mat",
+      "reason": "calibration companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1\\instruction_practice\\practice1.mat",
+      "reason": "practice companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1\\instruction_practice\\practice2.mat",
+      "reason": "practice companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_14.49.EyeCal\\t004_14.49.EyeCal.mat",
+      "reason": "calibration companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_14.58.EyeCal\\t004_14.58.EyeCal.mat",
+      "reason": "calibration companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_14.59.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1\\t004_14.59.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "reason": "authoritative experimental/ recordings exist in this dated scope"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.02.EyeCal\\t004_15.02.EyeCal.mat",
+      "reason": "calibration companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1\\instruction_practice\\practice1.mat",
+      "reason": "practice companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1\\instruction_practice\\practice2.mat",
+      "reason": "practice companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.24.EyeCal\\t004_15.24.EyeCal.mat",
+      "reason": "calibration companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.25.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1\\instruction_practice\\practice1.mat",
+      "reason": "practice companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.25.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1\\instruction_practice\\practice2.mat",
+      "reason": "practice companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.50.EyeCal\\t004_15.50.EyeCal.mat",
+      "reason": "calibration companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1\\instruction_practice\\practice1.mat",
+      "reason": "practice companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1\\instruction_practice\\practice2.mat",
+      "reason": "practice companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_16.21.EyeCal\\t004_16.21.EyeCal.mat",
+      "reason": "calibration companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1\\instruction_practice\\practice1.mat",
+      "reason": "practice companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1\\instruction_practice\\practice2.mat",
+      "reason": "practice companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_17.15.EyeCal\\t004_17.15.EyeCal.mat",
+      "reason": "calibration companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_17.25.EyeCal\\t004_17.25.EyeCal.mat",
+      "reason": "calibration companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1\\instruction_practice\\practice1.mat",
+      "reason": "practice companion/tree"
+    },
+    {
+      "action": "excluded",
+      "file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1\\instruction_practice\\practice2.mat",
+      "reason": "practice companion/tree"
+    }
+  ],
+  "fit_convergence_validation": {
+    "folds": [
+      {
+        "completed_cycles": 32,
+        "fold": 1,
+        "last_improvement": 2.999604055364813e-06,
+        "stopping_tolerance": 3.41416811358145e-06
+      },
+      {
+        "completed_cycles": 29,
+        "fold": 2,
+        "last_improvement": 3.1715506940699356e-06,
+        "stopping_tolerance": 3.413702772491596e-06
+      },
+      {
+        "completed_cycles": 27,
+        "fold": 3,
+        "last_improvement": 2.576359979578058e-06,
+        "stopping_tolerance": 3.370916441547184e-06
+      },
+      {
+        "completed_cycles": 27,
+        "fold": 4,
+        "last_improvement": 3.101217707968118e-06,
+        "stopping_tolerance": 3.3130739863876624e-06
+      },
+      {
+        "completed_cycles": 45,
+        "fold": 5,
+        "last_improvement": 2.6155264625238317e-06,
+        "stopping_tolerance": 3.3578160251788098e-06
+      }
+    ],
+    "scope": "Recorded selected start in each held-out fold; all-start stability is reported separately.",
+    "selected_folds_converged": true
+  },
+  "grouping_policy": "Same participant and same recording date are one session with independent recording/trial sequences; no transitions cross boundaries.",
+  "main_selection_policy": "QC inventories all main attempts; SM3/CCG pool only completed, scored, two-target main trials. One-target and aborted/unscored attempts remain QC-only. Recordings without eligible trials remain in recording inventory.",
+  "mirror_action": "copy_verified_version",
+  "mirror_dir": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-report-v2\\output\\review-local",
+  "mirror_notebook": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-report-v2\\output\\review-local\\generate_report.ipynb",
+  "mirror_pdf": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-report-v2\\output\\review-local\\t004_report.pdf",
+  "mirror_version_dir": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-report-v2\\output\\review-local\\t004\\36e7d15fc73cce3fb5e3",
+  "n_contributing_recordings": 5,
+  "n_recordings": 6,
+  "n_sessions": 1,
+  "notebook_published_path": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-report-v2\\output\\review\\generate_report.ipynb",
+  "notebook_source_sha256": "2c397c9b8fa15da273f4fca0d1acc516eb37300411e0fb8f48f8b9caef9155cc",
+  "output_dir": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-report-v2\\output\\review",
+  "participant": "t004",
+  "pipeline_source_sha256": "2c8be5826c8d3ccb8c79b2131e19869b78e550f53a6703e88ab80d858a047da5",
+  "pooled_input_parity": {
+    "checks": {
+      "canonical1SavedTargetId": true,
+      "gaze": true,
+      "mask": true,
+      "step": true,
+      "tRelSec": true,
+      "targetPresent": true,
+      "trialMeta.backgroundNoiseLvl": true,
+      "trialMeta.coherence": true,
+      "trialMeta.finiteFrac": true,
+      "trialMeta.inBoundsFrac": true,
+      "trialMeta.jointBlockIdx": true,
+      "trialMeta.jointBlockTrialIdx": true,
+      "trialMeta.nsteps": true,
+      "trialMeta.rewardAccumulated": true,
+      "trialMeta.rewardCenterPx": true,
+      "trialMeta.runPhase": true,
+      "trialMeta.targetNum": true,
+      "trialMeta.targetVisibility": true,
+      "trialMeta.trialIdx": true,
+      "trialMeta.waitSecs": true,
+      "x1": true,
+      "x2": true
+    },
+    "input_sha256": "28276a60122c7bd171e18ce24c48580becb8337d7b9eb699ef5b94822eebf7b6",
+    "required": true,
+    "source_input_sha256": [
+      "9f0e1f1668d8cc7681f2fc8f1a79eb9156503025e5301e3856bc5242d6fad3fb",
+      "eba560a8ebe35b18f8bea35b54aab15723a13dad9b5debf2cc0454e5f4104b7b",
+      "8d5b02e2d8fda20aae68974bfb4dde2da2cd14dd4f4e58aa469dd162dfc244e0",
+      "d96215176e9761c2e913b52c2e0c617d266117a56348b312e2a9cea81c70343a",
+      "38b9b5664aae7d29ae1ad5161913977b841559b5d78b888481ef012e7e83faef"
+    ],
+    "status": "exact"
+  },
+  "project_root": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project",
+  "raw_policy": "Read-only originals; no participant free text copied; original trial/calibration boundaries preserved.",
+  "recordings": [
+    {
+      "calibration_epochs": [
+        {
+          "companion_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_12.42.EyeCal\\t004_12.42.EyeCal.mat",
+          "n_main_attempts": 9,
+          "n_main_trials": 8,
+          "original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "saved_at_ptb": 1795628568.5098238,
+          "sm3_original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "calibration_files": [
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_12.42.EyeCal\\t004_12.42.EyeCal.mat"
+      ],
+      "conditions": [
+        {
+          "background": -1.0,
+          "n_trials": 3,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "n_trials": 1,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 1.0
+        }
+      ],
+      "discovery_role": "experimental",
+      "duplicates": [],
+      "first_trial_time": "2026-11-25T12:44:49",
+      "input_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\07e3ade51569d1043a2c",
+      "main_attempt_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "main_trial_inventory": [
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 2,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 3,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 4,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 5,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 6,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 7,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 8,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 9,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": false,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "aborted_or_unscored",
+          "original_trial_index": 10,
+          "scored": false,
+          "target_num": 2,
+          "visibility": 0.8
+        }
+      ],
+      "n_aborted_or_unscored_main": 1,
+      "n_completed_main_attempts": 8,
+      "n_main_attempts": 9,
+      "n_main_trials": 8,
+      "n_one_target_main": 0,
+      "n_saved_trials": 10,
+      "n_sm3_trials": 8,
+      "n_unsupported_target_main": 0,
+      "original_trial_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "phase_counts": {
+        "main": 9,
+        "pre": 1
+      },
+      "qc_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\e8b0f75af42a5ecb5ec0",
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "raw_sha256": "75aa80c972a36a5536cebb16145dfc6997e50bdf8e3372e44ebc55b7873a9481",
+      "recording_date": "2026-11-25",
+      "recording_id": "2026-11-25_1243",
+      "recording_time": "2026-11-25T12:43:27",
+      "recording_time_source": "Header.fileID",
+      "session_group": "2026-11-25",
+      "session_id": "2026-11-25_1243",
+      "sm3_eligible": true,
+      "sm3_exclusion_reason": "",
+      "timing_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\6ec9c7991032d50027d6",
+      "trial_semantic_sha256": "844db30028fbbf6a8f163bc669ba780517e0d6b083cef715f36ac2b968672a53"
+    },
+    {
+      "calibration_epochs": [
+        {
+          "companion_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.02.EyeCal\\t004_15.02.EyeCal.mat",
+          "n_main_attempts": 14,
+          "n_main_trials": 12,
+          "original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "saved_at_ptb": 1795636966.672989,
+          "sm3_original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "calibration_files": [
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.02.EyeCal\\t004_15.02.EyeCal.mat"
+      ],
+      "conditions": [
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 0.6
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "n_trials": 3,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "n_trials": 1,
+          "visibility": 0.9
+        },
+        {
+          "background": 1.0,
+          "n_trials": 4,
+          "visibility": 1.0
+        }
+      ],
+      "discovery_role": "experimental",
+      "duplicates": [],
+      "first_trial_time": "2026-11-25T15:04:41",
+      "input_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\7c385fdd9748f4085006",
+      "main_attempt_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "main_trial_inventory": [
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 2,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.9
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 3,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 4,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 5,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 6,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 7,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 8,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 9,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.6
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 10,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "unsupported_target_number",
+          "original_trial_index": 11,
+          "scored": true,
+          "target_num": 1,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 12,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 13,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.6
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 14,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": false,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "aborted_or_unscored",
+          "original_trial_index": 15,
+          "scored": false,
+          "target_num": 2,
+          "visibility": 0.9
+        }
+      ],
+      "n_aborted_or_unscored_main": 1,
+      "n_completed_main_attempts": 13,
+      "n_main_attempts": 14,
+      "n_main_trials": 12,
+      "n_one_target_main": 1,
+      "n_saved_trials": 15,
+      "n_sm3_trials": 12,
+      "n_unsupported_target_main": 1,
+      "original_trial_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "phase_counts": {
+        "main": 14,
+        "pre": 1
+      },
+      "qc_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\a37b6806a583ff04d053",
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "raw_sha256": "9779409a62bb24779e75a16900c05e304f4f2cc73fb4797d8b0ee8deee1a2f92",
+      "recording_date": "2026-11-25",
+      "recording_id": "2026-11-25_1503",
+      "recording_time": "2026-11-25T15:03:32",
+      "recording_time_source": "Header.fileID",
+      "session_group": "2026-11-25",
+      "session_id": "2026-11-25_1503",
+      "sm3_eligible": true,
+      "sm3_exclusion_reason": "",
+      "timing_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\0e68c7a447a49e9a712d",
+      "trial_semantic_sha256": "1be4ab37ab84dee442363ca44574111adbcf0414a0bbdb9ffbac9fa8b9a87295"
+    },
+    {
+      "calibration_epochs": [
+        {
+          "companion_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.24.EyeCal\\t004_15.24.EyeCal.mat",
+          "n_main_attempts": 1,
+          "n_main_trials": 0,
+          "original_trial_indices": [
+            2
+          ],
+          "saved_at_ptb": 1795638289.832165,
+          "sm3_original_trial_indices": []
+        }
+      ],
+      "calibration_files": [
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.24.EyeCal\\t004_15.24.EyeCal.mat"
+      ],
+      "conditions": [],
+      "discovery_role": "experimental",
+      "duplicates": [],
+      "first_trial_time": "2026-11-25T15:26:58",
+      "main_attempt_indices": [
+        2
+      ],
+      "main_trial_inventory": [
+        {
+          "background": -1.0,
+          "completed": false,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "aborted_or_unscored",
+          "original_trial_index": 2,
+          "scored": false,
+          "target_num": 2,
+          "visibility": 1.0
+        }
+      ],
+      "n_aborted_or_unscored_main": 1,
+      "n_completed_main_attempts": 0,
+      "n_main_attempts": 1,
+      "n_main_trials": 0,
+      "n_one_target_main": 0,
+      "n_saved_trials": 2,
+      "n_sm3_trials": 0,
+      "n_unsupported_target_main": 0,
+      "original_trial_indices": [],
+      "phase_counts": {
+        "main": 1,
+        "pre": 1
+      },
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_15.25.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "raw_sha256": "998ebc51e25be900d6ff7b601035ec0a8b7549ba6de096b23c6ec6d4c1754c0c",
+      "recording_date": "2026-11-25",
+      "recording_id": "2026-11-25_1525",
+      "recording_time": "2026-11-25T15:25:31",
+      "recording_time_source": "Header.fileID",
+      "session_group": "2026-11-25",
+      "session_id": "2026-11-25_1525",
+      "sm3_eligible": false,
+      "sm3_exclusion_reason": "no completed/scored two-target main trials",
+      "trial_semantic_sha256": "ceb8888715ee26b5661b0d377f022b4f1dd809f76616de982af6c67174506dbf"
+    },
+    {
+      "calibration_epochs": [
+        {
+          "companion_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.50.EyeCal\\t004_15.50.EyeCal.mat",
+          "n_main_attempts": 10,
+          "n_main_trials": 8,
+          "original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "saved_at_ptb": 1795639802.0535705,
+          "sm3_original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "calibration_files": [
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.50.EyeCal\\t004_15.50.EyeCal.mat"
+      ],
+      "conditions": [
+        {
+          "background": -1.0,
+          "n_trials": 1,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "n_trials": 1,
+          "visibility": 0.6
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "n_trials": 1,
+          "visibility": 0.9
+        },
+        {
+          "background": 1.0,
+          "n_trials": 1,
+          "visibility": 1.0
+        }
+      ],
+      "discovery_role": "experimental",
+      "duplicates": [],
+      "first_trial_time": "2026-11-25T15:51:53",
+      "input_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\ea1c70cd3fb1e31e9e7a",
+      "main_attempt_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "main_trial_inventory": [
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 2,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 3,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.9
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 4,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 5,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 6,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.6
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 7,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 8,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 9,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "unsupported_target_number",
+          "original_trial_index": 10,
+          "scored": true,
+          "target_num": 1,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": false,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "aborted_or_unscored",
+          "original_trial_index": 11,
+          "scored": false,
+          "target_num": 2,
+          "visibility": 0.7
+        }
+      ],
+      "n_aborted_or_unscored_main": 1,
+      "n_completed_main_attempts": 9,
+      "n_main_attempts": 10,
+      "n_main_trials": 8,
+      "n_one_target_main": 1,
+      "n_saved_trials": 11,
+      "n_sm3_trials": 8,
+      "n_unsupported_target_main": 1,
+      "original_trial_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "phase_counts": {
+        "main": 10,
+        "pre": 1
+      },
+      "qc_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\e0363487d7c2876db597",
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "raw_sha256": "3a7f328191180ff63bd1ba3fa66c95d730b11fe41a63b41a3bcb2440d36f7cc6",
+      "recording_date": "2026-11-25",
+      "recording_id": "2026-11-25_1550",
+      "recording_time": "2026-11-25T15:50:42",
+      "recording_time_source": "Header.fileID",
+      "session_group": "2026-11-25",
+      "session_id": "2026-11-25_1550",
+      "sm3_eligible": true,
+      "sm3_exclusion_reason": "",
+      "timing_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\6ea57fb7f96b9e72f918",
+      "trial_semantic_sha256": "d512381f43d6c000090ee0de728ab0905748bbbebbd97ecc4ecafc50b47630ec"
+    },
+    {
+      "calibration_epochs": [
+        {
+          "companion_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_16.21.EyeCal\\t004_16.21.EyeCal.mat",
+          "n_main_attempts": 9,
+          "n_main_trials": 6,
+          "original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "saved_at_ptb": 1795641718.0598123,
+          "sm3_original_trial_indices": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "calibration_files": [
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_16.21.EyeCal\\t004_16.21.EyeCal.mat"
+      ],
+      "conditions": [
+        {
+          "background": 1.0,
+          "n_trials": 3,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 0.9
+        },
+        {
+          "background": 1.0,
+          "n_trials": 1,
+          "visibility": 1.0
+        }
+      ],
+      "discovery_role": "experimental",
+      "duplicates": [],
+      "first_trial_time": "2026-11-25T16:23:50",
+      "input_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\352f9e63100c674bf3e0",
+      "main_attempt_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "main_trial_inventory": [
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 2,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 3,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 4,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "unsupported_target_number",
+          "original_trial_index": 5,
+          "scored": true,
+          "target_num": 1,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 6,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.9
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 7,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 8,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.9
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "unsupported_target_number",
+          "original_trial_index": 9,
+          "scored": true,
+          "target_num": 1,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": false,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "aborted_or_unscored",
+          "original_trial_index": 10,
+          "scored": false,
+          "target_num": 2,
+          "visibility": 0.8
+        }
+      ],
+      "n_aborted_or_unscored_main": 1,
+      "n_completed_main_attempts": 8,
+      "n_main_attempts": 9,
+      "n_main_trials": 6,
+      "n_one_target_main": 2,
+      "n_saved_trials": 10,
+      "n_sm3_trials": 6,
+      "n_unsupported_target_main": 2,
+      "original_trial_indices": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "phase_counts": {
+        "main": 9,
+        "pre": 1
+      },
+      "qc_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\6e9297655f84d819fc3e",
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "raw_sha256": "8cac08ea75aefbed4854df45e686cd70baa56a0a41af978c047abc6cfbc05563",
+      "recording_date": "2026-11-25",
+      "recording_id": "2026-11-25_1622",
+      "recording_time": "2026-11-25T16:22:40",
+      "recording_time_source": "Header.fileID",
+      "session_group": "2026-11-25",
+      "session_id": "2026-11-25_1622",
+      "sm3_eligible": true,
+      "sm3_exclusion_reason": "",
+      "timing_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\79e6a2460d6cc52c1ad7",
+      "trial_semantic_sha256": "9e24f1c2f71095ed03e7f61fb88ad767b86586648d2ad01d67f19c5ec8872e29"
+    },
+    {
+      "calibration_epochs": [
+        {
+          "companion_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_17.25.EyeCal\\t004_17.25.EyeCal.mat",
+          "n_main_attempts": 10,
+          "n_main_trials": 9,
+          "original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "saved_at_ptb": 1795645559.5588107,
+          "sm3_original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "calibration_files": [
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_17.25.EyeCal\\t004_17.25.EyeCal.mat"
+      ],
+      "conditions": [
+        {
+          "background": -1.0,
+          "n_trials": 3,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 1.0
+        }
+      ],
+      "discovery_role": "experimental",
+      "duplicates": [],
+      "first_trial_time": "2026-11-25T17:27:53",
+      "input_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\a91d86a7f931c5419059",
+      "main_attempt_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "main_trial_inventory": [
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 2,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 3,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 4,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 5,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 6,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 7,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 8,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 9,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 10,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "completed": false,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "aborted_or_unscored",
+          "original_trial_index": 11,
+          "scored": false,
+          "target_num": 2,
+          "visibility": 0.8
+        }
+      ],
+      "n_aborted_or_unscored_main": 1,
+      "n_completed_main_attempts": 9,
+      "n_main_attempts": 10,
+      "n_main_trials": 9,
+      "n_one_target_main": 0,
+      "n_saved_trials": 11,
+      "n_sm3_trials": 9,
+      "n_unsupported_target_main": 0,
+      "original_trial_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "phase_counts": {
+        "main": 10,
+        "pre": 1
+      },
+      "qc_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\dbd9f477e2832b6b1344",
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "raw_sha256": "e5bbb85b5b4300c298f524678b1f361ee3d51f6eb52334d62f533cab2783bc20",
+      "recording_date": "2026-11-25",
+      "recording_id": "2026-11-25_1726",
+      "recording_time": "2026-11-25T17:26:38",
+      "recording_time_source": "Header.fileID",
+      "session_group": "2026-11-25",
+      "session_id": "2026-11-25_1726",
+      "sm3_eligible": true,
+      "sm3_exclusion_reason": "",
+      "timing_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\fb6ffeee4b7de8ff6e09",
+      "trial_semantic_sha256": "57d98dac64d69868645cd272bb3392d630a5e59a488b3d2bedb7c172e7e8d57e"
+    }
+  ],
+  "render_action": "render",
+  "report_fingerprint": "36e7d15fc73cce3fb5e32f9d5f673edd90fa3009f3dd4a9f7c0c5d8ca30eda8a",
+  "report_version": "36e7d15fc73cce3fb5e3",
+  "report_version_dir": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-report-v2\\output\\review\\t004\\36e7d15fc73cce3fb5e3",
+  "schema": "cops-standard-human-report-plan-v1",
+  "scientific_settings": {
+    "all_trial_fit": true,
+    "all_trial_helper_sha256": "d46aa2f4b57a29e65395d35014e097f7e14e506bae6d39738faf3eda8a25d3bc",
+    "allow_sparse_heldout": true,
+    "base_defaults": {
+      "beta_velocity_bounds": [
+        0.0,
+        3.0
+      ],
+      "initial_sensory_sd": 0.001,
+      "p_switch_bounds": [
+        0.0001,
+        0.5
+      ],
+      "sensorimotor_latency_bounds_ms": [
+        60.0,
+        200.0
+      ],
+      "sensory_sd_bounds": [
+        0.001,
+        30.0
+      ],
+      "sigma_bounds": [
+        0.001,
+        15.0
+      ]
+    },
+    "ccg": {
+      "aggregateMode": "trial",
+      "ccgTimebase": "step",
+      "ccgWindowSec": [
+        -0.5,
+        1.5
+      ],
+      "demeanMode": "chunk",
+      "interpBlinkSec": 0,
+      "lowpassHz": 2,
+      "minChunkSec": 0.1,
+      "minTrackingSec": 0.1,
+      "stepClockOffsetSec": 0,
+      "targetStepTimingMode": "frame",
+      "trackingBridgeMaxSec": 0
+    },
+    "cycles": 128,
+    "fold_policy": "condition_balanced",
+    "fold_policy_note": "Condition-stratified whole trials; a recording/condition cell has fewer than two trials or only one recording is selected",
+    "jobs": 3,
+    "maxiter": 160,
+    "model_preprocessing": {
+      "canonicalizeTargets": true,
+      "eyeSelection": "mean",
+      "gazeAgg": "median",
+      "inBoundsPadPx": 0,
+      "includePreTrials": false,
+      "interpBlinkSec": 0.15,
+      "lowpassHz": 5,
+      "mainOnly": true,
+      "minFiniteFrac": 0,
+      "modelType": "two",
+      "nSteps": null,
+      "onlyGoState": true,
+      "timebase": "step",
+      "useEyeTime": true
+    },
+    "model_sources": {
+      "human/fit_human_sm3.py": "6eaa56ae33ce84db9a457e8efd357a97eb95f95b141bb3347d194e480994a446",
+      "human/sm3_full_fit.py": "d46aa2f4b57a29e65395d35014e097f7e14e506bae6d39738faf3eda8a25d3bc",
+      "lqg-main/notebooks/cops_eye.py": "52271416d3e2f7103073bcb63124a474d9d19f75f3a96d6d9d9b8ea4b92768c1",
+      "lqg-main/notebooks/sm.py": "e803b8cb3cdfb3d011740cb42c154d27958cdbfb937439b0ef376cfcfe84c23b",
+      "lqg-main/notebooks/tid.py": "3c5563cd4517a57359f807115f341887d4598e062437293b104d4dedd901a219"
+    },
+    "n_folds": 5,
+    "pooling": "compatible recordings within one participant-date session; original independent trial boundaries",
+    "requested_folds": 5,
+    "seed": 20261124,
+    "sm3_defaults": {
+      "difficulty_slope_bounds": [
+        0.0,
+        3.0
+      ],
+      "exclusion_radius": 4.0,
+      "hazard_rate_bounds": [
+        0.001,
+        20.0
+      ],
+      "initial_acquisition_rate": 2.0,
+      "initial_loss_rate": 0.1,
+      "initial_tracking_probability": 0.99,
+      "integration_step": 0.2,
+      "near_target_floor": 0.01,
+      "transition_width": 0.5
+    },
+    "starts": 3
+  },
+  "selection_summary": {
+    "aborted_or_unscored_main": 6,
+    "completed_main_attempts": 47,
+    "main_attempts": 53,
+    "one_target_main": 4,
+    "sm3_eligible_trials": 43,
+    "unsupported_target_main": 4
+  },
+  "session_date": "2026-11-25",
+  "sessions": [
+    {
+      "calibration_epochs": [
+        {
+          "companion_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_12.42.EyeCal\\t004_12.42.EyeCal.mat",
+          "n_main_attempts": 9,
+          "n_main_trials": 8,
+          "original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "saved_at_ptb": 1795628568.5098238,
+          "sm3_original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "calibration_files": [
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_12.42.EyeCal\\t004_12.42.EyeCal.mat"
+      ],
+      "conditions": [
+        {
+          "background": -1.0,
+          "n_trials": 3,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "n_trials": 1,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 1.0
+        }
+      ],
+      "discovery_role": "experimental",
+      "duplicates": [],
+      "first_trial_time": "2026-11-25T12:44:49",
+      "input_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\07e3ade51569d1043a2c",
+      "main_attempt_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "main_trial_inventory": [
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 2,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 3,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 4,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 5,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 6,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 7,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 8,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 9,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": false,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "aborted_or_unscored",
+          "original_trial_index": 10,
+          "scored": false,
+          "target_num": 2,
+          "visibility": 0.8
+        }
+      ],
+      "n_aborted_or_unscored_main": 1,
+      "n_completed_main_attempts": 8,
+      "n_main_attempts": 9,
+      "n_main_trials": 8,
+      "n_one_target_main": 0,
+      "n_saved_trials": 10,
+      "n_sm3_trials": 8,
+      "n_unsupported_target_main": 0,
+      "original_trial_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "phase_counts": {
+        "main": 9,
+        "pre": 1
+      },
+      "qc_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\e8b0f75af42a5ecb5ec0",
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "raw_sha256": "75aa80c972a36a5536cebb16145dfc6997e50bdf8e3372e44ebc55b7873a9481",
+      "recording_date": "2026-11-25",
+      "recording_id": "2026-11-25_1243",
+      "recording_time": "2026-11-25T12:43:27",
+      "recording_time_source": "Header.fileID",
+      "session_group": "2026-11-25",
+      "session_id": "2026-11-25_1243",
+      "sm3_eligible": true,
+      "sm3_exclusion_reason": "",
+      "timing_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\6ec9c7991032d50027d6",
+      "trial_semantic_sha256": "844db30028fbbf6a8f163bc669ba780517e0d6b083cef715f36ac2b968672a53"
+    },
+    {
+      "calibration_epochs": [
+        {
+          "companion_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.02.EyeCal\\t004_15.02.EyeCal.mat",
+          "n_main_attempts": 14,
+          "n_main_trials": 12,
+          "original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "saved_at_ptb": 1795636966.672989,
+          "sm3_original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "calibration_files": [
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.02.EyeCal\\t004_15.02.EyeCal.mat"
+      ],
+      "conditions": [
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 0.6
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "n_trials": 3,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "n_trials": 1,
+          "visibility": 0.9
+        },
+        {
+          "background": 1.0,
+          "n_trials": 4,
+          "visibility": 1.0
+        }
+      ],
+      "discovery_role": "experimental",
+      "duplicates": [],
+      "first_trial_time": "2026-11-25T15:04:41",
+      "input_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\7c385fdd9748f4085006",
+      "main_attempt_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "main_trial_inventory": [
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 2,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.9
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 3,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 4,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 5,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 6,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 7,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 8,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 9,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.6
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 10,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "unsupported_target_number",
+          "original_trial_index": 11,
+          "scored": true,
+          "target_num": 1,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 12,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 13,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.6
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 14,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": false,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "aborted_or_unscored",
+          "original_trial_index": 15,
+          "scored": false,
+          "target_num": 2,
+          "visibility": 0.9
+        }
+      ],
+      "n_aborted_or_unscored_main": 1,
+      "n_completed_main_attempts": 13,
+      "n_main_attempts": 14,
+      "n_main_trials": 12,
+      "n_one_target_main": 1,
+      "n_saved_trials": 15,
+      "n_sm3_trials": 12,
+      "n_unsupported_target_main": 1,
+      "original_trial_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "phase_counts": {
+        "main": 14,
+        "pre": 1
+      },
+      "qc_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\a37b6806a583ff04d053",
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "raw_sha256": "9779409a62bb24779e75a16900c05e304f4f2cc73fb4797d8b0ee8deee1a2f92",
+      "recording_date": "2026-11-25",
+      "recording_id": "2026-11-25_1503",
+      "recording_time": "2026-11-25T15:03:32",
+      "recording_time_source": "Header.fileID",
+      "session_group": "2026-11-25",
+      "session_id": "2026-11-25_1503",
+      "sm3_eligible": true,
+      "sm3_exclusion_reason": "",
+      "timing_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\0e68c7a447a49e9a712d",
+      "trial_semantic_sha256": "1be4ab37ab84dee442363ca44574111adbcf0414a0bbdb9ffbac9fa8b9a87295"
+    },
+    {
+      "calibration_epochs": [
+        {
+          "companion_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.50.EyeCal\\t004_15.50.EyeCal.mat",
+          "n_main_attempts": 10,
+          "n_main_trials": 8,
+          "original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "saved_at_ptb": 1795639802.0535705,
+          "sm3_original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "calibration_files": [
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.50.EyeCal\\t004_15.50.EyeCal.mat"
+      ],
+      "conditions": [
+        {
+          "background": -1.0,
+          "n_trials": 1,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "n_trials": 1,
+          "visibility": 0.6
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "n_trials": 1,
+          "visibility": 0.9
+        },
+        {
+          "background": 1.0,
+          "n_trials": 1,
+          "visibility": 1.0
+        }
+      ],
+      "discovery_role": "experimental",
+      "duplicates": [],
+      "first_trial_time": "2026-11-25T15:51:53",
+      "input_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\ea1c70cd3fb1e31e9e7a",
+      "main_attempt_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "main_trial_inventory": [
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 2,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 3,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.9
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 4,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 5,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 6,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.6
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 7,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 8,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 9,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "unsupported_target_number",
+          "original_trial_index": 10,
+          "scored": true,
+          "target_num": 1,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": false,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "aborted_or_unscored",
+          "original_trial_index": 11,
+          "scored": false,
+          "target_num": 2,
+          "visibility": 0.7
+        }
+      ],
+      "n_aborted_or_unscored_main": 1,
+      "n_completed_main_attempts": 9,
+      "n_main_attempts": 10,
+      "n_main_trials": 8,
+      "n_one_target_main": 1,
+      "n_saved_trials": 11,
+      "n_sm3_trials": 8,
+      "n_unsupported_target_main": 1,
+      "original_trial_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "phase_counts": {
+        "main": 10,
+        "pre": 1
+      },
+      "qc_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\e0363487d7c2876db597",
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "raw_sha256": "3a7f328191180ff63bd1ba3fa66c95d730b11fe41a63b41a3bcb2440d36f7cc6",
+      "recording_date": "2026-11-25",
+      "recording_id": "2026-11-25_1550",
+      "recording_time": "2026-11-25T15:50:42",
+      "recording_time_source": "Header.fileID",
+      "session_group": "2026-11-25",
+      "session_id": "2026-11-25_1550",
+      "sm3_eligible": true,
+      "sm3_exclusion_reason": "",
+      "timing_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\6ea57fb7f96b9e72f918",
+      "trial_semantic_sha256": "d512381f43d6c000090ee0de728ab0905748bbbebbd97ecc4ecafc50b47630ec"
+    },
+    {
+      "calibration_epochs": [
+        {
+          "companion_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_16.21.EyeCal\\t004_16.21.EyeCal.mat",
+          "n_main_attempts": 9,
+          "n_main_trials": 6,
+          "original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "saved_at_ptb": 1795641718.0598123,
+          "sm3_original_trial_indices": [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "calibration_files": [
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_16.21.EyeCal\\t004_16.21.EyeCal.mat"
+      ],
+      "conditions": [
+        {
+          "background": 1.0,
+          "n_trials": 3,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 0.9
+        },
+        {
+          "background": 1.0,
+          "n_trials": 1,
+          "visibility": 1.0
+        }
+      ],
+      "discovery_role": "experimental",
+      "duplicates": [],
+      "first_trial_time": "2026-11-25T16:23:50",
+      "input_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\352f9e63100c674bf3e0",
+      "main_attempt_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "main_trial_inventory": [
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 2,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 3,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 4,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "unsupported_target_number",
+          "original_trial_index": 5,
+          "scored": true,
+          "target_num": 1,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 6,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.9
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 7,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 8,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.9
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "unsupported_target_number",
+          "original_trial_index": 9,
+          "scored": true,
+          "target_num": 1,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": false,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "aborted_or_unscored",
+          "original_trial_index": 10,
+          "scored": false,
+          "target_num": 2,
+          "visibility": 0.8
+        }
+      ],
+      "n_aborted_or_unscored_main": 1,
+      "n_completed_main_attempts": 8,
+      "n_main_attempts": 9,
+      "n_main_trials": 6,
+      "n_one_target_main": 2,
+      "n_saved_trials": 10,
+      "n_sm3_trials": 6,
+      "n_unsupported_target_main": 2,
+      "original_trial_indices": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "phase_counts": {
+        "main": 9,
+        "pre": 1
+      },
+      "qc_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\6e9297655f84d819fc3e",
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "raw_sha256": "8cac08ea75aefbed4854df45e686cd70baa56a0a41af978c047abc6cfbc05563",
+      "recording_date": "2026-11-25",
+      "recording_id": "2026-11-25_1622",
+      "recording_time": "2026-11-25T16:22:40",
+      "recording_time_source": "Header.fileID",
+      "session_group": "2026-11-25",
+      "session_id": "2026-11-25_1622",
+      "sm3_eligible": true,
+      "sm3_exclusion_reason": "",
+      "timing_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\79e6a2460d6cc52c1ad7",
+      "trial_semantic_sha256": "9e24f1c2f71095ed03e7f61fb88ad767b86586648d2ad01d67f19c5ec8872e29"
+    },
+    {
+      "calibration_epochs": [
+        {
+          "companion_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_17.25.EyeCal\\t004_17.25.EyeCal.mat",
+          "n_main_attempts": 10,
+          "n_main_trials": 9,
+          "original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "saved_at_ptb": 1795645559.5588107,
+          "sm3_original_trial_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "calibration_files": [
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_17.25.EyeCal\\t004_17.25.EyeCal.mat"
+      ],
+      "conditions": [
+        {
+          "background": -1.0,
+          "n_trials": 3,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "n_trials": 2,
+          "visibility": 1.0
+        }
+      ],
+      "discovery_role": "experimental",
+      "duplicates": [],
+      "first_trial_time": "2026-11-25T17:27:53",
+      "input_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\a91d86a7f931c5419059",
+      "main_attempt_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "main_trial_inventory": [
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 2,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 3,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 4,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 5,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 6,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.7
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 7,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": -1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 8,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 9,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 1.0
+        },
+        {
+          "background": 1.0,
+          "completed": true,
+          "eligible_for_sm3": true,
+          "exclusion_reason": "",
+          "original_trial_index": 10,
+          "scored": true,
+          "target_num": 2,
+          "visibility": 0.8
+        },
+        {
+          "background": 1.0,
+          "completed": false,
+          "eligible_for_sm3": false,
+          "exclusion_reason": "aborted_or_unscored",
+          "original_trial_index": 11,
+          "scored": false,
+          "target_num": 2,
+          "visibility": 0.8
+        }
+      ],
+      "n_aborted_or_unscored_main": 1,
+      "n_completed_main_attempts": 9,
+      "n_main_attempts": 10,
+      "n_main_trials": 9,
+      "n_one_target_main": 0,
+      "n_saved_trials": 11,
+      "n_sm3_trials": 9,
+      "n_unsupported_target_main": 0,
+      "original_trial_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "phase_counts": {
+        "main": 10,
+        "pre": 1
+      },
+      "qc_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\dbd9f477e2832b6b1344",
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "raw_sha256": "e5bbb85b5b4300c298f524678b1f361ee3d51f6eb52334d62f533cab2783bc20",
+      "recording_date": "2026-11-25",
+      "recording_id": "2026-11-25_1726",
+      "recording_time": "2026-11-25T17:26:38",
+      "recording_time_source": "Header.fileID",
+      "session_group": "2026-11-25",
+      "session_id": "2026-11-25_1726",
+      "sm3_eligible": true,
+      "sm3_exclusion_reason": "",
+      "timing_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\fb6ffeee4b7de8ff6e09",
+      "trial_semantic_sha256": "57d98dac64d69868645cd272bb3392d630a5e59a488b3d2bedb7c172e7e8d57e"
+    }
+  ],
+  "sm3": {
+    "all_trial_fit_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f\\all_trials",
+    "ccg_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\ccg\\f32a36110704f63ac7ca",
+    "figures_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\figures\\8d3a7d56d3657e51af9c",
+    "fit_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f",
+    "input_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\model_input\\1039f4737fbb664bb4b2\\session_model_inputs.mat",
+    "mapping_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\pool\\99a81f57bba72c8ae127\\pooled_trial_mapping.csv",
+    "root": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit",
+    "source_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\pool\\99a81f57bba72c8ae127\\pooled_session.mat"
+  },
+  "stable_pdf": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-report-v2\\output\\review\\t004_report.pdf",
+  "steps": [
+    {
+      "action": "reuse",
+      "calibration_files": [
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_12.42.EyeCal\\t004_12.42.EyeCal.mat"
+      ],
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\e8b0f75af42a5ecb5ec0",
+      "identity": {
+        "code": "6e320dcf50f42de7e37e6a463a05b9f07a693fae1aa90f01bed4ce93c2fdbd01",
+        "raw_sha256": "75aa80c972a36a5536cebb16145dfc6997e50bdf8e3372e44ebc55b7873a9481"
+      },
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "stage": "qc"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\6ec9c7991032d50027d6",
+      "identity": {
+        "code": "b806b8ee56fc3282f093dd7a9a8824d3a5f42747b38472c1935de7ea069a7fb2",
+        "raw_sha256": "75aa80c972a36a5536cebb16145dfc6997e50bdf8e3372e44ebc55b7873a9481"
+      },
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "stage": "timing"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\07e3ade51569d1043a2c",
+      "identity": {
+        "code": "d11036daeb501f050c2eda5f1a8d41a0feb9ac602cdc7bbebd02c71499d8a5ed",
+        "options": {
+          "canonicalizeTargets": true,
+          "eyeSelection": "mean",
+          "gazeAgg": "median",
+          "inBoundsPadPx": 0,
+          "includePreTrials": false,
+          "interpBlinkSec": 0.15,
+          "lowpassHz": 5,
+          "mainOnly": true,
+          "minFiniteFrac": 0,
+          "modelType": "two",
+          "nSteps": null,
+          "onlyGoState": true,
+          "timebase": "step",
+          "useEyeTime": true
+        },
+        "raw_sha256": "75aa80c972a36a5536cebb16145dfc6997e50bdf8e3372e44ebc55b7873a9481"
+      },
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "stage": "session_input"
+    },
+    {
+      "action": "reuse",
+      "calibration_files": [
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.02.EyeCal\\t004_15.02.EyeCal.mat"
+      ],
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\a37b6806a583ff04d053",
+      "identity": {
+        "code": "6e320dcf50f42de7e37e6a463a05b9f07a693fae1aa90f01bed4ce93c2fdbd01",
+        "raw_sha256": "9779409a62bb24779e75a16900c05e304f4f2cc73fb4797d8b0ee8deee1a2f92"
+      },
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "stage": "qc"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\0e68c7a447a49e9a712d",
+      "identity": {
+        "code": "b806b8ee56fc3282f093dd7a9a8824d3a5f42747b38472c1935de7ea069a7fb2",
+        "raw_sha256": "9779409a62bb24779e75a16900c05e304f4f2cc73fb4797d8b0ee8deee1a2f92"
+      },
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "stage": "timing"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\7c385fdd9748f4085006",
+      "identity": {
+        "code": "d11036daeb501f050c2eda5f1a8d41a0feb9ac602cdc7bbebd02c71499d8a5ed",
+        "options": {
+          "canonicalizeTargets": true,
+          "eyeSelection": "mean",
+          "gazeAgg": "median",
+          "inBoundsPadPx": 0,
+          "includePreTrials": false,
+          "interpBlinkSec": 0.15,
+          "lowpassHz": 5,
+          "mainOnly": true,
+          "minFiniteFrac": 0,
+          "modelType": "two",
+          "nSteps": null,
+          "onlyGoState": true,
+          "timebase": "step",
+          "useEyeTime": true
+        },
+        "raw_sha256": "9779409a62bb24779e75a16900c05e304f4f2cc73fb4797d8b0ee8deee1a2f92"
+      },
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "stage": "session_input"
+    },
+    {
+      "action": "reuse",
+      "calibration_files": [
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_15.50.EyeCal\\t004_15.50.EyeCal.mat"
+      ],
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\e0363487d7c2876db597",
+      "identity": {
+        "code": "6e320dcf50f42de7e37e6a463a05b9f07a693fae1aa90f01bed4ce93c2fdbd01",
+        "raw_sha256": "3a7f328191180ff63bd1ba3fa66c95d730b11fe41a63b41a3bcb2440d36f7cc6"
+      },
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "stage": "qc"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\6ea57fb7f96b9e72f918",
+      "identity": {
+        "code": "b806b8ee56fc3282f093dd7a9a8824d3a5f42747b38472c1935de7ea069a7fb2",
+        "raw_sha256": "3a7f328191180ff63bd1ba3fa66c95d730b11fe41a63b41a3bcb2440d36f7cc6"
+      },
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "stage": "timing"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\ea1c70cd3fb1e31e9e7a",
+      "identity": {
+        "code": "d11036daeb501f050c2eda5f1a8d41a0feb9ac602cdc7bbebd02c71499d8a5ed",
+        "options": {
+          "canonicalizeTargets": true,
+          "eyeSelection": "mean",
+          "gazeAgg": "median",
+          "inBoundsPadPx": 0,
+          "includePreTrials": false,
+          "interpBlinkSec": 0.15,
+          "lowpassHz": 5,
+          "mainOnly": true,
+          "minFiniteFrac": 0,
+          "modelType": "two",
+          "nSteps": null,
+          "onlyGoState": true,
+          "timebase": "step",
+          "useEyeTime": true
+        },
+        "raw_sha256": "3a7f328191180ff63bd1ba3fa66c95d730b11fe41a63b41a3bcb2440d36f7cc6"
+      },
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "stage": "session_input"
+    },
+    {
+      "action": "reuse",
+      "calibration_files": [
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_16.21.EyeCal\\t004_16.21.EyeCal.mat"
+      ],
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\6e9297655f84d819fc3e",
+      "identity": {
+        "code": "6e320dcf50f42de7e37e6a463a05b9f07a693fae1aa90f01bed4ce93c2fdbd01",
+        "raw_sha256": "8cac08ea75aefbed4854df45e686cd70baa56a0a41af978c047abc6cfbc05563"
+      },
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "stage": "qc"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\79e6a2460d6cc52c1ad7",
+      "identity": {
+        "code": "b806b8ee56fc3282f093dd7a9a8824d3a5f42747b38472c1935de7ea069a7fb2",
+        "raw_sha256": "8cac08ea75aefbed4854df45e686cd70baa56a0a41af978c047abc6cfbc05563"
+      },
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "stage": "timing"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\352f9e63100c674bf3e0",
+      "identity": {
+        "code": "d11036daeb501f050c2eda5f1a8d41a0feb9ac602cdc7bbebd02c71499d8a5ed",
+        "options": {
+          "canonicalizeTargets": true,
+          "eyeSelection": "mean",
+          "gazeAgg": "median",
+          "inBoundsPadPx": 0,
+          "includePreTrials": false,
+          "interpBlinkSec": 0.15,
+          "lowpassHz": 5,
+          "mainOnly": true,
+          "minFiniteFrac": 0,
+          "modelType": "two",
+          "nSteps": null,
+          "onlyGoState": true,
+          "timebase": "step",
+          "useEyeTime": true
+        },
+        "raw_sha256": "8cac08ea75aefbed4854df45e686cd70baa56a0a41af978c047abc6cfbc05563"
+      },
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "stage": "session_input"
+    },
+    {
+      "action": "reuse",
+      "calibration_files": [
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\t004_17.25.EyeCal\\t004_17.25.EyeCal.mat"
+      ],
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\qc\\dbd9f477e2832b6b1344",
+      "identity": {
+        "code": "6e320dcf50f42de7e37e6a463a05b9f07a693fae1aa90f01bed4ce93c2fdbd01",
+        "raw_sha256": "e5bbb85b5b4300c298f524678b1f361ee3d51f6eb52334d62f533cab2783bc20"
+      },
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "stage": "qc"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\timing\\fb6ffeee4b7de8ff6e09",
+      "identity": {
+        "code": "b806b8ee56fc3282f093dd7a9a8824d3a5f42747b38472c1935de7ea069a7fb2",
+        "raw_sha256": "e5bbb85b5b4300c298f524678b1f361ee3d51f6eb52334d62f533cab2783bc20"
+      },
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "stage": "timing"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\session_input\\a91d86a7f931c5419059",
+      "identity": {
+        "code": "d11036daeb501f050c2eda5f1a8d41a0feb9ac602cdc7bbebd02c71499d8a5ed",
+        "options": {
+          "canonicalizeTargets": true,
+          "eyeSelection": "mean",
+          "gazeAgg": "median",
+          "inBoundsPadPx": 0,
+          "includePreTrials": false,
+          "interpBlinkSec": 0.15,
+          "lowpassHz": 5,
+          "mainOnly": true,
+          "minFiniteFrac": 0,
+          "modelType": "two",
+          "nSteps": null,
+          "onlyGoState": true,
+          "timebase": "step",
+          "useEyeTime": true
+        },
+        "raw_sha256": "e5bbb85b5b4300c298f524678b1f361ee3d51f6eb52334d62f533cab2783bc20"
+      },
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "stage": "session_input"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\pool\\99a81f57bba72c8ae127",
+      "identity": {
+        "code": "44b32753a2f48cebc7d60c4286f9d71bd2efa54c8b9d43a735f55f8092b6b25a",
+        "raw_sha256": [
+          "75aa80c972a36a5536cebb16145dfc6997e50bdf8e3372e44ebc55b7873a9481",
+          "9779409a62bb24779e75a16900c05e304f4f2cc73fb4797d8b0ee8deee1a2f92",
+          "3a7f328191180ff63bd1ba3fa66c95d730b11fe41a63b41a3bcb2440d36f7cc6",
+          "8cac08ea75aefbed4854df45e686cd70baa56a0a41af978c047abc6cfbc05563",
+          "e5bbb85b5b4300c298f524678b1f361ee3d51f6eb52334d62f533cab2783bc20"
+        ]
+      },
+      "raw_files": [
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_12.43.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_15.03.t159_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_15.50.t156_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_16.22.t161_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+        "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\data\\human\\t004\\2026.11.25\\experimental\\t004_17.26.t167_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat"
+      ],
+      "session_labels": [
+        "2026-11-25_1243",
+        "2026-11-25_1503",
+        "2026-11-25_1550",
+        "2026-11-25_1622",
+        "2026-11-25_1726"
+      ],
+      "stage": "pool"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\model_input\\1039f4737fbb664bb4b2",
+      "identity": {
+        "code": "d11036daeb501f050c2eda5f1a8d41a0feb9ac602cdc7bbebd02c71499d8a5ed",
+        "options": {
+          "canonicalizeTargets": true,
+          "eyeSelection": "mean",
+          "gazeAgg": "median",
+          "inBoundsPadPx": 0,
+          "includePreTrials": false,
+          "interpBlinkSec": 0.15,
+          "lowpassHz": 5,
+          "mainOnly": true,
+          "minFiniteFrac": 0,
+          "modelType": "two",
+          "nSteps": null,
+          "onlyGoState": true,
+          "timebase": "step",
+          "useEyeTime": true
+        },
+        "source_identity": "2d9505ae3162449812d7fa378b23b2cf784be4074403bd49f8d5e2e7e99c5708"
+      },
+      "raw_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\pool\\99a81f57bba72c8ae127\\pooled_session.mat",
+      "stage": "model_input"
+    },
+    {
+      "action": "reuse",
+      "all_trial_fit": true,
+      "cycles": 128,
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f",
+      "expected_conditions": 6,
+      "expected_trials": 43,
+      "identity": {
+        "cycles": 128,
+        "fold_policy": "condition_balanced",
+        "input_sha256": "28276a60122c7bd171e18ce24c48580becb8337d7b9eb699ef5b94822eebf7b6",
+        "maxiter": 160,
+        "model": {
+          "all_trial_helper_sha256": "d46aa2f4b57a29e65395d35014e097f7e14e506bae6d39738faf3eda8a25d3bc",
+          "base_defaults": {
+            "beta_velocity_bounds": [
+              0.0,
+              3.0
+            ],
+            "initial_sensory_sd": 0.001,
+            "p_switch_bounds": [
+              0.0001,
+              0.5
+            ],
+            "sensorimotor_latency_bounds_ms": [
+              60.0,
+              200.0
+            ],
+            "sensory_sd_bounds": [
+              0.001,
+              30.0
+            ],
+            "sigma_bounds": [
+              0.001,
+              15.0
+            ]
+          },
+          "sm3_defaults": {
+            "difficulty_slope_bounds": [
+              0.0,
+              3.0
+            ],
+            "exclusion_radius": 4.0,
+            "hazard_rate_bounds": [
+              0.001,
+              20.0
+            ],
+            "initial_acquisition_rate": 2.0,
+            "initial_loss_rate": 0.1,
+            "initial_tracking_probability": 0.99,
+            "integration_step": 0.2,
+            "near_target_floor": 0.01,
+            "transition_width": 0.5
+          },
+          "source_hashes": {
+            "human/fit_human_sm3.py": "6eaa56ae33ce84db9a457e8efd357a97eb95f95b141bb3347d194e480994a446",
+            "human/sm3_full_fit.py": "d46aa2f4b57a29e65395d35014e097f7e14e506bae6d39738faf3eda8a25d3bc",
+            "lqg-main/notebooks/cops_eye.py": "52271416d3e2f7103073bcb63124a474d9d19f75f3a96d6d9d9b8ea4b92768c1",
+            "lqg-main/notebooks/sm.py": "e803b8cb3cdfb3d011740cb42c154d27958cdbfb937439b0ef376cfcfe84c23b",
+            "lqg-main/notebooks/tid.py": "3c5563cd4517a57359f807115f341887d4598e062437293b104d4dedd901a219"
+          }
+        },
+        "n_folds": 5,
+        "seed": 20261124,
+        "source_sha256": "2d9505ae3162449812d7fa378b23b2cf784be4074403bd49f8d5e2e7e99c5708",
+        "starts": 3
+      },
+      "input_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\model_input\\1039f4737fbb664bb4b2\\session_model_inputs.mat",
+      "jobs": 3,
+      "mapping_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\pool\\99a81f57bba72c8ae127\\pooled_trial_mapping.csv",
+      "maxiter": 160,
+      "n_folds": 5,
+      "seed": 20261124,
+      "session_balanced": false,
+      "source_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\pool\\99a81f57bba72c8ae127\\pooled_session.mat",
+      "stage": "fit",
+      "starts": 3
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\ccg\\f32a36110704f63ac7ca",
+      "identity": {
+        "code": "0a775ab13747ae12dc83e3ad491c20fc09d06dbe9820514ec3694e8ff4b850a9",
+        "options": {
+          "aggregateMode": "trial",
+          "ccgTimebase": "step",
+          "ccgWindowSec": [
+            -0.5,
+            1.5
+          ],
+          "demeanMode": "chunk",
+          "interpBlinkSec": 0,
+          "lowpassHz": 2,
+          "minChunkSec": 0.1,
+          "minTrackingSec": 0.1,
+          "stepClockOffsetSec": 0,
+          "targetStepTimingMode": "frame",
+          "trackingBridgeMaxSec": 0
+        },
+        "sidecar_sha256": "21855a61c852c6499fbf22c55590c1f14af752ff6e77a2d5256655fdacb64d66"
+      },
+      "input_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\model_input\\1039f4737fbb664bb4b2\\session_model_inputs.mat",
+      "prediction_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f\\heldout_predictions.mat",
+      "source_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\pool\\99a81f57bba72c8ae127\\pooled_session.mat",
+      "stage": "ccg"
+    },
+    {
+      "action": "reuse",
+      "ccg_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\ccg\\f32a36110704f63ac7ca",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\figures\\8d3a7d56d3657e51af9c",
+      "fit_dir": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f",
+      "identity": {
+        "ccg_identity": {
+          "code": "0a775ab13747ae12dc83e3ad491c20fc09d06dbe9820514ec3694e8ff4b850a9",
+          "options": {
+            "aggregateMode": "trial",
+            "ccgTimebase": "step",
+            "ccgWindowSec": [
+              -0.5,
+              1.5
+            ],
+            "demeanMode": "chunk",
+            "interpBlinkSec": 0,
+            "lowpassHz": 2,
+            "minChunkSec": 0.1,
+            "minTrackingSec": 0.1,
+            "stepClockOffsetSec": 0,
+            "targetStepTimingMode": "frame",
+            "trackingBridgeMaxSec": 0
+          },
+          "sidecar_sha256": "21855a61c852c6499fbf22c55590c1f14af752ff6e77a2d5256655fdacb64d66"
+        },
+        "code": "70569af0021d32d0a9d57fb12b2434a96e0637e9464da5a7572e9a36f213869e",
+        "seed": 20261124
+      },
+      "stage": "figures"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\behavior\\62a8ae893390691ad52f",
+      "identity": {
+        "code": {
+          "helpers/computeStepIndices.m": "bb704b158da98aa95ac90b003a2d69cc00acd506ee1785cd94967a9779c89c0c",
+          "helpers/computeTrackedBiasMetricsCoPs.m": "68e569168d9810bd77799e08d39f182ad165a0267fc0f188ddb437104d3860b7",
+          "helpers/detectTrackingSaccadesCoPs.m": "edad016a810bbf958bf7a5458bde4d2e538bbdef11af38979981c6a425c20318",
+          "helpers/getGaussianCenterPx.m": "8e950776f85e235ccc636e361dc95e6ef32e1f7cde87cd62e3523b53f4edec66",
+          "helpers/mapTargetsByStep.m": "4f2865d9fe5a80fbf9c09c6c974a27512515ee168f5fc5bc5fbfc58a021b07af",
+          "helpers/px2deg.m": "80423c45715938474bd6c15c6c201ac4a4e28a5f9f71b1f68598214515b03f5a",
+          "helpers/reconstructEyePx.m": "3e2e3a96061569af4bab4687ad0fd2e1e04a9e11e989af9728befe13a55cb256",
+          "human/compute_human_behavior_trial.m": "d1244ceb2dfa0eb2e84e8d32bc4f5a2652dbe28c2d7b2ec285a86cc3cb7438e4",
+          "human/export_human_behavior.m": "bda896a00d3949740c0e72a6806ba79cd9a49fb5a12d81faecfeefb6f7348412"
+        },
+        "input_sha256": "28276a60122c7bd171e18ce24c48580becb8337d7b9eb699ef5b94822eebf7b6",
+        "sidecar_sha256": "21855a61c852c6499fbf22c55590c1f14af752ff6e77a2d5256655fdacb64d66",
+        "source_sha256": "2d9505ae3162449812d7fa378b23b2cf784be4074403bd49f8d5e2e7e99c5708"
+      },
+      "prediction_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\fit\\9dd59756a358afa68b2f\\heldout_predictions.mat",
+      "source_file": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t004\\_scientific_cache\\pool\\99a81f57bba72c8ae127\\pooled_session.mat",
+      "stage": "behavior"
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "title": "t001 | Session quality report",
+  "subtitle": "t001 | session 2026-11-23 | 2 recordings | 2026-11-27",
+  "footer": "t001 | session 2026-11-23 | 2 recordings | Standard human analysis",
+  "metrics": [
+    {
+      "value": 86,
+      "label": "completed main trials"
+    },
+    {
+      "value": "93.95%",
+      "label": "finite native gaze samples"
+    },
+    {
+      "value": "500 Hz",
+      "label": "native tracker cadence"
+    },
+    {
+      "value": "120.0 Hz",
+      "label": "typical recorded flip cadence"
+    },
+    {
+      "value": 3,
+      "label": "matched calibration epochs"
+    },
+    {
+      "value": 2,
+      "label": "recording-specific reward blocks"
+    }
+  ],
+  "overview": [
+    "This session comprises 2 recordings and 92 saved trial records (86 main; 4 instructionPractice; 2 pre). Main analyses use 86 completed, scored trials; each has two targets.",
+    "Saved target visibility: 0.6, 0.7, 0.8, 0.9, 1. Saved motion coherence: 1. No-background trials remain a separate reference.",
+    "The selected trials cover 2 recording-specific reward blocks and 2 distinct display reward centers. Recording boundaries are marked when multiple recordings are pooled. Original trial indices are preserved in the mapping; analysis indices are unique across recordings."
+  ],
+  "overview_figure": "_qc/figures/qc_overview.png",
+  "overview_caption": "Counts and performance describe this participant. Calibration, timing and inferred-state analyses retain their own denominators.",
+  "pages": [
+    {
+      "title": "Clocks and recording quality",
+      "figure": "_qc/figures/timing_quality.png",
+      "figure_height": 305,
+      "caption": "Completed/scored main trials; observed flips, native gaze clocks and saved estimates remain distinct.",
+      "paragraphs": [
+        "<b>Clock estimates.</b> Saved refresh metadata: 120.00 Hz; median recorded flip cadence: 119.99 Hz. Native tracker cadence: 500 Hz. Saved refresh estimates, target updates and native gaze clocks remain separate.",
+        "<b>Cadence diagnostic.</b> 86 of 86 selected-trial flags fail; median saved missed-refresh-slot count is 257. These are not lost target-step or photodiode bit-error counts. Nominal target updates: 30.00 Hz.",
+        "<b>Independent verification.</b> Native finite-sample support is 93.95% of 833,340 recorded main-trial eye samples. The native clock has 0 recorded gap flags and 0 nonpositive intervals. ADC channel range is -10.00 to -10.00 V; software timestamps alone do not establish physical display onset.",
+        "<b>Matched detailed audit.</b> Sync-active adjacent flips: 17,274 late of 163,598 (10.56%). Median interior target-onset interval: 33.33 ms; median final schedule drift: 0.12 ms; maximum positive drift: 766.76 ms. These pooled medians use individual intervals/trials, not averages of recording medians."
+      ]
+    },
+    {
+      "title": "SM3 fit: data, cross-validation and convergence",
+      "figure": "_fit/sm3_fit_convergence.png",
+      "figure_height": 225,
+      "caption": "All training histories and selected-model held-out scores. Optimizer starts are selected separately per fold using training NLL only.",
+      "paragraphs": [
+        "The existing distance-gated three-state model was jointly fit to 86 whole trials, with 3 frozen folds and 3 starts. 44,758 of 46,440 exported steps were scored; 1,682 remain missing. Included recordings share scientific parameters; every trial restarts its state sequence.",
+        "Filtered MAP labels 7,577 scored steps as non-tracking and 37,181 as a target. Held-out NLL: 4.1518 per observation. 0 start/fold fits reached the cycle budget; 0 report an inner-optimizer failure. Minimum filtered-MAP start agreement: 99.946%. These checks assess numerical stability, not model identification or state accuracy.",
+        "Whole-trial folds are balanced by recording and condition within this one-day session; held-out trials do not test a new recording or day."
+      ],
+      "table": [
+        [
+          "Fold",
+          "Train trials",
+          "Test trials",
+          "Scored steps",
+          "Test NLL",
+          "Start",
+          "Cycles"
+        ],
+        [
+          "1",
+          57,
+          29,
+          15005,
+          "3.9896",
+          2,
+          36
+        ],
+        [
+          "2",
+          57,
+          29,
+          15164,
+          "4.2624",
+          2,
+          25
+        ],
+        [
+          "3",
+          58,
+          28,
+          14589,
+          "4.2037",
+          1,
+          4
+        ]
+      ],
+      "column_widths": [
+        36,
+        62,
+        60,
+        94,
+        87,
+        66,
+        94
+      ]
+    },
+    {
+      "title": "SM3 fitted parameters and interpretation",
+      "figure": "_fit/sm3_fit_parameters.png",
+      "figure_height": 300,
+      "caption": "Sensory SD and reference-step switch probabilities vary by condition. Motor SD, velocity scaling, latency and difficulty-dependent hazard functions are shared across conditions within a fold.",
+      "table": [
+        [
+          "Fold",
+          "Motor SD (deg)",
+          "Velocity scaling beta",
+          "Fitted latency (ms)"
+        ],
+        [
+          1,
+          "0.773",
+          "0.670",
+          "193.64"
+        ],
+        [
+          2,
+          "0.756",
+          "0.318",
+          "200.00"
+        ],
+        [
+          3,
+          "0.770",
+          "0.926",
+          "200.00"
+        ]
+      ],
+      "column_widths": [
+        50,
+        120,
+        150,
+        179
+      ],
+      "paragraphs": [
+        "Parameters at configured bounds: loss background slope, loss visibility slope, sensorimotor_latency_ms. A boundary value is constrained by the fit and is not a measured physiological latency.",
+        "This all-two-target analysis jointly estimates sensory, motor and latency terms without a one-target calibration. Held-out parameters exclude the whole trial, but its gaze still determines its states. Model gaze uses 5-Hz zero-phase filtering, short-blink interpolation and median step aggregation; filtered posterior states therefore do not imply untouched, fully causal raw-gaze processing."
+      ]
+    },
+    {
+      "title": "SM3-based CCG across target visibility",
+      "figure": "figures/sm3_ccg_filtered.png",
+      "figure_height": 350,
+      "caption": "Held-out filtered strict-MAP target states; non-tracking, ties and missing states excluded. Positive lag means gaze follows the inferred tracked target.",
+      "paragraphs": [
+        "Gaze is filtered at 2 Hz. Curves retain the established actual-frame-to-target-step mapping, minimum 0.1-s run/chunk rules, no bridging, and equal-trial aggregation. Bands are pointwise 95% whole-trial bootstrap intervals.",
+        "These are descriptive state-conditioned associations. The same gaze contributes to state inference and zero-phase model preparation has lookahead. Held-out parameters do not make the labels independent tracking validation or establish physiological latency."
+      ]
+    },
+    {
+      "title": "Illustrative native gaze",
+      "figure": "_qc/figures/representative_gaze.png",
+      "figure_height": 300,
+      "caption": "Recording 2026-11-23_1532: source trial 8 = analysis trial 5; source trial 19 = analysis trial 16. Native unfiltered gaze; first six seconds. Targets use saved frame logs.",
+      "paragraphs": [
+        "Examples are selected deterministically at the endpoint visibility conditions. They illustrate acquisition data; SM3 uses separately prepared observations, as described in the model methods."
+      ]
+    },
+    {
+      "title": "Choosing the target closer to reward",
+      "figure": "figures\\behavior_selection.png",
+      "figure_height": 230,
+      "caption": "Dots average eligible trials equally; bars are pointwise 95% whole-trial bootstrap intervals (1,000 draws). n counts eligible trials. The dashed 0.5 line is a reference, not a tested chance model. Table totals use native samples or detected events; these algorithmic saccade-like events have not been individually validated.",
+      "paragraphs": [
+        "Tracking denominator: finite, in-texture native GO samples with scored held-out filtered strict-MAP L/R states and distinct current target distances to each trial's reward center. N, tied maxima, missing predictions and reward ties are excluded. No gaze interpolation/filtering is added.",
+        "Entry-event denominator: exactly one target zone entered (outside at onset, inside at landing; radius 2.5\u00d7saved target radius), with unique reward-nearer target at landing. Existing detector: 30 deg/s, 1 deg smoothed amplitude, 8 ms\u20135 s sample support, five-sample smoothing. NaNs, gaps and off-texture segments split detection; events do not require SM3 tracking.",
+        "Sensitivity only: 202/927 primary entries exceed 1000 deg/s peak speed. The right panel excludes them using this operational QC limit, not a validated physiological cutoff. The legacy primary remains unchanged.",
+        "Disjoint sample exclusions (invalid gaze first): invalid/out of bounds 50,169; missing model 0; N 113,362; MAP ties 0; reward ties/invalid 0. Event exclusions: neither entry 2,304; both 27; reward ties 0; invalid geometry 0."
+      ],
+      "table": [
+        [
+          "Visibility",
+          "Tracking nearer / samples",
+          "Primary nearer / entries",
+          "QC nearer / entries",
+          "Trials track / primary / QC"
+        ],
+        [
+          "0.6",
+          "39542 / 95,177",
+          "57 / 121",
+          "52 / 106",
+          "14 / 14 / 14"
+        ],
+        [
+          "0.7",
+          "42506 / 82,393",
+          "81 / 127",
+          "65 / 104",
+          "13 / 13 / 13"
+        ],
+        [
+          "0.8",
+          "60019 / 124,538",
+          "86 / 182",
+          "66 / 142",
+          "19 / 19 / 19"
+        ],
+        [
+          "0.9",
+          "61015 / 140,142",
+          "101 / 194",
+          "76 / 150",
+          "18 / 18 / 18"
+        ],
+        [
+          "1",
+          "24022 / 50,353",
+          "40 / 91",
+          "29 / 65",
+          "7 / 7 / 7"
+        ],
+        [
+          "No bg 1",
+          "36452 / 121,668",
+          "64 / 212",
+          "46 / 158",
+          "15 / 15 / 15"
+        ]
+      ],
+      "column_widths": [
+        63,
+        111,
+        104,
+        104,
+        100
+      ]
+    },
+    {
+      "title": "Tracking-state gaze bias by visibility and coherence",
+      "figure": "figures\\behavior_tracking_bias.png",
+      "figure_height": 230,
+      "caption": "Gaze minus the current displayed inferred target, with no latency correction. Positive projections point toward the named center; they do not establish causal reward attraction. Within-state saccades are included, matching the existing HMM override metric. Controls are geometric projections, not statistical causal adjustments.",
+      "paragraphs": [
+        "The existing bias helper projects unfiltered native gaze error on the same valid tracking-choice sample mask toward reward, toward screen center, and along the reward direction orthogonal to the screen-center direction. Undefined/zero-length axes are excluded separately. Dots average each trial's mean equally; intervals resample whole trials with states fixed.",
+        "Motion coherence is constant at 1; these data support no coherence trend. Zero reward-axis samples: 0. This is a same-gaze-conditioned description, not independent tracking validation or population inference."
+      ],
+      "table": [
+        [
+          "Condition",
+          "Reward bias deg [95% CI]",
+          "Trials / native samples"
+        ],
+        [
+          "0.6",
+          "1.133 [0.671, 1.620]",
+          "14 / 95,177"
+        ],
+        [
+          "0.7",
+          "0.437 [0.154, 0.702]",
+          "13 / 82,393"
+        ],
+        [
+          "0.8",
+          "0.325 [0.088, 0.545]",
+          "19 / 124,538"
+        ],
+        [
+          "0.9",
+          "0.088 [-0.133, 0.341]",
+          "18 / 140,142"
+        ],
+        [
+          "1",
+          "-0.024 [-0.316, 0.310]",
+          "7 / 50,353"
+        ],
+        [
+          "No bg 1",
+          "-0.277 [-0.469, -0.097]",
+          "15 / 121,668"
+        ]
+      ],
+      "column_widths": [
+        100,
+        230,
+        144
+      ]
+    },
+    {
+      "title": "Calibration epoch 1: t01_15.31.EyeCal.mat",
+      "figure": "_calibration/calibration_epoch_1.png",
+      "figure_height": 340,
+      "caption": "Recording 2026-11-23_1532; 50 presentations. Applied to 25 main trials (analysis indices 1-25); original source indices 4-28.",
+      "paragraphs": [
+        "Each eye retains its own measured offset and radial error. Repeated location measurements remain separate. Later calibrations are not retroactively applied to earlier trials."
+      ],
+      "table": [
+        [
+          "Eye",
+          "Valid n",
+          "Median error (deg)",
+          "95th pct (deg)",
+          "Max (deg)",
+          "Median SD X (px)",
+          "Median SD Y (px)"
+        ],
+        [
+          "Right",
+          50,
+          "1.08",
+          "2.35",
+          "3.18",
+          "1.19",
+          "1.30"
+        ],
+        [
+          "Left",
+          50,
+          "0.92",
+          "2.41",
+          "2.95",
+          "1.24",
+          "1.30"
+        ]
+      ],
+      "column_widths": [
+        44,
+        42,
+        83,
+        72,
+        60,
+        98,
+        100
+      ]
+    },
+    {
+      "title": "Calibration epoch 2: t01_15.45.EyeCal.mat",
+      "figure": "_calibration/calibration_epoch_2.png",
+      "figure_height": 340,
+      "caption": "Recording 2026-11-23_1532; 50 presentations. Applied to 13 main trials (analysis indices 26-38); original source indices 29-41.",
+      "paragraphs": [
+        "Each eye retains its own measured offset and radial error. Repeated location measurements remain separate. Later calibrations are not retroactively applied to earlier trials."
+      ],
+      "table": [
+        [
+          "Eye",
+          "Valid n",
+          "Median error (deg)",
+          "95th pct (deg)",
+          "Max (deg)",
+          "Median SD X (px)",
+          "Median SD Y (px)"
+        ],
+        [
+          "Right",
+          50,
+          "0.91",
+          "1.65",
+          "2.72",
+          "1.41",
+          "1.69"
+        ],
+        [
+          "Left",
+          50,
+          "0.77",
+          "1.76",
+          "2.30",
+          "1.16",
+          "1.26"
+        ]
+      ],
+      "column_widths": [
+        44,
+        42,
+        83,
+        72,
+        60,
+        98,
+        100
+      ]
+    },
+    {
+      "title": "Calibration epoch 3: t001_16.16.EyeCal.mat",
+      "figure": "_calibration/calibration_epoch_3.png",
+      "figure_height": 340,
+      "caption": "Recording 2026-11-23_1617; 50 presentations. Applied to 48 main trials (analysis indices 39-86); original source indices 4-51.",
+      "paragraphs": [
+        "Each eye retains its own measured offset and radial error. Repeated location measurements remain separate. Later calibrations are not retroactively applied to earlier trials."
+      ],
+      "table": [
+        [
+          "Eye",
+          "Valid n",
+          "Median error (deg)",
+          "95th pct (deg)",
+          "Max (deg)",
+          "Median SD X (px)",
+          "Median SD Y (px)"
+        ],
+        [
+          "Right",
+          50,
+          "1.35",
+          "2.73",
+          "3.19",
+          "1.27",
+          "1.75"
+        ],
+        [
+          "Left",
+          50,
+          "1.07",
+          "2.33",
+          "2.55",
+          "1.33",
+          "1.44"
+        ]
+      ],
+      "column_widths": [
+        44,
+        42,
+        83,
+        72,
+        60,
+        98,
+        100
+      ]
+    },
+    {
+      "title": "Methods and reproducibility",
+      "table": [
+        [
+          "Item",
+          "Choice"
+        ],
+        [
+          "Input",
+          "1 session, 2 recordings, 86 completed/scored main trials; explicit source/analysis trial mapping."
+        ],
+        [
+          "Geometry",
+          "1920 x 1080 pixels; 54.00 cm monitor; 65.00 cm viewing distance."
+        ],
+        [
+          "Native gaze",
+          "Already calibrated pixels; original tracker/PTB anchors; mean available eyes; original per-trial calibration."
+        ],
+        [
+          "SM3",
+          "Existing distance-gated three-state model; joint sensory/motor/latency pilot fit; fixed initial-left/right identities; whole-trial CV."
+        ],
+        [
+          "State-conditioned CCG",
+          "Strict MAP L/R runs; N/ties/missing excluded; no bridging; 0.1-s minimum; 2-Hz gaze; step timebase; equal-trial aggregate."
+        ],
+        [
+          "Uncertainty",
+          "1,000 whole-trial bootstrap resamples within condition (seed 20261124); pointwise 95% bands require at least two supported trials. Fitted states/parameters are fixed; no population or new-session inference."
+        ],
+        [
+          "Calibration",
+          "3 matched epochs; each retains its own source, validation presentations and main-trial coverage."
+        ],
+        [
+          "Limits",
+          "Within-participant, same-gaze-conditioned descriptions; no physiological latency, population or causal reward-effect claims."
+        ]
+      ],
+      "column_widths": [
+        102,
+        397
+      ],
+      "paragraphs": [
+        "Raw recordings and frozen scientific results remain unchanged. Per-trial calibration, reward location, clocks and source identities are retained. Trial sequences remain independent across trials and recording boundaries.",
+        "The report manifest records final artifact hashes. Generation provenance records code and scientific inputs; tables retain original and analysis trial identities. Detailed selection exclusions and detector settings accompany their respective pages and exported tables.",
+        "Behavior uses finite native GO gaze and held-out filtered strict-MAP states. Target-entry saccades use the existing native detector, not state switches. Choice fractions condition on explicit eligible samples/events; bias uses current target positions without latency correction. Trial means and whole-trial intervals are descriptive and state-conditioned. Full criteria, exclusions, source hashes and zero-denominator conditions are retained in the behavior artifacts."
+      ]
+    }
+  ]
+}
