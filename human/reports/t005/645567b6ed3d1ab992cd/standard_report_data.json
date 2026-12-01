@@ -1,0 +1,2662 @@
+{
+  "base_content": {
+    "title": "t005 | Session quality report",
+    "subtitle": "t005 | session 2026-11-30 | 1 recording | 2026-11-30",
+    "footer": "t005 | session 2026-11-30 | 1 recording | Standard human analysis",
+    "metrics": [
+      {
+        "value": 65,
+        "label": "SM3-eligible two-target trials"
+      },
+      {
+        "value": "99.94%",
+        "label": "finite eligible-trial gaze samples"
+      },
+      {
+        "value": "500 Hz",
+        "label": "native tracker cadence"
+      },
+      {
+        "value": "120.0 Hz",
+        "label": "typical recorded flip cadence"
+      },
+      {
+        "value": 1,
+        "label": "matched calibration epochs"
+      },
+      {
+        "value": 1,
+        "label": "recording-specific reward blocks"
+      }
+    ],
+    "overview": [
+      "This session comprises 1 recording: 71 main attempts, 71 completed main trials and 65 eligible two-target trials. SM3 excludes 6 single-target and 0 aborted/unscored main attempts. 1 recordings contribute model trials; zero-eligible recordings remain in the inventory. The full inventory contains 72 saved trial records (71 main; 1 pre); detailed QC covers 72 saved records in the contributing files.",
+      "Saved target visibility: 0.8, 0.85, 0.9, 0.95, 1. Saved motion coherence: 1. No-background trials remain a separate reference.",
+      "The selected trials cover 1 recording-specific reward blocks and 1 distinct display reward centers. Recording boundaries are marked when multiple recordings are pooled. Original trial indices are preserved in the mapping; analysis indices are unique across recordings."
+    ],
+    "overview_figure": "_qc/figures/qc_overview.png",
+    "overview_caption": "Counts and performance describe this participant. Calibration, timing and inferred-state analyses retain their own denominators. Plot labels identify contributing recordings: R1 = 13:15.",
+    "pages": [
+      {
+        "title": "Clocks and recording quality",
+        "figure": "_qc/figures/timing_quality.png",
+        "figure_height": 305,
+        "caption": "Completed/scored main trials; observed flips, native gaze clocks and saved estimates remain distinct. Plot labels identify contributing recordings: R1 = 13:15.",
+        "paragraphs": [
+          "<b>Clock estimates.</b> Saved refresh metadata: 120.00 Hz; median recorded flip cadence: 120.00 Hz. Native tracker cadence: 500 Hz. Saved refresh estimates, target updates and native gaze clocks remain separate.",
+          "<b>Cadence diagnostic.</b> 61 of 65 selected-trial flags fail; median saved missed-refresh-slot count is 6. These are not lost target-step or photodiode bit-error counts. Nominal target updates: 30.00 Hz.",
+          "<b>Independent verification.</b> Native finite-sample support is 99.94% of 629,507 recorded main-trial eye samples. The native clock has 0 recorded gap flags and 0 nonpositive intervals. ADC channel range is 0.01 to 0.92 V; software timestamps alone do not establish physical display onset.",
+          "<b>Matched detailed audit.</b> Sync-active adjacent flips: 385 late of 139,720 (0.28%). Median interior target-onset interval: 33.33 ms; median final schedule drift: 0.11 ms; maximum positive drift: 58.38 ms. These pooled medians use individual intervals/trials, not averages of recording medians."
+        ]
+      },
+      {
+        "title": "Methods and reproducibility",
+        "table": [
+          [
+            "Item",
+            "Choice"
+          ],
+          [
+            "Input",
+            "1 session, 1 recording (1 contributing), 65 completed/scored two-target model trials; explicit source/analysis trial mapping."
+          ],
+          [
+            "Geometry",
+            "1920 x 1080 pixels; 54.00 cm monitor; 65.00 cm viewing distance."
+          ],
+          [
+            "Native gaze",
+            "Already calibrated pixels; original tracker/PTB anchors; mean available eyes; original per-trial calibration."
+          ],
+          [
+            "SM3",
+            "Existing distance-gated three-state model; joint sensory/motor/latency pilot fit; fixed initial-left/right identities; whole-trial CV."
+          ],
+          [
+            "State-conditioned CCG",
+            "Strict MAP L/R runs; N/ties/missing excluded; no bridging; 0.1-s minimum; 2-Hz gaze; step timebase; equal-trial aggregate."
+          ],
+          [
+            "Uncertainty",
+            "1,000 whole-trial resamples within condition; seed 20261124; pointwise bands; fitted states/models held fixed."
+          ],
+          [
+            "Calibration",
+            "1 matched epochs; each retains its own source, validation presentations and main-trial coverage."
+          ],
+          [
+            "Limits",
+            "Within-participant, same-gaze-conditioned descriptions; no physiological latency, population or causal reward-effect claims."
+          ]
+        ],
+        "column_widths": [
+          102,
+          397
+        ],
+        "paragraphs": [
+          "One participant; a session is one recording day and may contain multiple raw recordings. Recordings are pooled as independent trial sequences, with original per-trial clocks, calibration, targets and source mapping retained. Equal-trial summaries weight trials rather than recordings equally.",
+          "Whole-trial folds are frozen before fitting and balanced by condition. This evaluates held-out trials within included recordings, not a new recording or day. Condition-stratified whole trials; a recording/condition cell has fewer than two trials or only one recording is selected.",
+          "Strict held-out three-state MAP defines tracking; non-tracking/ties/missing steps are excluded from CCG runs. Minimum retained target-run duration is 0.1 s, with no bridging. CCG separately uses 2-Hz gaze filtering, no blink interpolation, actual frame-step target mapping, step aggregation and equal-trial means.",
+          "Pointwise whole-trial CCG bootstrap intervals condition on the fitted models and inferred states; they exclude refitting and between-participant uncertainty. Gaze-derived state selection is not independent behavioral validation; CCG peaks and fitted latency terms are not physiological latency measurements.",
+          "Calibration arrows use saved numeric target/gaze means and signed errors from the matching companion MAT validation summary. Calibration validation accuracy and within-fixation spread are distinct from task-tracking precision. No raw gaze stream or participant free text is copied into report data."
+        ]
+      }
+    ]
+  },
+  "fit_pages": [
+    {
+      "title": "SM3 fit: data, cross-validation and convergence",
+      "figure": "_fit/sm3_fit_convergence.png",
+      "figure_height": 225,
+      "caption": "All training histories and selected-model held-out scores. Starts are selected per fold using training NLL only. NA cells contain no held-out observations; observation-weighted NLL aggregates exclude those cells rather than assigning zero NLL.",
+      "paragraphs": [
+        "The existing distance-gated three-state model was jointly fit to 65 whole trials, with 5 frozen folds and 3 starts. 35,100 of 35,100 exported steps were scored; 0 remain missing. Included recordings share scientific parameters; every trial restarts its state sequence.",
+        "Filtered MAP labels 369 scored steps as non-tracking and 34,731 as a target. Held-out NLL: 2.3787 per observation. 0 start/fold fits reached the cycle budget; 0 report an inner-optimizer failure. Minimum filtered-MAP start agreement: 99.991%. These checks assess numerical stability, not model identification or state accuracy.",
+        "Whole-trial folds are balanced by condition within the included recording(s); held-out trials do not test a new recording or day. Condition-stratified whole trials; a recording/condition cell has fewer than two trials or only one recording is selected.",
+        "Eligibility: 71 main attempts, 71 completed main trials, and 65 completed/scored two-target model trials. Excluded from SM3: 6 single-target main trials and 0 aborted/unscored main attempts. 1 of 1 recordings contribute eligible trials."
+      ],
+      "table": [
+        [
+          "Fold",
+          "Train trials",
+          "Test trials",
+          "Scored steps",
+          "Test NLL",
+          "Start",
+          "Cycles"
+        ],
+        [
+          "1",
+          52,
+          13,
+          7020,
+          "2.2579",
+          1,
+          38
+        ],
+        [
+          "2",
+          52,
+          13,
+          7020,
+          "2.3919",
+          2,
+          38
+        ],
+        [
+          "3",
+          52,
+          13,
+          7020,
+          "2.5975",
+          2,
+          24
+        ],
+        [
+          "4",
+          52,
+          13,
+          7020,
+          "2.3321",
+          2,
+          36
+        ],
+        [
+          "5",
+          52,
+          13,
+          7020,
+          "2.3138",
+          2,
+          40
+        ]
+      ],
+      "column_widths": [
+        36,
+        62,
+        60,
+        94,
+        87,
+        66,
+        94
+      ]
+    },
+    {
+      "title": "SM3 final all-trial parameters and interpretation",
+      "figure": "_fit/sm3_fit_parameters.png",
+      "figure_height": 280,
+      "caption": "Final parameter estimates come from a separate fit to all eligible trials, never an average or selection of fold estimates. The fitted switch parameter is not an observed switch rate or bout duration. CV states used elsewhere remain held out.",
+      "table": [
+        [
+          "Fit",
+          "Motor SD (deg)",
+          "Velocity scaling beta",
+          "Fitted latency (ms)"
+        ],
+        [
+          "All 65 trials",
+          "0.368",
+          "0.531",
+          "200.00"
+        ]
+      ],
+      "column_widths": [
+        50,
+        120,
+        150,
+        179
+      ],
+      "paragraphs": [
+        "All-trial training NLL: 2.3658 per observation; selected start 2 using training NLL only. Selected optimization converged: True; all starts converged: True; all inner optimizers successful: True. These are in-sample fit diagnostics, not held-out performance.",
+        "Parameters at configured bounds: loss background slope, p_switch, sensorimotor_latency_ms. A boundary value is constrained by the fit and is not a measured physiological latency.",
+        "This all-two-target analysis jointly estimates sensory, motor and latency terms without a one-target calibration. Model gaze uses 5-Hz zero-phase filtering, short-blink interpolation and median step aggregation. Final all-trial estimates do not replace held-out states in CCG or behavior summaries."
+      ]
+    }
+  ],
+  "state_pages": [
+    {
+      "title": "SM3 held-out tracking and nontracking time",
+      "figure": "_states/sm3_state_time.png",
+      "figure_height": 245,
+      "caption": "Bars partition all actual GO time; table state fractions condition on scored time. These are time-weighted pooled summaries, not step counts or averages of trial percentages. Posterior-weighted occupancy is primary; strict-MAP labels are descriptive. Gray time is not nontracking. All scored steps contribute; the CCG minimum-run filter is not applied.",
+      "paragraphs": [
+        "Original frame timestamps cover 1175.48 s of GO; 1175.48 s have scored model observations. Masked model support: 0.00 s; native timestamp gaps: 0.00 s; unmapped frame support: 0.00 s. Tracking means L or R; N means nontracking. MAP tied maxima remain separate (0.000 s).",
+        "Each scored step's posterior describes its entire displayed interval; substep gaze-sampling support is not resolved. L/R identify the initially left/right targets, fixed through crossings. Only held-out filtered CV states are used; the all-trial fit supplies no labels here. Prepared gaze includes zero-phase preprocessing, so these are model-based descriptions, not independent validation."
+      ],
+      "table": [
+        [
+          "Condition",
+          "GO / scored s",
+          "Posterior T / N (scored)",
+          "MAP T / N (scored)"
+        ],
+        [
+          "Overall",
+          "1175.5 / 1175.5",
+          "0.990 / 0.010",
+          "0.990 / 0.010"
+        ],
+        [
+          "v=0.8",
+          "271.3 / 271.3",
+          "0.980 / 0.020",
+          "0.980 / 0.020"
+        ],
+        [
+          "v=0.85",
+          "253.2 / 253.2",
+          "0.985 / 0.015",
+          "0.986 / 0.014"
+        ],
+        [
+          "v=0.9",
+          "162.8 / 162.8",
+          "0.996 / 0.004",
+          "0.996 / 0.004"
+        ],
+        [
+          "v=0.95",
+          "289.3 / 289.3",
+          "0.995 / 0.005",
+          "0.995 / 0.005"
+        ],
+        [
+          "v=1",
+          "108.5 / 108.5",
+          "0.994 / 0.006",
+          "0.994 / 0.006"
+        ],
+        [
+          "No bg",
+          "90.4 / 90.4",
+          "0.996 / 0.004",
+          "0.997 / 0.003"
+        ]
+      ],
+      "column_widths": [
+        75,
+        120,
+        145,
+        145
+      ]
+    },
+    {
+      "title": "SM3 held-out switching and observed bouts",
+      "figure": "_states/sm3_state_switches.png",
+      "figure_height": 235,
+      "caption": "Expected counts come from authentic filtered pairwise state posteriors, not multiplied marginals. Matrix rows normalize expected counts across the observed variable-duration intervals; self-transitions remain included. Rates divide by the matching origin-state exposure and use a log axis; table values are linear.",
+      "paragraphs": [
+        "Eligible adjacent intervals: 35,035, spanning 1170.50 s. Expected L/R target switches: 5.61; tracking losses: 13.12; acquisitions: 37.48. Strict-MAP descriptive counts are 32, 37, and 51, respectively. No transition crosses a trial, missing observation, nonconsecutive saved step, or native tracker gap. Late but valid display intervals remain included.",
+        "MAP bouts are observed fragments censored at trial/gap/missing/tied-state edges, not fitted switch probabilities converted to durations. Nontracking: median 0.133 s, 51 fragments (14 edge-censored); Tracking: median 12.475 s, 102 fragments (82 edge-censored). These summaries do not identify physical saccades or physiological latency."
+      ],
+      "table": [
+        [
+          "Condition",
+          "L/R switches / T s",
+          "Tracking losses / T s",
+          "Acquisitions / N s",
+          "T / N origin seconds"
+        ],
+        [
+          "Overall",
+          "0.005",
+          "0.011",
+          "2.961",
+          "1157.836 / 12.660"
+        ],
+        [
+          "v=0.8",
+          "0.003",
+          "0.008",
+          "1.177",
+          "264.577 / 5.537"
+        ],
+        [
+          "v=0.85",
+          "0.007",
+          "0.011",
+          "3.206",
+          "248.201 / 3.902"
+        ],
+        [
+          "v=0.9",
+          "0.004",
+          "0.001",
+          "2.698",
+          "161.363 / 0.712"
+        ],
+        [
+          "v=0.95",
+          "0.006",
+          "0.013",
+          "5.622",
+          "286.580 / 1.535"
+        ],
+        [
+          "v=1",
+          "0.007",
+          "0.011",
+          "6.620",
+          "107.375 / 0.671"
+        ],
+        [
+          "No bg",
+          "1.9e-06",
+          "0.033",
+          "11.410",
+          "89.740 / 0.303"
+        ]
+      ],
+      "column_widths": [
+        65,
+        105,
+        105,
+        105,
+        105
+      ]
+    }
+  ],
+  "calibration_pages": [
+    {
+      "title": "Calibration epoch 1: t005_13.15.EyeCal.mat",
+      "figure": "_calibration/calibration_epoch_1.png",
+      "figure_height": 340,
+      "caption": "Recording 2026-11-30_1315; 50 presentations. Applied to 65 main trials (analysis indices 2-72); original source indices 2-72.",
+      "paragraphs": [
+        "Each eye retains its own measured offset and radial error. Repeated location measurements remain separate. Later calibrations are not retroactively applied to earlier trials."
+      ],
+      "table": [
+        [
+          "Eye",
+          "Valid n",
+          "Median error (deg)",
+          "95th pct (deg)",
+          "Max (deg)",
+          "Median SD X (px)",
+          "Median SD Y (px)"
+        ],
+        [
+          "Right",
+          50,
+          "1.28",
+          "2.06",
+          "2.11",
+          "1.05",
+          "1.27"
+        ],
+        [
+          "Left",
+          50,
+          "0.76",
+          "1.86",
+          "2.35",
+          "0.97",
+          "1.08"
+        ]
+      ],
+      "column_widths": [
+        44,
+        42,
+        83,
+        72,
+        60,
+        98,
+        100
+      ]
+    }
+  ],
+  "native_page": {
+    "title": "Illustrative native gaze",
+    "figure": "_qc/figures/representative_gaze.png",
+    "figure_height": 300,
+    "caption": "Recording 2026-11-30_1315: source trial 5 = analysis trial 5; source trial 9 = analysis trial 9. Native unfiltered gaze; first six seconds. Targets use saved frame logs.",
+    "paragraphs": [
+      "Examples are selected deterministically at the first contributing recording's endpoint visibility levels. Native gaze is unfiltered; gaps are retained. SM3 uses separate prepared observations."
+    ]
+  },
+  "methods_notes": [
+    "One participant; a session is one recording day and may contain multiple raw recordings. Recordings are pooled as independent trial sequences, with original per-trial clocks, calibration, targets and source mapping retained. Equal-trial summaries weight trials rather than recordings equally.",
+    "Whole-trial folds are frozen before fitting and balanced by condition. This evaluates held-out trials within included recordings, not a new recording or day. Condition-stratified whole trials; a recording/condition cell has fewer than two trials or only one recording is selected.",
+    "Strict held-out three-state MAP defines tracking; non-tracking/ties/missing steps are excluded from CCG runs. Minimum retained target-run duration is 0.1 s, with no bridging. CCG separately uses 2-Hz gaze filtering, no blink interpolation, actual frame-step target mapping, step aggregation and equal-trial means.",
+    "Pointwise whole-trial CCG bootstrap intervals condition on the fitted models and inferred states; they exclude refitting and between-participant uncertainty. Gaze-derived state selection is not independent behavioral validation; CCG peaks and fitted latency terms are not physiological latency measurements.",
+    "Calibration arrows use saved numeric target/gaze means and signed errors from the matching companion MAT validation summary. Calibration validation accuracy and within-fixation spread are distinct from task-tracking precision. No raw gaze stream or participant free text is copied into report data."
+  ],
+  "metrics": {
+    "participant": "t005",
+    "nSessions": 1,
+    "nRecordings": 1,
+    "nContributingRecordings": 1,
+    "selectionSummary": {
+      "aborted_or_unscored_main": 0,
+      "completed_main_attempts": 71,
+      "main_attempts": 71,
+      "one_target_main": 6,
+      "sm3_eligible_trials": 65,
+      "unsupported_target_main": 6
+    },
+    "sessionDates": [
+      "2026-11-30"
+    ],
+    "recordingDates": [
+      "2026-11-30"
+    ],
+    "nSavedTrials": 72,
+    "nSavedTrialsScope": "All inventoried recordings, including zero-eligible recordings",
+    "phaseCounts": {
+      "main": 71,
+      "pre": 1
+    },
+    "nContributingSavedTrials": 72,
+    "contributingPhaseCounts": {
+      "main": 71,
+      "pre": 1
+    },
+    "foldPolicy": "condition_balanced",
+    "foldPolicyNote": "Condition-stratified whole trials; a recording/condition cell has fewer than two trials or only one recording is selected",
+    "nMainTrials": 65,
+    "nNativeMainSamples": 629507,
+    "weightedFiniteNativeFraction": 0.9993566394019447,
+    "conditionCounts": [
+      {
+        "background": 1,
+        "visibility": 0.8,
+        "nTrialsRequested": 15,
+        "groupIndex": 1
+      },
+      {
+        "background": 1,
+        "visibility": 0.85,
+        "nTrialsRequested": 14,
+        "groupIndex": 2
+      },
+      {
+        "background": 1,
+        "visibility": 0.9,
+        "nTrialsRequested": 9,
+        "groupIndex": 3
+      },
+      {
+        "background": 1,
+        "visibility": 0.95,
+        "nTrialsRequested": 16,
+        "groupIndex": 4
+      },
+      {
+        "background": 1,
+        "visibility": 1.0,
+        "nTrialsRequested": 6,
+        "groupIndex": 5
+      },
+      {
+        "background": -1,
+        "visibility": 1.0,
+        "nTrialsRequested": 5,
+        "groupIndex": 6
+      }
+    ],
+    "nRecordingSpecificRewardBlocks": 1,
+    "rewardCentersPx": [
+      {
+        "rewardCenterDisplayXpx": 1038.5,
+        "rewardCenterDisplayYpx": 518.5
+      }
+    ],
+    "storedQcRewardCentersPx": [
+      {
+        "rewardCenterXpx": 612,
+        "rewardCenterYpx": 512
+      }
+    ],
+    "rewardCenterSource": "Frozen model input trialMeta.rewardCenterPx from getGaussianCenterPx; absolute display pixels.",
+    "calibrationEpochs": [
+      {
+        "epochId": 1,
+        "calibrationSavedAtPTB": 1796062512.345441,
+        "calibrationFile": "C:\\Users\\zajkowskiwk\\Documents\\cops-data\\data\\human\\t005\\2026.11.30\\t005_13.15.EyeCal\\t005_13.15.EyeCal.mat",
+        "sourceSha256": "708d4db03e47a745ed2e4166a628fd539963a6415510b77a9e1b61dcc10ba918",
+        "rawSourceSha256": "1400afe474735b7fd5bd405cbbe7a3681452529c446f08aaaf5d821a3489fc79",
+        "firstOriginalTrialIndex": 2,
+        "lastOriginalTrialIndex": 72,
+        "originalTrialIndices": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72
+        ],
+        "nMainTrials": 65,
+        "validationPresentations": 50,
+        "medianRightRadialErrorDeg": 1.2793458791277161,
+        "medianLeftRadialErrorDeg": 0.7627881637493275,
+        "maxRightRadialErrorDeg": 2.109343001415874,
+        "maxLeftRadialErrorDeg": 2.350562284871323,
+        "sourceEpochId": 1,
+        "sessionIndex": 1,
+        "sessionId": "2026-11-30_1315",
+        "globalTrialIndices": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72
+        ]
+      }
+    ],
+    "timing": {
+      "sources": [
+        {
+          "sessionId": "2026-11-30_1315",
+          "nActiveIntervals": 139720,
+          "nLateIntervals": 385,
+          "missedRefreshSlots": 422,
+          "summaryPath": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\timing\\c5e35b79bc8e74db84ae\\timing_summary.json",
+          "maximumPositiveScheduleDriftMs": 58.37918917338048,
+          "maximumFinalScheduleDriftMs": 8.441988627115649
+        }
+      ],
+      "nSourcesSupplied": 1,
+      "nSourcesExpected": 1,
+      "allSourcesSupplied": true,
+      "nActiveIntervals": 139720,
+      "nLateIntervals": 385,
+      "medianActiveIntervalMs": 8.3334445953369,
+      "nInteriorTargetIntervals": 34970,
+      "medianInteriorTargetIntervalMs": 33.333539962768555,
+      "medianFinalScheduleDriftMs": 0.112597147623461,
+      "maximumPositiveScheduleDriftMs": 58.37918917338048
+    },
+    "fit": {
+      "schema": "human-standard-fit-audit-v1",
+      "config": {
+        "background_noise_gt": null,
+        "base_defaults": {
+          "beta_velocity_bounds": [
+            0.0,
+            3.0
+          ],
+          "initial_sensory_sd": 0.001,
+          "p_switch_bounds": [
+            0.0001,
+            0.5
+          ],
+          "sensorimotor_latency_bounds_ms": [
+            60.0,
+            200.0
+          ],
+          "sensory_sd_bounds": [
+            0.001,
+            30.0
+          ],
+          "sigma_bounds": [
+            0.001,
+            15.0
+          ]
+        },
+        "block_cycles": 128,
+        "block_tol": 1e-06,
+        "engine": "Existing tid.py CPU/Numba + SciPy L-BFGS-B; no JAX/GPU",
+        "folds_sha256": "676da66551af9f8c2c99d642a6f9fb0422c560c5ffbf725b2d6c525200248034",
+        "heldout_cell_policy": "Zero test trials in a condition/fold are allowed; every training condition and overall test fold remains nonempty",
+        "input_export_sha256": "f67a4a760ef1ed12efe3e76533ca604103f5384a2fc1c8599d10512b3eb89ccf",
+        "maxiter": 160,
+        "n_folds": 5,
+        "n_trials": 65,
+        "numba_available": true,
+        "platform": "Windows-10-10.0.26100-SP0",
+        "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+        "raw_source_sha256": "1400afe474735b7fd5bd405cbbe7a3681452529c446f08aaaf5d821a3489fc79",
+        "schema": "human-direct-sm3-cv-v1",
+        "scientific_note": "All-2T joint sensory/motor/latency pilot fit without one-target calibration. Condition speed/process-Q scaling uses only known target motion across the export.",
+        "seed": 20261124,
+        "sm3_defaults": {
+          "difficulty_slope_bounds": [
+            0.0,
+            3.0
+          ],
+          "exclusion_radius": 4.0,
+          "hazard_rate_bounds": [
+            0.001,
+            20.0
+          ],
+          "initial_acquisition_rate": 2.0,
+          "initial_loss_rate": 0.1,
+          "initial_tracking_probability": 0.99,
+          "integration_step": 0.2,
+          "near_target_floor": 0.01,
+          "transition_width": 0.5
+        },
+        "source_hashes": {
+          "human\\fit_human_sm3.py": "6eaa56ae33ce84db9a457e8efd357a97eb95f95b141bb3347d194e480994a446",
+          "human\\sm3_full_fit.py": "d46aa2f4b57a29e65395d35014e097f7e14e506bae6d39738faf3eda8a25d3bc",
+          "lqg-main\\notebooks\\cops_eye.py": "52271416d3e2f7103073bcb63124a474d9d19f75f3a96d6d9d9b8ea4b92768c1",
+          "lqg-main\\notebooks\\sm.py": "e803b8cb3cdfb3d011740cb42c154d27958cdbfb937439b0ef376cfcfe84c23b",
+          "lqg-main\\notebooks\\tid.py": "3c5563cd4517a57359f807115f341887d4598e062437293b104d4dedd901a219"
+        },
+        "sparse_heldout_condition_cells": false,
+        "starts": [
+          {
+            "initial_sensorimotor_latency_ms": 130.0,
+            "start_beta_velocity": 0.15,
+            "start_sensory_sd": 1.0,
+            "start_sigma": 2.5
+          },
+          {
+            "initial_sensorimotor_latency_ms": 90.0,
+            "start_beta_velocity": 0.05,
+            "start_sensory_sd": 0.5,
+            "start_sigma": 1.0
+          },
+          {
+            "initial_sensorimotor_latency_ms": 180.0,
+            "start_beta_velocity": 0.4,
+            "start_sensory_sd": 2.0,
+            "start_sigma": 5.0
+          }
+        ],
+        "versions": {
+          "joblib": "1.5.3",
+          "numba": "0.66.0",
+          "numpy": "2.4.6",
+          "scipy": "1.17.1"
+        }
+      },
+      "cvMetrics": {
+        "n_observations": 35100,
+        "nll_per_observation": 2.378659826049666,
+        "mean_p_nontracking": 0.011697183391048077
+      },
+      "nTrials": 65,
+      "trialIds": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "nSteps": 35100,
+      "nScoredSteps": 35100,
+      "nMaskedSteps": 0,
+      "selectedFolds": [
+        {
+          "fold": 1,
+          "nTrainTrials": 52,
+          "nTestTrials": 13,
+          "nTestObservations": 7020,
+          "heldOutNll": 2.2579283810170048,
+          "selectedStart": 1,
+          "cycles": 38,
+          "latencyMs": 200.0,
+          "betaVelocity": 0.7414363923602281,
+          "sigmaMotorDeg": 0.38655452589889994,
+          "theta": [
+            1.7735938283377546,
+            0.29772713570856235,
+            0.5602155047508519,
+            -3.5016247219009062,
+            0.028255567415442728,
+            0.011951279839228588
+          ]
+        },
+        {
+          "fold": 2,
+          "nTrainTrials": 52,
+          "nTestTrials": 13,
+          "nTestObservations": 7020,
+          "heldOutNll": 2.3919465493578675,
+          "selectedStart": 2,
+          "cycles": 38,
+          "latencyMs": 200.0,
+          "betaVelocity": 0.5227741800028641,
+          "sigmaMotorDeg": 0.36630841506487494,
+          "theta": [
+            1.8211308992386694,
+            0.2716846768805458,
+            0.3940023899093328,
+            -3.4601477596847245,
+            0.0,
+            0.11299684012754141
+          ]
+        },
+        {
+          "fold": 3,
+          "nTrainTrials": 52,
+          "nTestTrials": 13,
+          "nTestObservations": 7020,
+          "heldOutNll": 2.597472882828767,
+          "selectedStart": 2,
+          "cycles": 24,
+          "latencyMs": 200.0,
+          "betaVelocity": 0.35374655876459643,
+          "sigmaMotorDeg": 0.33999445381123905,
+          "theta": [
+            1.862959681528105,
+            0.0,
+            0.6368547120587271,
+            -3.6818747888313834,
+            0.09815355321320897,
+            0.2812160473349269
+          ]
+        },
+        {
+          "fold": 4,
+          "nTrainTrials": 52,
+          "nTestTrials": 13,
+          "nTestObservations": 7020,
+          "heldOutNll": 2.3321053886014775,
+          "selectedStart": 2,
+          "cycles": 36,
+          "latencyMs": 200.0,
+          "betaVelocity": 0.5488067264832585,
+          "sigmaMotorDeg": 0.36185386430282934,
+          "theta": [
+            1.8328839182076022,
+            0.18589377650464567,
+            0.5521483677850889,
+            -3.4723470588485954,
+            0.0,
+            0.13549782383353515
+          ]
+        },
+        {
+          "fold": 5,
+          "nTrainTrials": 52,
+          "nTestTrials": 13,
+          "nTestObservations": 7020,
+          "heldOutNll": 2.3138459284432082,
+          "selectedStart": 2,
+          "cycles": 40,
+          "latencyMs": 200.0,
+          "betaVelocity": 0.5734013879675381,
+          "sigmaMotorDeg": 0.3752738040749715,
+          "theta": [
+            1.7330831621090361,
+            0.18395666820314374,
+            0.613788013275405,
+            -3.6364819721555635,
+            0.0,
+            0.02488985849721984
+          ]
+        }
+      ],
+      "allStarts": [
+        {
+          "start": 1,
+          "sha256": "81addaa85ce898b74c16559cff9621e0de2ff599bddc30ef55e87e2412553fad",
+          "folds": [
+            {
+              "fold": 1,
+              "cycles": 38,
+              "trainObjective": 2.3942373999686803,
+              "lastImprovement": 2.1417851860938697e-06,
+              "stoppingThreshold": 2.394239541753866e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 2,
+              "cycles": 43,
+              "trainObjective": 2.359840816629274,
+              "lastImprovement": 2.1955211870761104e-06,
+              "stoppingThreshold": 2.359843012150461e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 3,
+              "cycles": 48,
+              "trainObjective": 2.3115105343064197,
+              "lastImprovement": 2.2224192619546557e-06,
+              "stoppingThreshold": 2.3115127567256814e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 4,
+              "cycles": 42,
+              "trainObjective": 2.3757824556345297,
+              "lastImprovement": 2.191456019762228e-06,
+              "stoppingThreshold": 2.375784647090549e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 5,
+              "cycles": 43,
+              "trainObjective": 2.3803957027026956,
+              "lastImprovement": 2.1335519249099377e-06,
+              "stoppingThreshold": 2.3803978362546205e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            }
+          ],
+          "heldOutNll": 2.3784898699162467,
+          "filteredMapAgreementWithSelected": 0.9999145299145299
+        },
+        {
+          "start": 2,
+          "sha256": "a203f55ab5dcde8c9e4b77a082a7b4f2bcbf57f767080bad9d59ec66f78d30fe",
+          "folds": [
+            {
+              "fold": 1,
+              "cycles": 42,
+              "trainObjective": 2.3942385433910367,
+              "lastImprovement": 2.290912503699616e-06,
+              "stoppingThreshold": 2.39424083430354e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 2,
+              "cycles": 38,
+              "trainObjective": 2.3598395685807594,
+              "lastImprovement": 2.239790693803201e-06,
+              "stoppingThreshold": 2.359841808371453e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 3,
+              "cycles": 24,
+              "trainObjective": 2.3115081115864764,
+              "lastImprovement": 2.0912379046222895e-06,
+              "stoppingThreshold": 2.311510202824381e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 4,
+              "cycles": 36,
+              "trainObjective": 2.37578182389286,
+              "lastImprovement": 2.2300513489170726e-06,
+              "stoppingThreshold": 2.375784053944209e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 5,
+              "cycles": 40,
+              "trainObjective": 2.380395549788477,
+              "lastImprovement": 2.304161290656026e-06,
+              "stoppingThreshold": 2.3803978539497677e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            }
+          ],
+          "heldOutNll": 2.378498536316936,
+          "filteredMapAgreementWithSelected": 0.99997150997151
+        },
+        {
+          "start": 3,
+          "sha256": "0030e433577a82baa46a0ed762d277f8aafc274d858a621db47ad1342a336a76",
+          "folds": [
+            {
+              "fold": 1,
+              "cycles": 53,
+              "trainObjective": 2.3942391594060743,
+              "lastImprovement": 2.351267176514682e-06,
+              "stoppingThreshold": 2.394241510673251e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 2,
+              "cycles": 56,
+              "trainObjective": 2.3598438283802894,
+              "lastImprovement": 2.34545774402406e-06,
+              "stoppingThreshold": 2.359846173838033e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 3,
+              "cycles": 58,
+              "trainObjective": 2.31150935659875,
+              "lastImprovement": 2.22159314056114e-06,
+              "stoppingThreshold": 2.3115115781918907e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 4,
+              "cycles": 54,
+              "trainObjective": 2.3757846274229664,
+              "lastImprovement": 2.2311880623071545e-06,
+              "stoppingThreshold": 2.3757868586110286e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 5,
+              "cycles": 57,
+              "trainObjective": 2.3803995252937846,
+              "lastImprovement": 2.2902656930945398e-06,
+              "stoppingThreshold": 2.3804018155594776e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            }
+          ],
+          "heldOutNll": 2.3784973475397995,
+          "filteredMapAgreementWithSelected": 0.9999430199430199
+        }
+      ],
+      "conditionPerformance": [
+        {
+          "background": -1.0,
+          "visibility": 1.0,
+          "nObservations": 2700,
+          "heldOutNll": 2.0241065516307883
+        },
+        {
+          "background": 1.0,
+          "visibility": 0.8,
+          "nObservations": 8100,
+          "heldOutNll": 2.579407396119656
+        },
+        {
+          "background": 1.0,
+          "visibility": 0.85,
+          "nObservations": 7560,
+          "heldOutNll": 2.4562553584926405
+        },
+        {
+          "background": 1.0,
+          "visibility": 0.9,
+          "nObservations": 4860,
+          "heldOutNll": 2.278913484312244
+        },
+        {
+          "background": 1.0,
+          "visibility": 0.95,
+          "nObservations": 8640,
+          "heldOutNll": 2.323613549693604
+        },
+        {
+          "background": 1.0,
+          "visibility": 1.0,
+          "nObservations": 3240,
+          "heldOutNll": 2.287605303412437
+        }
+      ],
+      "parameterBoundHits": [
+        {
+          "fold": 1,
+          "condition": 1,
+          "parameter": "p_switch",
+          "bound": "lower",
+          "value": 0.0001
+        },
+        {
+          "fold": 1,
+          "condition": 1,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 1,
+          "condition": 2,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 1,
+          "condition": 3,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 1,
+          "condition": 4,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 1,
+          "condition": 5,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 1,
+          "condition": 6,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 2,
+          "condition": 1,
+          "parameter": "p_switch",
+          "bound": "lower",
+          "value": 0.0001
+        },
+        {
+          "fold": 2,
+          "condition": 1,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 2,
+          "condition": 2,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 2,
+          "condition": 3,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 2,
+          "condition": 4,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 2,
+          "condition": 5,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 2,
+          "condition": 6,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 3,
+          "condition": 1,
+          "parameter": "p_switch",
+          "bound": "lower",
+          "value": 0.0001
+        },
+        {
+          "fold": 3,
+          "condition": 1,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 3,
+          "condition": 2,
+          "parameter": "p_switch",
+          "bound": "lower",
+          "value": 0.0001
+        },
+        {
+          "fold": 3,
+          "condition": 2,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 3,
+          "condition": 3,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 3,
+          "condition": 4,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 3,
+          "condition": 5,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 3,
+          "condition": 6,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 4,
+          "condition": 1,
+          "parameter": "p_switch",
+          "bound": "lower",
+          "value": 0.0001
+        },
+        {
+          "fold": 4,
+          "condition": 1,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 4,
+          "condition": 2,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 4,
+          "condition": 3,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 4,
+          "condition": 4,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 4,
+          "condition": 5,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 4,
+          "condition": 6,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 5,
+          "condition": 1,
+          "parameter": "p_switch",
+          "bound": "lower",
+          "value": 0.0001
+        },
+        {
+          "fold": 5,
+          "condition": 1,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 5,
+          "condition": 2,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 5,
+          "condition": 3,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 5,
+          "condition": 4,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 5,
+          "condition": 5,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 5,
+          "condition": 6,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        }
+      ],
+      "hazardThetaBoundHits": [
+        {
+          "fold": 2,
+          "parameter": "loss background slope",
+          "bound": "lower",
+          "value": 0.0
+        },
+        {
+          "fold": 3,
+          "parameter": "acquisition background slope",
+          "bound": "lower",
+          "value": 0.0
+        },
+        {
+          "fold": 4,
+          "parameter": "loss background slope",
+          "bound": "lower",
+          "value": 0.0
+        },
+        {
+          "fold": 5,
+          "parameter": "loss background slope",
+          "bound": "lower",
+          "value": 0.0
+        }
+      ],
+      "occupancy": [
+        {
+          "estimate": "filtered",
+          "nLeft": 17019,
+          "nRight": 17712,
+          "nNonTracking": 369,
+          "nScored": 35100,
+          "nMissing": 0
+        },
+        {
+          "estimate": "smoothed",
+          "nLeft": 16985,
+          "nRight": 17708,
+          "nNonTracking": 407,
+          "nScored": 35100,
+          "nMissing": 0
+        }
+      ],
+      "fitConfigSha256": "2110f90771ca5891159d3d11ef81ab6102b02c406a883bd2b19738fd2473c91c",
+      "inputSha256": "f67a4a760ef1ed12efe3e76533ca604103f5384a2fc1c8599d10512b3eb89ccf",
+      "sourceSha256": "1400afe474735b7fd5bd405cbbe7a3681452529c446f08aaaf5d821a3489fc79",
+      "inferenceCaveat": "Held-out parameters exclude the whole trial. States still use that trial's gaze; zero-phase preprocessing uses future samples. This is not independent gaze validation.",
+      "finalAllTrials": {
+        "schema": "human-final-all-trials-parameter-audit-v1",
+        "nTrials": 65,
+        "trialIds": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72
+        ],
+        "selectedStart": 2,
+        "trainingNll": 2.3657682274522105,
+        "inSampleNll": 2.3657682274522105,
+        "convergence": {
+          "completed_cycles": 37,
+          "converged": true,
+          "last_cycle_improvement": 2.2295653652193437e-06,
+          "optimizer_success": true,
+          "reached_cycle_budget": false,
+          "stopping_threshold": 2.3657704570175757e-06
+        },
+        "allStartsConverged": true,
+        "allInnerOptimizersSuccessful": true,
+        "sharedParameters": {
+          "beta_velocity": 0.5305485654817566,
+          "sigma_motor": 0.36764050919942814,
+          "sensorimotor_latency_ms": 200.0
+        },
+        "scalarParameterBoundHits": [
+          {
+            "condition": 1,
+            "parameter": "p_switch",
+            "bound": "lower",
+            "value": 0.0001
+          },
+          {
+            "condition": 1,
+            "parameter": "sensorimotor_latency_ms",
+            "bound": "upper",
+            "value": 200.0
+          },
+          {
+            "condition": 2,
+            "parameter": "sensorimotor_latency_ms",
+            "bound": "upper",
+            "value": 200.0
+          },
+          {
+            "condition": 3,
+            "parameter": "sensorimotor_latency_ms",
+            "bound": "upper",
+            "value": 200.0
+          },
+          {
+            "condition": 4,
+            "parameter": "sensorimotor_latency_ms",
+            "bound": "upper",
+            "value": 200.0
+          },
+          {
+            "condition": 5,
+            "parameter": "sensorimotor_latency_ms",
+            "bound": "upper",
+            "value": 200.0
+          },
+          {
+            "condition": 6,
+            "parameter": "sensorimotor_latency_ms",
+            "bound": "upper",
+            "value": 200.0
+          }
+        ],
+        "hazardTheta": [
+          1.7986232384857337,
+          0.19788974367328102,
+          0.5411435760054201,
+          -3.5366097339203764,
+          0.0,
+          0.11688319204760916
+        ],
+        "hazardThetaBoundHits": [
+          {
+            "parameter": "loss background slope",
+            "bound": "lower",
+            "value": 0.0
+          }
+        ],
+        "provenance": [
+          {
+            "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\all_trials\\sm3_model.joblib",
+            "sha256": "7e6775bb38518f59de4a8c2ecfb53a4374108e77f5a480652cd3c4b5102121e8"
+          },
+          {
+            "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\all_trials\\parameters_by_condition.csv",
+            "sha256": "0ff7448deb38bad0c3aac92638aee07c02b1ad74a1cf88d8736ee43d44aab14c"
+          },
+          {
+            "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\all_trials\\fit_config.json",
+            "sha256": "0a284ff4aa7ade7a1dca24c90972e9828a22350a5ff7d06e53f287d55abdfae7"
+          },
+          {
+            "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\all_trials\\fit_diagnostics.json",
+            "sha256": "f27c199209c6fd58c2d429514947da70f2e32e636e8dffb4e299ab22eb5e3508"
+          },
+          {
+            "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\all_trials\\optimization_history.json",
+            "sha256": "f979857381c325b736931ba0911f2d01952e0b18894688c40d1585a1a08fc5d8"
+          }
+        ]
+      },
+      "foldSessionCounts": [
+        {
+          "fold": 1,
+          "sessionId": "2026-11-30_1315",
+          "heldOutTrials": 13
+        },
+        {
+          "fold": 2,
+          "sessionId": "2026-11-30_1315",
+          "heldOutTrials": 13
+        },
+        {
+          "fold": 3,
+          "sessionId": "2026-11-30_1315",
+          "heldOutTrials": 13
+        },
+        {
+          "fold": 4,
+          "sessionId": "2026-11-30_1315",
+          "heldOutTrials": 13
+        },
+        {
+          "fold": 5,
+          "sessionId": "2026-11-30_1315",
+          "heldOutTrials": 13
+        }
+      ]
+    },
+    "states": {
+      "schema": "cops-human-heldout-state-statistics-v1",
+      "estimate": "filtered",
+      "nTrials": 65,
+      "occupancy": [
+        {
+          "groupIndex": 0,
+          "label": "Overall",
+          "background": null,
+          "visibility": null,
+          "coherence": null,
+          "nTrials": 65,
+          "rawGoSec": 1175.4764177799225,
+          "scoredSec": 1175.4764177799225,
+          "maskedSec": 0.0,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 569.8528904593497,
+          "expectedRightSec": 593.4313504879694,
+          "expectedNontrackingSec": 12.192176832603401,
+          "mapLeftSec": 570.034384727478,
+          "mapRightSec": 593.3814733028412,
+          "mapNontrackingSec": 12.060559749603271,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 35100.0,
+          "nMaskedSteps": 0.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 1163.2842409473192,
+          "mapTrackingSec": 1163.4158580303192,
+          "posteriorTrackingFraction": 0.9896278847893604,
+          "posteriorNontrackingFraction": 0.0103721152106397,
+          "mapTrackingFraction": 0.9897398539288592,
+          "mapNontrackingFraction": 0.010260146071140747
+        },
+        {
+          "groupIndex": 1,
+          "label": "v=0.8",
+          "background": 1.0,
+          "visibility": 0.8,
+          "coherence": 1.0,
+          "nTrials": 15,
+          "rawGoSec": 271.26778984069824,
+          "scoredSec": 271.26778984069824,
+          "maskedSec": 0.0,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 139.19060455249627,
+          "expectedRightSec": 126.63903796961229,
+          "expectedNontrackingSec": 5.438147318589713,
+          "mapLeftSec": 139.20584750175476,
+          "mapRightSec": 126.66303563117981,
+          "mapNontrackingSec": 5.398906707763672,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 8100.0,
+          "nMaskedSteps": 0.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 265.82964252210854,
+          "mapTrackingSec": 265.86888313293457,
+          "posteriorTrackingFraction": 0.9799528454086522,
+          "posteriorNontrackingFraction": 0.02004715459134776,
+          "mapTrackingFraction": 0.9800975017677765,
+          "mapNontrackingFraction": 0.0199024982322235
+        },
+        {
+          "groupIndex": 2,
+          "label": "v=0.85",
+          "background": 1.0,
+          "visibility": 0.85,
+          "coherence": 1.0,
+          "nTrials": 14,
+          "rawGoSec": 253.17405772209167,
+          "scoredSec": 253.17405772209167,
+          "maskedSec": 0.0,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 128.94107048797937,
+          "expectedRightSec": 120.56142057886669,
+          "expectedNontrackingSec": 3.67156665524553,
+          "mapLeftSec": 129.0732307434082,
+          "mapRightSec": 120.50266981124878,
+          "mapNontrackingSec": 3.5981571674346924,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 7560.0,
+          "nMaskedSteps": 0.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 249.50249106684606,
+          "mapTrackingSec": 249.57590055465698,
+          "posteriorTrackingFraction": 0.9854978559482747,
+          "posteriorNontrackingFraction": 0.014502144051725065,
+          "mapTrackingFraction": 0.985787812543636,
+          "mapNontrackingFraction": 0.014212187456364022
+        },
+        {
+          "groupIndex": 3,
+          "label": "v=0.9",
+          "background": 1.0,
+          "visibility": 0.9,
+          "coherence": 1.0,
+          "nTrials": 9,
+          "rawGoSec": 162.76285123825073,
+          "scoredSec": 162.76285123825073,
+          "maskedSec": 0.0,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 21.390060543019292,
+          "expectedRightSec": 140.6677441315989,
+          "expectedNontrackingSec": 0.7050465636325669,
+          "mapLeftSec": 21.383731603622437,
+          "mapRightSec": 140.67980432510376,
+          "mapNontrackingSec": 0.6993153095245361,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 4860.0,
+          "nMaskedSteps": 0.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 162.0578046746182,
+          "mapTrackingSec": 162.0635359287262,
+          "posteriorTrackingFraction": 0.9956682587072618,
+          "posteriorNontrackingFraction": 0.004331741292738393,
+          "mapTrackingFraction": 0.9957034710057955,
+          "mapNontrackingFraction": 0.004296528994204488
+        },
+        {
+          "groupIndex": 4,
+          "label": "v=0.95",
+          "background": 1.0,
+          "visibility": 0.95,
+          "coherence": 1.0,
+          "nTrials": 16,
+          "rawGoSec": 289.3415050506592,
+          "scoredSec": 289.3415050506592,
+          "maskedSec": 0.0,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 143.0995817477779,
+          "expectedRightSec": 144.7943148227526,
+          "expectedNontrackingSec": 1.4476084801287714,
+          "mapLeftSec": 143.12834453582764,
+          "mapRightSec": 144.76448917388916,
+          "mapNontrackingSec": 1.4486713409423828,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 8640.0,
+          "nMaskedSteps": 0.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 287.8938965705305,
+          "mapTrackingSec": 287.8928337097168,
+          "posteriorTrackingFraction": 0.9949968861886053,
+          "posteriorNontrackingFraction": 0.005003113811395008,
+          "mapTrackingFraction": 0.9949932128102785,
+          "mapNontrackingFraction": 0.005006787189721513
+        },
+        {
+          "groupIndex": 5,
+          "label": "v=1",
+          "background": 1.0,
+          "visibility": 1.0,
+          "coherence": 1.0,
+          "nTrials": 6,
+          "rawGoSec": 108.50485038757324,
+          "scoredSec": 108.50485038757324,
+          "maskedSec": 0.0,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 83.5550072855556,
+          "expectedRightSec": 24.33920139094041,
+          "expectedNontrackingSec": 0.6106417110772536,
+          "mapLeftSec": 83.56878280639648,
+          "mapRightSec": 24.336926221847534,
+          "mapNontrackingSec": 0.5991413593292236,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 3240.0,
+          "nMaskedSteps": 0.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 107.89420867649602,
+          "mapTrackingSec": 107.90570902824402,
+          "posteriorTrackingFraction": 0.9943722173811028,
+          "posteriorNontrackingFraction": 0.005627782618897456,
+          "mapTrackingFraction": 0.9944782066682815,
+          "mapNontrackingFraction": 0.005521793331718576
+        },
+        {
+          "groupIndex": 6,
+          "label": "No bg",
+          "background": -1.0,
+          "visibility": 1.0,
+          "coherence": 1.0,
+          "nTrials": 5,
+          "rawGoSec": 90.42536354064941,
+          "scoredSec": 90.42536354064941,
+          "maskedSec": 0.0,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 53.67656584252128,
+          "expectedRightSec": 36.429631594198554,
+          "expectedNontrackingSec": 0.31916610392956585,
+          "mapLeftSec": 53.674447536468506,
+          "mapRightSec": 36.434548139572144,
+          "mapNontrackingSec": 0.31636786460876465,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 2700.0,
+          "nMaskedSteps": 0.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 90.10619743671984,
+          "mapTrackingSec": 90.10899567604065,
+          "posteriorTrackingFraction": 0.9964703918078681,
+          "posteriorNontrackingFraction": 0.003529608192131728,
+          "mapTrackingFraction": 0.9965013371003308,
+          "mapNontrackingFraction": 0.0034986628996691404
+        }
+      ],
+      "transitions": [
+        {
+          "groupIndex": 0,
+          "label": "Overall",
+          "background": null,
+          "visibility": null,
+          "coherence": null,
+          "nTrials": 65,
+          "nEligiblePairs": 35035.0,
+          "pairElapsedSec": 1170.4959996938705,
+          "expectedTrackingOriginSec": 1157.8363369821539,
+          "expectedNontrackingOriginSec": 12.659662711716845,
+          "expectedTargetSwitches": 5.6091806270584055,
+          "expectedTrackingLosses": 13.116593714403544,
+          "expectedTrackingAcquisitions": 37.47910520718858,
+          "mapTrackingOriginSec": 1158.308000087738,
+          "mapNontrackingOriginSec": 12.187999606132507,
+          "mapTargetSwitches": 32.0,
+          "mapTrackingLosses": 37.0,
+          "mapTrackingAcquisitions": 51.0,
+          "expectedTargetSwitchesPerTrackingSec": 0.004844536699960956,
+          "expectedTrackingLossesPerTrackingSec": 0.011328538667728576,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 2.9605137246271735,
+          "mapTargetSwitchesPerTrackingSec": 0.02762650348402679,
+          "mapTrackingLossesPerTrackingSec": 0.031943144653405975,
+          "mapTrackingAcquisitionsPerNontrackingSec": 4.184443850354152
+        },
+        {
+          "groupIndex": 1,
+          "label": "v=0.8",
+          "background": 1.0,
+          "visibility": 0.8,
+          "coherence": 1.0,
+          "nTrials": 15,
+          "nEligiblePairs": 8085.0,
+          "pairElapsedSec": 270.114000082016,
+          "expectedTrackingOriginSec": 264.57749308902817,
+          "expectedNontrackingOriginSec": 5.536506992987888,
+          "expectedTargetSwitches": 0.8414731291939427,
+          "expectedTrackingLosses": 2.2288595876025616,
+          "expectedTrackingAcquisitions": 6.518005124918404,
+          "mapTrackingOriginSec": 264.6870003938675,
+          "mapNontrackingOriginSec": 5.4269996881484985,
+          "mapTargetSwitches": 6.0,
+          "mapTrackingLosses": 9.0,
+          "mapTrackingAcquisitions": 11.0,
+          "expectedTargetSwitchesPerTrackingSec": 0.0031804410850275683,
+          "expectedTrackingLossesPerTrackingSec": 0.008424222187533421,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 1.177277502434948,
+          "mapTargetSwitchesPerTrackingSec": 0.022668283637170317,
+          "mapTrackingLossesPerTrackingSec": 0.03400242545575548,
+          "mapTrackingAcquisitionsPerNontrackingSec": 2.026902640886794
+        },
+        {
+          "groupIndex": 2,
+          "label": "v=0.85",
+          "background": 1.0,
+          "visibility": 0.85,
+          "coherence": 1.0,
+          "nTrials": 14,
+          "nEligiblePairs": 7546.0,
+          "pairElapsedSec": 252.10300016403198,
+          "expectedTrackingOriginSec": 248.20114827369534,
+          "expectedNontrackingOriginSec": 3.9018518903365806,
+          "expectedTargetSwitches": 1.8165191787576256,
+          "expectedTrackingLosses": 2.7444779731281668,
+          "expectedTrackingAcquisitions": 12.508753426722393,
+          "mapTrackingOriginSec": 248.4689999818802,
+          "mapNontrackingOriginSec": 3.6340001821517944,
+          "mapTargetSwitches": 5.0,
+          "mapTrackingLosses": 13.0,
+          "mapTrackingAcquisitions": 17.0,
+          "expectedTargetSwitchesPerTrackingSec": 0.007318738013067212,
+          "expectedTrackingLossesPerTrackingSec": 0.011057474923934628,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 3.2058503957317983,
+          "mapTargetSwitchesPerTrackingSec": 0.02012323469070439,
+          "mapTrackingLossesPerTrackingSec": 0.05232041019583142,
+          "mapTrackingAcquisitionsPerNontrackingSec": 4.678040491988589
+        },
+        {
+          "groupIndex": 3,
+          "label": "v=0.9",
+          "background": 1.0,
+          "visibility": 0.9,
+          "coherence": 1.0,
+          "nTrials": 9,
+          "nEligiblePairs": 4851.0,
+          "pairElapsedSec": 162.07499969005585,
+          "expectedTrackingOriginSec": 161.36332581941176,
+          "expectedNontrackingOriginSec": 0.7116738706440817,
+          "expectedTargetSwitches": 0.5841090679314358,
+          "expectedTrackingLosses": 0.16745479219416548,
+          "expectedTrackingAcquisitions": 1.9198015405585207,
+          "mapTrackingOriginSec": 161.35999977588654,
+          "mapNontrackingOriginSec": 0.7149999141693115,
+          "mapTargetSwitches": 4.0,
+          "mapTrackingLosses": 1.0,
+          "mapTrackingAcquisitions": 3.0,
+          "expectedTargetSwitchesPerTrackingSec": 0.0036198378098945233,
+          "expectedTrackingLossesPerTrackingSec": 0.0010377500051131255,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 2.69758609912298,
+          "mapTargetSwitchesPerTrackingSec": 0.02478929106070658,
+          "mapTrackingLossesPerTrackingSec": 0.006197322765176645,
+          "mapTrackingAcquisitionsPerNontrackingSec": 4.195804699480847
+        },
+        {
+          "groupIndex": 4,
+          "label": "v=0.95",
+          "background": 1.0,
+          "visibility": 0.95,
+          "coherence": 1.0,
+          "nTrials": 16,
+          "nEligiblePairs": 8624.0,
+          "pairElapsedSec": 288.1150002479553,
+          "expectedTrackingOriginSec": 286.57964819722486,
+          "expectedNontrackingOriginSec": 1.5353520507305558,
+          "expectedTargetSwitches": 1.5823242810404177,
+          "expectedTrackingLosses": 3.8623740828219577,
+          "expectedTrackingAcquisitions": 8.631753786492892,
+          "mapTrackingOriginSec": 286.6430003643036,
+          "mapNontrackingOriginSec": 1.4719998836517334,
+          "mapTargetSwitches": 13.0,
+          "mapTrackingLosses": 8.0,
+          "mapTrackingAcquisitions": 11.0,
+          "expectedTargetSwitchesPerTrackingSec": 0.0055214119041400245,
+          "expectedTrackingLossesPerTrackingSec": 0.013477489092888626,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 5.622002968235009,
+          "mapTargetSwitchesPerTrackingSec": 0.04535258137640861,
+          "mapTrackingLossesPerTrackingSec": 0.02790928084702068,
+          "mapTrackingAcquisitionsPerNontrackingSec": 7.472826677615782
+        },
+        {
+          "groupIndex": 5,
+          "label": "v=1",
+          "background": 1.0,
+          "visibility": 1.0,
+          "coherence": 1.0,
+          "nTrials": 6,
+          "nEligiblePairs": 3234.0,
+          "pairElapsedSec": 108.04599988460541,
+          "expectedTrackingOriginSec": 107.37466574661593,
+          "expectedNontrackingOriginSec": 0.671334137989444,
+          "expectedTargetSwitches": 0.7845871079723009,
+          "expectedTrackingLosses": 1.1279824711142208,
+          "expectedTrackingAcquisitions": 4.44419378353354,
+          "mapTrackingOriginSec": 107.42899990081787,
+          "mapNontrackingOriginSec": 0.6169999837875366,
+          "mapTargetSwitches": 4.0,
+          "mapTrackingLosses": 3.0,
+          "mapTrackingAcquisitions": 5.0,
+          "expectedTargetSwitchesPerTrackingSec": 0.007307003961472432,
+          "expectedTrackingLossesPerTrackingSec": 0.0105051081022785,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 6.619943083548986,
+          "mapTargetSwitchesPerTrackingSec": 0.037233894048096294,
+          "mapTrackingLossesPerTrackingSec": 0.02792542053607222,
+          "mapTrackingAcquisitionsPerNontrackingSec": 8.10372792768459
+        },
+        {
+          "groupIndex": 6,
+          "label": "No bg",
+          "background": -1.0,
+          "visibility": 1.0,
+          "coherence": 1.0,
+          "nTrials": 5,
+          "nEligiblePairs": 2695.0,
+          "pairElapsedSec": 90.042999625206,
+          "expectedTrackingOriginSec": 89.74005585617772,
+          "expectedNontrackingOriginSec": 0.30294376902829484,
+          "expectedTargetSwitches": 0.00016786216268363405,
+          "expectedTrackingLosses": 2.985444807542475,
+          "expectedTrackingAcquisitions": 3.456597544962831,
+          "mapTrackingOriginSec": 89.71999967098236,
+          "mapNontrackingOriginSec": 0.3229999542236328,
+          "mapTargetSwitches": 0.0,
+          "mapTrackingLosses": 3.0,
+          "mapTrackingAcquisitions": 4.0,
+          "expectedTargetSwitchesPerTrackingSec": 1.8705377557671577e-06,
+          "expectedTrackingLossesPerTrackingSec": 0.03326769500040328,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 11.410030171770874,
+          "mapTargetSwitchesPerTrackingSec": 0.0,
+          "mapTrackingLossesPerTrackingSec": 0.03343736080028401,
+          "mapTrackingAcquisitionsPerNontrackingSec": 12.383902683870206
+        }
+      ],
+      "bouts": [
+        {
+          "representation": "three_state",
+          "state": "L",
+          "nBouts": 69,
+          "medianObservedSec": 7.10063362121582,
+          "meanObservedSec": 8.26136789460113,
+          "nEdgeCensored": 43
+        },
+        {
+          "representation": "three_state",
+          "state": "N",
+          "nBouts": 51,
+          "medianObservedSec": 0.13333415985107422,
+          "meanObservedSec": 0.2364815637177112,
+          "nEdgeCensored": 14
+        },
+        {
+          "representation": "three_state",
+          "state": "R",
+          "nBouts": 65,
+          "medianObservedSec": 8.383080244064331,
+          "meanObservedSec": 9.128945743120633,
+          "nEdgeCensored": 45
+        },
+        {
+          "representation": "tracking",
+          "state": "Nontracking",
+          "nBouts": 51,
+          "medianObservedSec": 0.13333415985107422,
+          "meanObservedSec": 0.2364815637177112,
+          "nEdgeCensored": 14
+        },
+        {
+          "representation": "tracking",
+          "state": "Tracking",
+          "nBouts": 102,
+          "medianObservedSec": 12.474876880645752,
+          "meanObservedSec": 11.40603782382666,
+          "nEdgeCensored": 82
+        }
+      ],
+      "replayTestRows": [
+        {
+          "fold": 1,
+          "conditionIndex": 1,
+          "test_rows": [
+            9
+          ],
+          "trial_idx": [
+            13
+          ]
+        },
+        {
+          "fold": 1,
+          "conditionIndex": 2,
+          "test_rows": [
+            2,
+            28
+          ],
+          "trial_idx": [
+            5,
+            33
+          ]
+        },
+        {
+          "fold": 1,
+          "conditionIndex": 3,
+          "test_rows": [
+            15,
+            54,
+            63
+          ],
+          "trial_idx": [
+            20,
+            61,
+            71
+          ]
+        },
+        {
+          "fold": 1,
+          "conditionIndex": 4,
+          "test_rows": [
+            4,
+            11
+          ],
+          "trial_idx": [
+            7,
+            15
+          ]
+        },
+        {
+          "fold": 1,
+          "conditionIndex": 5,
+          "test_rows": [
+            36,
+            46
+          ],
+          "trial_idx": [
+            42,
+            52
+          ]
+        },
+        {
+          "fold": 1,
+          "conditionIndex": 6,
+          "test_rows": [
+            50,
+            58,
+            60
+          ],
+          "trial_idx": [
+            57,
+            66,
+            68
+          ]
+        },
+        {
+          "fold": 2,
+          "conditionIndex": 1,
+          "test_rows": [
+            40
+          ],
+          "trial_idx": [
+            46
+          ]
+        },
+        {
+          "fold": 2,
+          "conditionIndex": 2,
+          "test_rows": [
+            37
+          ],
+          "trial_idx": [
+            43
+          ]
+        },
+        {
+          "fold": 2,
+          "conditionIndex": 3,
+          "test_rows": [
+            8,
+            10,
+            53
+          ],
+          "trial_idx": [
+            12,
+            14,
+            60
+          ]
+        },
+        {
+          "fold": 2,
+          "conditionIndex": 4,
+          "test_rows": [
+            16,
+            18
+          ],
+          "trial_idx": [
+            21,
+            23
+          ]
+        },
+        {
+          "fold": 2,
+          "conditionIndex": 5,
+          "test_rows": [
+            26,
+            34,
+            39
+          ],
+          "trial_idx": [
+            31,
+            40,
+            45
+          ]
+        },
+        {
+          "fold": 2,
+          "conditionIndex": 6,
+          "test_rows": [
+            6,
+            32,
+            43
+          ],
+          "trial_idx": [
+            9,
+            38,
+            49
+          ]
+        },
+        {
+          "fold": 3,
+          "conditionIndex": 1,
+          "test_rows": [
+            7
+          ],
+          "trial_idx": [
+            11
+          ]
+        },
+        {
+          "fold": 3,
+          "conditionIndex": 2,
+          "test_rows": [
+            19
+          ],
+          "trial_idx": [
+            24
+          ]
+        },
+        {
+          "fold": 3,
+          "conditionIndex": 3,
+          "test_rows": [
+            3,
+            31,
+            38,
+            45
+          ],
+          "trial_idx": [
+            6,
+            36,
+            44,
+            51
+          ]
+        },
+        {
+          "fold": 3,
+          "conditionIndex": 4,
+          "test_rows": [
+            55
+          ],
+          "trial_idx": [
+            62
+          ]
+        },
+        {
+          "fold": 3,
+          "conditionIndex": 5,
+          "test_rows": [
+            21,
+            51,
+            64
+          ],
+          "trial_idx": [
+            26,
+            58,
+            72
+          ]
+        },
+        {
+          "fold": 3,
+          "conditionIndex": 6,
+          "test_rows": [
+            12,
+            17,
+            49
+          ],
+          "trial_idx": [
+            16,
+            22,
+            56
+          ]
+        },
+        {
+          "fold": 4,
+          "conditionIndex": 1,
+          "test_rows": [
+            22
+          ],
+          "trial_idx": [
+            27
+          ]
+        },
+        {
+          "fold": 4,
+          "conditionIndex": 2,
+          "test_rows": [
+            5
+          ],
+          "trial_idx": [
+            8
+          ]
+        },
+        {
+          "fold": 4,
+          "conditionIndex": 3,
+          "test_rows": [
+            13,
+            35,
+            42
+          ],
+          "trial_idx": [
+            17,
+            41,
+            48
+          ]
+        },
+        {
+          "fold": 4,
+          "conditionIndex": 4,
+          "test_rows": [
+            61,
+            62
+          ],
+          "trial_idx": [
+            69,
+            70
+          ]
+        },
+        {
+          "fold": 4,
+          "conditionIndex": 5,
+          "test_rows": [
+            25,
+            29,
+            33
+          ],
+          "trial_idx": [
+            30,
+            34,
+            39
+          ]
+        },
+        {
+          "fold": 4,
+          "conditionIndex": 6,
+          "test_rows": [
+            48,
+            52,
+            59
+          ],
+          "trial_idx": [
+            55,
+            59,
+            67
+          ]
+        },
+        {
+          "fold": 5,
+          "conditionIndex": 1,
+          "test_rows": [
+            47
+          ],
+          "trial_idx": [
+            54
+          ]
+        },
+        {
+          "fold": 5,
+          "conditionIndex": 2,
+          "test_rows": [
+            14
+          ],
+          "trial_idx": [
+            19
+          ]
+        },
+        {
+          "fold": 5,
+          "conditionIndex": 3,
+          "test_rows": [
+            0,
+            23,
+            56
+          ],
+          "trial_idx": [
+            2,
+            28,
+            63
+          ]
+        },
+        {
+          "fold": 5,
+          "conditionIndex": 4,
+          "test_rows": [
+            20,
+            57
+          ],
+          "trial_idx": [
+            25,
+            65
+          ]
+        },
+        {
+          "fold": 5,
+          "conditionIndex": 5,
+          "test_rows": [
+            1,
+            30,
+            41
+          ],
+          "trial_idx": [
+            4,
+            35,
+            47
+          ]
+        },
+        {
+          "fold": 5,
+          "conditionIndex": 6,
+          "test_rows": [
+            24,
+            27,
+            44
+          ],
+          "trial_idx": [
+            29,
+            32,
+            50
+          ]
+        }
+      ],
+      "methods": {
+        "occupancy": "Posterior probabilities weighted by actual frame-step GO durations; native clock gap time and masked model observations remain separate.",
+        "transitions": "Authentic filtered pairwise joints at t: P(S[t-1],S[t]|observations through t), never products of marginals. Both adjacent saved steps must be scored; nonpositive times, step discontinuities and native tracker gaps break support. Valid delayed display steps are retained.",
+        "exposure": "Origin-state exposure is sum(pairwise origin probability times actual model-timestamp interval). Rates are expected events per corresponding origin-state second; row-normalized matrix uses expected origin-transition counts.",
+        "bouts": "Observed strict-MAP run fragments; missing/tied/gap/trial edges censor runs. Durations use displayed-step support. Not inferred from fitted p_switch and not saccade durations."
+      },
+      "provenance": [
+        {
+          "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\sm3_model.joblib",
+          "sha256": "1ecf047874aa1af44dc9a80aa105ceabefa4fab4af6a3dd444d426a8d84f436c"
+        },
+        {
+          "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\fit_config.json",
+          "sha256": "2110f90771ca5891159d3d11ef81ab6102b02c406a883bd2b19738fd2473c91c"
+        },
+        {
+          "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\heldout_predictions.mat",
+          "sha256": "0b24586ecd24c6db9f42696c39328f64176f0ea2a3887373d8a1e9a9108a83e0"
+        },
+        {
+          "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\session_input\\b9a971c40fa904855701\\session_model_inputs.mat",
+          "sha256": "f67a4a760ef1ed12efe3e76533ca604103f5384a2fc1c8599d10512b3eb89ccf"
+        },
+        {
+          "path": "C:\\Users\\zajkowskiwk\\Documents\\cops-data\\data\\human\\t005\\2026.11.30\\experimental\\t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+          "sha256": "1400afe474735b7fd5bd405cbbe7a3681452529c446f08aaaf5d821a3489fc79"
+        },
+        {
+          "path": "C:\\Users\\zajkowskiwk\\Documents\\cops-analysis\\human\\standard_report_states.py",
+          "sha256": "f16078b3be6fbe4a72c47f6d4a40028bd6c1191bc73ddc40800354a738b132eb"
+        },
+        {
+          "path": "C:\\Users\\zajkowskiwk\\Documents\\cops-analysis\\human\\sm3_replay.py",
+          "sha256": "d9d202d1d0bfaf2c0c0cfb3d6ff1fd11f4a28fc1b95be183b6663f6ca36921bf"
+        },
+        {
+          "path": "C:\\Users\\zajkowskiwk\\Documents\\cops-analysis\\lqg-main\\notebooks\\tid.py",
+          "sha256": "3c5563cd4517a57359f807115f341887d4598e062437293b104d4dedd901a219"
+        }
+      ]
+    }
+  },
+  "artifacts": {
+    "_qc/data/calibration_validation.csv": "_qc/data/calibration_validation.csv",
+    "_qc/data/condition_groups.csv": "_qc/data/condition_groups.csv",
+    "_qc/data/main_trials.csv": "_qc/data/main_trials.csv",
+    "_qc/data/pooled_qc.json": "_qc/data/pooled_qc.json",
+    "_qc/data/trial_mapping.csv": "_qc/data/trial_mapping.csv",
+    "_qc/figures/qc_overview.png": "_qc/figures/qc_overview.png",
+    "_qc/figures/qc_overview.svg": "_qc/figures/qc_overview.svg",
+    "_qc/figures/representative_gaze.png": "_qc/figures/representative_gaze.png",
+    "_qc/figures/representative_gaze.svg": "_qc/figures/representative_gaze.svg",
+    "_qc/figures/timing_quality.png": "_qc/figures/timing_quality.png",
+    "_qc/figures/timing_quality.svg": "_qc/figures/timing_quality.svg",
+    "_fit/final_all_trial_fit_audit.json": "_fit/final_all_trial_fit_audit.json",
+    "_fit/fit_audit.json": "_fit/fit_audit.json",
+    "_fit/fold_source_mapping.csv": "_fit/fold_source_mapping.csv",
+    "_fit/optimization_history.json": "_fit/optimization_history.json",
+    "_fit/parameters_by_condition_all_trials.csv": "_fit/parameters_by_condition_all_trials.csv",
+    "_fit/parameters_by_fold_condition.csv": "_fit/parameters_by_fold_condition.csv",
+    "_fit/sm3_fit_convergence.png": "_fit/sm3_fit_convergence.png",
+    "_fit/sm3_fit_convergence.svg": "_fit/sm3_fit_convergence.svg",
+    "_fit/sm3_fit_parameters.png": "_fit/sm3_fit_parameters.png",
+    "_fit/sm3_fit_parameters.svg": "_fit/sm3_fit_parameters.svg",
+    "_calibration/calibration_epoch_1.png": "_calibration/calibration_epoch_1.png",
+    "_calibration/calibration_epoch_1.svg": "_calibration/calibration_epoch_1.svg",
+    "_calibration/validation_vectors.csv": "_calibration/validation_vectors.csv",
+    "_states/sm3_state_switches.png": "_states/sm3_state_switches.png",
+    "_states/sm3_state_time.png": "_states/sm3_state_time.png",
+    "_states/state_bouts.csv": "_states/state_bouts.csv",
+    "_states/state_bout_summary.csv": "_states/state_bout_summary.csv",
+    "_states/state_statistics.json": "_states/state_statistics.json",
+    "_states/state_time_by_trial.csv": "_states/state_time_by_trial.csv",
+    "_states/state_time_summary.csv": "_states/state_time_summary.csv",
+    "_states/state_transitions_by_trial.csv": "_states/state_transitions_by_trial.csv",
+    "_states/state_transition_matrix.csv": "_states/state_transition_matrix.csv",
+    "_states/state_transition_summary.csv": "_states/state_transition_summary.csv"
+  },
+  "source_files": [
+    {
+      "role": "report_preparation_code",
+      "path": "C:\\Users\\zajkowskiwk\\Documents\\cops-analysis\\human\\standard_report_data.py",
+      "sha256": "31d547888e58902122c6ba4979da6c4a5d5f1d5c271e6dbd3f710c4d210f7f90"
+    },
+    {
+      "role": "frozen_qc",
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\qc\\2d62172c22b995d76551\\session_qc.json",
+      "sha256": "21a53b8ab269e279eaeb6d57147dc3530f90d18a4b02f4164ba5893a97827875"
+    },
+    {
+      "role": "frozen_qc",
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\qc\\2d62172c22b995d76551\\trials.csv",
+      "sha256": "ba25e1dd4b743bb609d1ba7ab8be609de2f14623e518493dfba37176c1ec9fc7"
+    },
+    {
+      "role": "frozen_qc",
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\qc\\2d62172c22b995d76551\\calibration_validation.csv",
+      "sha256": "cb9b1ea75171932908261ef2236d8ae0be71286fecc83ccab27a8620d9115486"
+    },
+    {
+      "role": "frozen_native_gaze_csv",
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\qc\\2d62172c22b995d76551\\representative_gaze.csv",
+      "sha256": "811769496f9112ec1fed27d75de95e417772da6055c273e846137a1dc926321f"
+    },
+    {
+      "role": "numeric_calibration_validation_summary",
+      "path": "C:\\Users\\zajkowskiwk\\Documents\\cops-data\\data\\human\\t005\\2026.11.30\\t005_13.15.EyeCal\\t005_13.15.EyeCal.mat",
+      "sha256": "708d4db03e47a745ed2e4166a628fd539963a6415510b77a9e1b61dcc10ba918"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\fit_config.json",
+      "sha256": "2110f90771ca5891159d3d11ef81ab6102b02c406a883bd2b19738fd2473c91c"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\sm3_model.joblib",
+      "sha256": "1ecf047874aa1af44dc9a80aa105ceabefa4fab4af6a3dd444d426a8d84f436c"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\folds.csv",
+      "sha256": "676da66551af9f8c2c99d642a6f9fb0422c560c5ffbf725b2d6c525200248034"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\all_trials\\fit_config.json",
+      "sha256": "0a284ff4aa7ade7a1dca24c90972e9828a22350a5ff7d06e53f287d55abdfae7"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\all_trials\\sm3_model.joblib",
+      "sha256": "7e6775bb38518f59de4a8c2ecfb53a4374108e77f5a480652cd3c4b5102121e8"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\all_trials\\parameters_by_condition.csv",
+      "sha256": "0ff7448deb38bad0c3aac92638aee07c02b1ad74a1cf88d8736ee43d44aab14c"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\all_trials\\fit_diagnostics.json",
+      "sha256": "f27c199209c6fd58c2d429514947da70f2e32e636e8dffb4e299ab22eb5e3508"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\all_trials\\optimization_history.json",
+      "sha256": "f979857381c325b736931ba0911f2d01952e0b18894688c40d1585a1a08fc5d8"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\ccg\\b033ee1ca30577ed7fba\\sm3_ccg_summary.json",
+      "sha256": "06c0c0b3eacbf7a353b1afb34ef6385b2be92ae169f5adaff5e4203645c1eaf3"
+    },
+    {
+      "role": "heldout_state_statistics",
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\sm3_model.joblib",
+      "sha256": "1ecf047874aa1af44dc9a80aa105ceabefa4fab4af6a3dd444d426a8d84f436c"
+    },
+    {
+      "role": "heldout_state_statistics",
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\fit_config.json",
+      "sha256": "2110f90771ca5891159d3d11ef81ab6102b02c406a883bd2b19738fd2473c91c"
+    },
+    {
+      "role": "heldout_state_statistics",
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\heldout_predictions.mat",
+      "sha256": "0b24586ecd24c6db9f42696c39328f64176f0ea2a3887373d8a1e9a9108a83e0"
+    },
+    {
+      "role": "heldout_state_statistics",
+      "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\session_input\\b9a971c40fa904855701\\session_model_inputs.mat",
+      "sha256": "f67a4a760ef1ed12efe3e76533ca604103f5384a2fc1c8599d10512b3eb89ccf"
+    },
+    {
+      "role": "heldout_state_statistics",
+      "path": "C:\\Users\\zajkowskiwk\\Documents\\cops-data\\data\\human\\t005\\2026.11.30\\experimental\\t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "sha256": "1400afe474735b7fd5bd405cbbe7a3681452529c446f08aaaf5d821a3489fc79"
+    },
+    {
+      "role": "heldout_state_statistics",
+      "path": "C:\\Users\\zajkowskiwk\\Documents\\cops-analysis\\human\\standard_report_states.py",
+      "sha256": "f16078b3be6fbe4a72c47f6d4a40028bd6c1191bc73ddc40800354a738b132eb"
+    },
+    {
+      "role": "heldout_state_statistics",
+      "path": "C:\\Users\\zajkowskiwk\\Documents\\cops-analysis\\human\\sm3_replay.py",
+      "sha256": "d9d202d1d0bfaf2c0c0cfb3d6ff1fd11f4a28fc1b95be183b6663f6ca36921bf"
+    },
+    {
+      "role": "heldout_state_statistics",
+      "path": "C:\\Users\\zajkowskiwk\\Documents\\cops-analysis\\lqg-main\\notebooks\\tid.py",
+      "sha256": "3c5563cd4517a57359f807115f341887d4598e062437293b104d4dedd901a219"
+    }
+  ]
+}

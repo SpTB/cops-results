@@ -1,0 +1,972 @@
+{
+  "schema": "human-standard-fit-audit-v1",
+  "config": {
+    "background_noise_gt": null,
+    "base_defaults": {
+      "beta_velocity_bounds": [
+        0.0,
+        3.0
+      ],
+      "initial_sensory_sd": 0.001,
+      "p_switch_bounds": [
+        0.0001,
+        0.5
+      ],
+      "sensorimotor_latency_bounds_ms": [
+        60.0,
+        200.0
+      ],
+      "sensory_sd_bounds": [
+        0.001,
+        30.0
+      ],
+      "sigma_bounds": [
+        0.001,
+        15.0
+      ]
+    },
+    "block_cycles": 128,
+    "block_tol": 1e-06,
+    "engine": "Existing tid.py CPU/Numba + SciPy L-BFGS-B; no JAX/GPU",
+    "folds_sha256": "676da66551af9f8c2c99d642a6f9fb0422c560c5ffbf725b2d6c525200248034",
+    "heldout_cell_policy": "Zero test trials in a condition/fold are allowed; every training condition and overall test fold remains nonempty",
+    "input_export_sha256": "f67a4a760ef1ed12efe3e76533ca604103f5384a2fc1c8599d10512b3eb89ccf",
+    "maxiter": 160,
+    "n_folds": 5,
+    "n_trials": 65,
+    "numba_available": true,
+    "platform": "Windows-10-10.0.26100-SP0",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "raw_source_sha256": "1400afe474735b7fd5bd405cbbe7a3681452529c446f08aaaf5d821a3489fc79",
+    "schema": "human-direct-sm3-cv-v1",
+    "scientific_note": "All-2T joint sensory/motor/latency pilot fit without one-target calibration. Condition speed/process-Q scaling uses only known target motion across the export.",
+    "seed": 20261124,
+    "sm3_defaults": {
+      "difficulty_slope_bounds": [
+        0.0,
+        3.0
+      ],
+      "exclusion_radius": 4.0,
+      "hazard_rate_bounds": [
+        0.001,
+        20.0
+      ],
+      "initial_acquisition_rate": 2.0,
+      "initial_loss_rate": 0.1,
+      "initial_tracking_probability": 0.99,
+      "integration_step": 0.2,
+      "near_target_floor": 0.01,
+      "transition_width": 0.5
+    },
+    "source_hashes": {
+      "human\\fit_human_sm3.py": "6eaa56ae33ce84db9a457e8efd357a97eb95f95b141bb3347d194e480994a446",
+      "human\\sm3_full_fit.py": "d46aa2f4b57a29e65395d35014e097f7e14e506bae6d39738faf3eda8a25d3bc",
+      "lqg-main\\notebooks\\cops_eye.py": "52271416d3e2f7103073bcb63124a474d9d19f75f3a96d6d9d9b8ea4b92768c1",
+      "lqg-main\\notebooks\\sm.py": "e803b8cb3cdfb3d011740cb42c154d27958cdbfb937439b0ef376cfcfe84c23b",
+      "lqg-main\\notebooks\\tid.py": "3c5563cd4517a57359f807115f341887d4598e062437293b104d4dedd901a219"
+    },
+    "sparse_heldout_condition_cells": false,
+    "starts": [
+      {
+        "initial_sensorimotor_latency_ms": 130.0,
+        "start_beta_velocity": 0.15,
+        "start_sensory_sd": 1.0,
+        "start_sigma": 2.5
+      },
+      {
+        "initial_sensorimotor_latency_ms": 90.0,
+        "start_beta_velocity": 0.05,
+        "start_sensory_sd": 0.5,
+        "start_sigma": 1.0
+      },
+      {
+        "initial_sensorimotor_latency_ms": 180.0,
+        "start_beta_velocity": 0.4,
+        "start_sensory_sd": 2.0,
+        "start_sigma": 5.0
+      }
+    ],
+    "versions": {
+      "joblib": "1.5.3",
+      "numba": "0.66.0",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1"
+    }
+  },
+  "cvMetrics": {
+    "n_observations": 35100,
+    "nll_per_observation": 2.378659826049666,
+    "mean_p_nontracking": 0.011697183391048077
+  },
+  "nTrials": 65,
+  "trialIds": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72
+  ],
+  "nSteps": 35100,
+  "nScoredSteps": 35100,
+  "nMaskedSteps": 0,
+  "selectedFolds": [
+    {
+      "fold": 1,
+      "nTrainTrials": 52,
+      "nTestTrials": 13,
+      "nTestObservations": 7020,
+      "heldOutNll": 2.2579283810170048,
+      "selectedStart": 1,
+      "cycles": 38,
+      "latencyMs": 200.0,
+      "betaVelocity": 0.7414363923602281,
+      "sigmaMotorDeg": 0.38655452589889994,
+      "theta": [
+        1.7735938283377546,
+        0.29772713570856235,
+        0.5602155047508519,
+        -3.5016247219009062,
+        0.028255567415442728,
+        0.011951279839228588
+      ]
+    },
+    {
+      "fold": 2,
+      "nTrainTrials": 52,
+      "nTestTrials": 13,
+      "nTestObservations": 7020,
+      "heldOutNll": 2.3919465493578675,
+      "selectedStart": 2,
+      "cycles": 38,
+      "latencyMs": 200.0,
+      "betaVelocity": 0.5227741800028641,
+      "sigmaMotorDeg": 0.36630841506487494,
+      "theta": [
+        1.8211308992386694,
+        0.2716846768805458,
+        0.3940023899093328,
+        -3.4601477596847245,
+        0.0,
+        0.11299684012754141
+      ]
+    },
+    {
+      "fold": 3,
+      "nTrainTrials": 52,
+      "nTestTrials": 13,
+      "nTestObservations": 7020,
+      "heldOutNll": 2.597472882828767,
+      "selectedStart": 2,
+      "cycles": 24,
+      "latencyMs": 200.0,
+      "betaVelocity": 0.35374655876459643,
+      "sigmaMotorDeg": 0.33999445381123905,
+      "theta": [
+        1.862959681528105,
+        0.0,
+        0.6368547120587271,
+        -3.6818747888313834,
+        0.09815355321320897,
+        0.2812160473349269
+      ]
+    },
+    {
+      "fold": 4,
+      "nTrainTrials": 52,
+      "nTestTrials": 13,
+      "nTestObservations": 7020,
+      "heldOutNll": 2.3321053886014775,
+      "selectedStart": 2,
+      "cycles": 36,
+      "latencyMs": 200.0,
+      "betaVelocity": 0.5488067264832585,
+      "sigmaMotorDeg": 0.36185386430282934,
+      "theta": [
+        1.8328839182076022,
+        0.18589377650464567,
+        0.5521483677850889,
+        -3.4723470588485954,
+        0.0,
+        0.13549782383353515
+      ]
+    },
+    {
+      "fold": 5,
+      "nTrainTrials": 52,
+      "nTestTrials": 13,
+      "nTestObservations": 7020,
+      "heldOutNll": 2.3138459284432082,
+      "selectedStart": 2,
+      "cycles": 40,
+      "latencyMs": 200.0,
+      "betaVelocity": 0.5734013879675381,
+      "sigmaMotorDeg": 0.3752738040749715,
+      "theta": [
+        1.7330831621090361,
+        0.18395666820314374,
+        0.613788013275405,
+        -3.6364819721555635,
+        0.0,
+        0.02488985849721984
+      ]
+    }
+  ],
+  "allStarts": [
+    {
+      "start": 1,
+      "sha256": "81addaa85ce898b74c16559cff9621e0de2ff599bddc30ef55e87e2412553fad",
+      "folds": [
+        {
+          "fold": 1,
+          "cycles": 38,
+          "trainObjective": 2.3942373999686803,
+          "lastImprovement": 2.1417851860938697e-06,
+          "stoppingThreshold": 2.394239541753866e-06,
+          "reachedCycleBudget": false,
+          "optimizerSuccess": true
+        },
+        {
+          "fold": 2,
+          "cycles": 43,
+          "trainObjective": 2.359840816629274,
+          "lastImprovement": 2.1955211870761104e-06,
+          "stoppingThreshold": 2.359843012150461e-06,
+          "reachedCycleBudget": false,
+          "optimizerSuccess": true
+        },
+        {
+          "fold": 3,
+          "cycles": 48,
+          "trainObjective": 2.3115105343064197,
+          "lastImprovement": 2.2224192619546557e-06,
+          "stoppingThreshold": 2.3115127567256814e-06,
+          "reachedCycleBudget": false,
+          "optimizerSuccess": true
+        },
+        {
+          "fold": 4,
+          "cycles": 42,
+          "trainObjective": 2.3757824556345297,
+          "lastImprovement": 2.191456019762228e-06,
+          "stoppingThreshold": 2.375784647090549e-06,
+          "reachedCycleBudget": false,
+          "optimizerSuccess": true
+        },
+        {
+          "fold": 5,
+          "cycles": 43,
+          "trainObjective": 2.3803957027026956,
+          "lastImprovement": 2.1335519249099377e-06,
+          "stoppingThreshold": 2.3803978362546205e-06,
+          "reachedCycleBudget": false,
+          "optimizerSuccess": true
+        }
+      ],
+      "heldOutNll": 2.3784898699162467,
+      "filteredMapAgreementWithSelected": 0.9999145299145299
+    },
+    {
+      "start": 2,
+      "sha256": "a203f55ab5dcde8c9e4b77a082a7b4f2bcbf57f767080bad9d59ec66f78d30fe",
+      "folds": [
+        {
+          "fold": 1,
+          "cycles": 42,
+          "trainObjective": 2.3942385433910367,
+          "lastImprovement": 2.290912503699616e-06,
+          "stoppingThreshold": 2.39424083430354e-06,
+          "reachedCycleBudget": false,
+          "optimizerSuccess": true
+        },
+        {
+          "fold": 2,
+          "cycles": 38,
+          "trainObjective": 2.3598395685807594,
+          "lastImprovement": 2.239790693803201e-06,
+          "stoppingThreshold": 2.359841808371453e-06,
+          "reachedCycleBudget": false,
+          "optimizerSuccess": true
+        },
+        {
+          "fold": 3,
+          "cycles": 24,
+          "trainObjective": 2.3115081115864764,
+          "lastImprovement": 2.0912379046222895e-06,
+          "stoppingThreshold": 2.311510202824381e-06,
+          "reachedCycleBudget": false,
+          "optimizerSuccess": true
+        },
+        {
+          "fold": 4,
+          "cycles": 36,
+          "trainObjective": 2.37578182389286,
+          "lastImprovement": 2.2300513489170726e-06,
+          "stoppingThreshold": 2.375784053944209e-06,
+          "reachedCycleBudget": false,
+          "optimizerSuccess": true
+        },
+        {
+          "fold": 5,
+          "cycles": 40,
+          "trainObjective": 2.380395549788477,
+          "lastImprovement": 2.304161290656026e-06,
+          "stoppingThreshold": 2.3803978539497677e-06,
+          "reachedCycleBudget": false,
+          "optimizerSuccess": true
+        }
+      ],
+      "heldOutNll": 2.378498536316936,
+      "filteredMapAgreementWithSelected": 0.99997150997151
+    },
+    {
+      "start": 3,
+      "sha256": "0030e433577a82baa46a0ed762d277f8aafc274d858a621db47ad1342a336a76",
+      "folds": [
+        {
+          "fold": 1,
+          "cycles": 53,
+          "trainObjective": 2.3942391594060743,
+          "lastImprovement": 2.351267176514682e-06,
+          "stoppingThreshold": 2.394241510673251e-06,
+          "reachedCycleBudget": false,
+          "optimizerSuccess": true
+        },
+        {
+          "fold": 2,
+          "cycles": 56,
+          "trainObjective": 2.3598438283802894,
+          "lastImprovement": 2.34545774402406e-06,
+          "stoppingThreshold": 2.359846173838033e-06,
+          "reachedCycleBudget": false,
+          "optimizerSuccess": true
+        },
+        {
+          "fold": 3,
+          "cycles": 58,
+          "trainObjective": 2.31150935659875,
+          "lastImprovement": 2.22159314056114e-06,
+          "stoppingThreshold": 2.3115115781918907e-06,
+          "reachedCycleBudget": false,
+          "optimizerSuccess": true
+        },
+        {
+          "fold": 4,
+          "cycles": 54,
+          "trainObjective": 2.3757846274229664,
+          "lastImprovement": 2.2311880623071545e-06,
+          "stoppingThreshold": 2.3757868586110286e-06,
+          "reachedCycleBudget": false,
+          "optimizerSuccess": true
+        },
+        {
+          "fold": 5,
+          "cycles": 57,
+          "trainObjective": 2.3803995252937846,
+          "lastImprovement": 2.2902656930945398e-06,
+          "stoppingThreshold": 2.3804018155594776e-06,
+          "reachedCycleBudget": false,
+          "optimizerSuccess": true
+        }
+      ],
+      "heldOutNll": 2.3784973475397995,
+      "filteredMapAgreementWithSelected": 0.9999430199430199
+    }
+  ],
+  "conditionPerformance": [
+    {
+      "background": -1.0,
+      "visibility": 1.0,
+      "nObservations": 2700,
+      "heldOutNll": 2.0241065516307883
+    },
+    {
+      "background": 1.0,
+      "visibility": 0.8,
+      "nObservations": 8100,
+      "heldOutNll": 2.579407396119656
+    },
+    {
+      "background": 1.0,
+      "visibility": 0.85,
+      "nObservations": 7560,
+      "heldOutNll": 2.4562553584926405
+    },
+    {
+      "background": 1.0,
+      "visibility": 0.9,
+      "nObservations": 4860,
+      "heldOutNll": 2.278913484312244
+    },
+    {
+      "background": 1.0,
+      "visibility": 0.95,
+      "nObservations": 8640,
+      "heldOutNll": 2.323613549693604
+    },
+    {
+      "background": 1.0,
+      "visibility": 1.0,
+      "nObservations": 3240,
+      "heldOutNll": 2.287605303412437
+    }
+  ],
+  "parameterBoundHits": [
+    {
+      "fold": 1,
+      "condition": 1,
+      "parameter": "p_switch",
+      "bound": "lower",
+      "value": 0.0001
+    },
+    {
+      "fold": 1,
+      "condition": 1,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 1,
+      "condition": 2,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 1,
+      "condition": 3,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 1,
+      "condition": 4,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 1,
+      "condition": 5,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 1,
+      "condition": 6,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 2,
+      "condition": 1,
+      "parameter": "p_switch",
+      "bound": "lower",
+      "value": 0.0001
+    },
+    {
+      "fold": 2,
+      "condition": 1,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 2,
+      "condition": 2,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 2,
+      "condition": 3,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 2,
+      "condition": 4,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 2,
+      "condition": 5,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 2,
+      "condition": 6,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 3,
+      "condition": 1,
+      "parameter": "p_switch",
+      "bound": "lower",
+      "value": 0.0001
+    },
+    {
+      "fold": 3,
+      "condition": 1,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 3,
+      "condition": 2,
+      "parameter": "p_switch",
+      "bound": "lower",
+      "value": 0.0001
+    },
+    {
+      "fold": 3,
+      "condition": 2,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 3,
+      "condition": 3,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 3,
+      "condition": 4,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 3,
+      "condition": 5,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 3,
+      "condition": 6,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 4,
+      "condition": 1,
+      "parameter": "p_switch",
+      "bound": "lower",
+      "value": 0.0001
+    },
+    {
+      "fold": 4,
+      "condition": 1,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 4,
+      "condition": 2,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 4,
+      "condition": 3,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 4,
+      "condition": 4,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 4,
+      "condition": 5,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 4,
+      "condition": 6,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 5,
+      "condition": 1,
+      "parameter": "p_switch",
+      "bound": "lower",
+      "value": 0.0001
+    },
+    {
+      "fold": 5,
+      "condition": 1,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 5,
+      "condition": 2,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 5,
+      "condition": 3,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 5,
+      "condition": 4,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 5,
+      "condition": 5,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "fold": 5,
+      "condition": 6,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    }
+  ],
+  "hazardThetaBoundHits": [
+    {
+      "fold": 2,
+      "parameter": "loss background slope",
+      "bound": "lower",
+      "value": 0.0
+    },
+    {
+      "fold": 3,
+      "parameter": "acquisition background slope",
+      "bound": "lower",
+      "value": 0.0
+    },
+    {
+      "fold": 4,
+      "parameter": "loss background slope",
+      "bound": "lower",
+      "value": 0.0
+    },
+    {
+      "fold": 5,
+      "parameter": "loss background slope",
+      "bound": "lower",
+      "value": 0.0
+    }
+  ],
+  "occupancy": [
+    {
+      "estimate": "filtered",
+      "nLeft": 17019,
+      "nRight": 17712,
+      "nNonTracking": 369,
+      "nScored": 35100,
+      "nMissing": 0
+    },
+    {
+      "estimate": "smoothed",
+      "nLeft": 16985,
+      "nRight": 17708,
+      "nNonTracking": 407,
+      "nScored": 35100,
+      "nMissing": 0
+    }
+  ],
+  "fitConfigSha256": "2110f90771ca5891159d3d11ef81ab6102b02c406a883bd2b19738fd2473c91c",
+  "inputSha256": "f67a4a760ef1ed12efe3e76533ca604103f5384a2fc1c8599d10512b3eb89ccf",
+  "sourceSha256": "1400afe474735b7fd5bd405cbbe7a3681452529c446f08aaaf5d821a3489fc79",
+  "inferenceCaveat": "Held-out parameters exclude the whole trial. States still use that trial's gaze; zero-phase preprocessing uses future samples. This is not independent gaze validation.",
+  "finalAllTrials": {
+    "schema": "human-final-all-trials-parameter-audit-v1",
+    "nTrials": 65,
+    "trialIds": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "selectedStart": 2,
+    "trainingNll": 2.3657682274522105,
+    "inSampleNll": 2.3657682274522105,
+    "convergence": {
+      "completed_cycles": 37,
+      "converged": true,
+      "last_cycle_improvement": 2.2295653652193437e-06,
+      "optimizer_success": true,
+      "reached_cycle_budget": false,
+      "stopping_threshold": 2.3657704570175757e-06
+    },
+    "allStartsConverged": true,
+    "allInnerOptimizersSuccessful": true,
+    "sharedParameters": {
+      "beta_velocity": 0.5305485654817566,
+      "sigma_motor": 0.36764050919942814,
+      "sensorimotor_latency_ms": 200.0
+    },
+    "scalarParameterBoundHits": [
+      {
+        "condition": 1,
+        "parameter": "p_switch",
+        "bound": "lower",
+        "value": 0.0001
+      },
+      {
+        "condition": 1,
+        "parameter": "sensorimotor_latency_ms",
+        "bound": "upper",
+        "value": 200.0
+      },
+      {
+        "condition": 2,
+        "parameter": "sensorimotor_latency_ms",
+        "bound": "upper",
+        "value": 200.0
+      },
+      {
+        "condition": 3,
+        "parameter": "sensorimotor_latency_ms",
+        "bound": "upper",
+        "value": 200.0
+      },
+      {
+        "condition": 4,
+        "parameter": "sensorimotor_latency_ms",
+        "bound": "upper",
+        "value": 200.0
+      },
+      {
+        "condition": 5,
+        "parameter": "sensorimotor_latency_ms",
+        "bound": "upper",
+        "value": 200.0
+      },
+      {
+        "condition": 6,
+        "parameter": "sensorimotor_latency_ms",
+        "bound": "upper",
+        "value": 200.0
+      }
+    ],
+    "hazardTheta": [
+      1.7986232384857337,
+      0.19788974367328102,
+      0.5411435760054201,
+      -3.5366097339203764,
+      0.0,
+      0.11688319204760916
+    ],
+    "hazardThetaBoundHits": [
+      {
+        "parameter": "loss background slope",
+        "bound": "lower",
+        "value": 0.0
+      }
+    ],
+    "provenance": [
+      {
+        "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\all_trials\\sm3_model.joblib",
+        "sha256": "7e6775bb38518f59de4a8c2ecfb53a4374108e77f5a480652cd3c4b5102121e8"
+      },
+      {
+        "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\all_trials\\parameters_by_condition.csv",
+        "sha256": "0ff7448deb38bad0c3aac92638aee07c02b1ad74a1cf88d8736ee43d44aab14c"
+      },
+      {
+        "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\all_trials\\fit_config.json",
+        "sha256": "0a284ff4aa7ade7a1dca24c90972e9828a22350a5ff7d06e53f287d55abdfae7"
+      },
+      {
+        "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\all_trials\\fit_diagnostics.json",
+        "sha256": "f27c199209c6fd58c2d429514947da70f2e32e636e8dffb4e299ab22eb5e3508"
+      },
+      {
+        "path": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e\\all_trials\\optimization_history.json",
+        "sha256": "f979857381c325b736931ba0911f2d01952e0b18894688c40d1585a1a08fc5d8"
+      }
+    ]
+  },
+  "foldSessionCounts": [
+    {
+      "fold": 1,
+      "sessionId": "2026-11-30_1315",
+      "heldOutTrials": 13
+    },
+    {
+      "fold": 2,
+      "sessionId": "2026-11-30_1315",
+      "heldOutTrials": 13
+    },
+    {
+      "fold": 3,
+      "sessionId": "2026-11-30_1315",
+      "heldOutTrials": 13
+    },
+    {
+      "fold": 4,
+      "sessionId": "2026-11-30_1315",
+      "heldOutTrials": 13
+    },
+    {
+      "fold": 5,
+      "sessionId": "2026-11-30_1315",
+      "heldOutTrials": 13
+    }
+  ]
+}

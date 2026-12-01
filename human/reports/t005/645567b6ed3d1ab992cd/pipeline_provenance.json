@@ -1,0 +1,49 @@
+{
+  "mirror_pdf": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-t005-report\\output\\review-local\\t005_report.pdf",
+  "mirror_version_dir": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-t005-report\\output\\review-local\\t005\\645567b6ed3d1ab992cd",
+  "notebook_source_sha256": "2c397c9b8fa15da273f4fca0d1acc516eb37300411e0fb8f48f8b9caef9155cc",
+  "participant": "t005",
+  "pipeline_source_sha256": "cc90d67b524d7328b2e8c65f80efd0a63acb1bcc7840a4cfc3358d251cc22a1a",
+  "plan_sha256": "c179d59dac99bf9a70773eeac03953ec775a9a8bf6fe33c57c5f4d37e805375a",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "report_sha256": "72fd89eede7579b6e8a91d3fae2aa7c2f972415def6eba978ee75c897f8ce77d",
+  "schema": "cops-human-report-pipeline-run-v1",
+  "scientific_reuse": [
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\qc\\2d62172c22b995d76551",
+      "stage": "qc"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\timing\\c5e35b79bc8e74db84ae",
+      "stage": "timing"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\session_input\\b9a971c40fa904855701",
+      "stage": "session_input"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\fit\\12a73bb43fde704c902e",
+      "stage": "fit"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\ccg\\b033ee1ca30577ed7fba",
+      "stage": "ccg"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\figures\\1f6bd90fa118db8def1c",
+      "stage": "figures"
+    },
+    {
+      "action": "reuse",
+      "directory": "C:\\Users\\zajkowskiwk\\OneDrive - National Institutes of Health\\cops_project\\output\\human\\reports\\t005\\_scientific_cache\\behavior\\27da26915f8e49528e6c",
+      "stage": "behavior"
+    }
+  ],
+  "stable_pdf": "C:\\Users\\zajkowskiwk\\.codex\\visualizations\\2026\\11\\23\\01a20a01-4c92-7220-a634-3891faf7a223\\human-t005-report\\output\\review\\t005_report.pdf"
+}
