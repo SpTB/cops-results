@@ -1,0 +1,28 @@
+["/opt/anaconda3/envs/cops-report/bin/python", "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/build_human_sm3_plots.py", "--input", "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/ccg/92717d426c4d7eede240", "--fit", "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/fit/5ea71358619dd244ef85", "--output", "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/figures/882628ea5b01cc54ec9d", "--seed", "20261124", "--session-label", "t009 | 2026-12-01_1344"]
+findfont: Failed to find font weight semibold, now using 700.
+findfont: Failed to find font weight semibold, now using 700.
+findfont: Failed to find font weight semibold, now using 700.
+{
+  "nOriginalTrials": 90,
+  "nConditions": 4,
+  "bootstrap": {
+    "repetitions": 1000,
+    "seed": 20261124,
+    "unit": "whole original trial within condition",
+    "includesTrialsWithoutCCG": true,
+    "pointwisePercentiles": [
+      2.5,
+      97.5
+    ],
+    "minimumOriginalTrialSupportForInterval": 2,
+    "missingBootstrapReplicates": "Omitted per lag; finite replicate counts retained in CSV.",
+    "pairedAcrossPosteriorViews": true
+  },
+  "images": [
+    "sm3_ccg_filtered.png",
+    "sm3_ccg_smoothed_sensitivity.png",
+    "sm3_representative_states.png",
+    "sm3_state_occupancy.png",
+    "sm3_target_run_durations.png"
+  ]
+}

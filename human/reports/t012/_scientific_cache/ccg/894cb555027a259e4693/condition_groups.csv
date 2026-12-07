@@ -1,0 +1,5 @@
+groupIndex,groupLabel,background,visibility,nTrialsRequested
+1,Background 1 | visibility 0.6,1,0.6,44
+2,Background 1 | visibility 0.8,1,0.8,44
+3,Background 1 | visibility 1,1,1,45
+4,No background | visibility 1,-1,1,13

@@ -1,0 +1,81 @@
+{
+  "files": [
+    {
+      "bytes": 71142,
+      "path": "ccg_curves.csv",
+      "sha256": "c752d7bcf1f3d2d6644f670ccc534c340148fcc172b0ee30dd60c5897ad80c2c"
+    },
+    {
+      "bytes": 239714,
+      "path": "ccg_episode_summary.csv",
+      "sha256": "c4584bffc2eafede352cf251d8c3ad57dd32066279f3489e50e44a2fe7196bde"
+    },
+    {
+      "bytes": 224,
+      "path": "ccg_group_coverage.csv",
+      "sha256": "ce57f844b2049684fe7b52f0c4caffdd7624e0c044a599b8acfd599cb82daf26"
+    },
+    {
+      "bytes": 1675615,
+      "path": "ccg_trials.csv",
+      "sha256": "5a6a0c208c20c986dab1a50c2b98ebe15a65bb3ab986692a3002eb5b06f7e2ae"
+    },
+    {
+      "bytes": 550433,
+      "path": "compact_sm3_ccg.mat",
+      "sha256": "b6a88744a5c22c30b9f486e303361e18d1194f8a087bb35f92b58b644751854a"
+    },
+    {
+      "bytes": 219,
+      "path": "condition_groups.csv",
+      "sha256": "377f59eae076e60c212894f6cbfd4c7e42f468c540a2965433ce04b2f14f11d3"
+    },
+    {
+      "bytes": 733,
+      "path": "pipeline_export.m",
+      "sha256": "8f07f8e7bb85e731e05a35c0eb02b7d0cdf8fc21012aacfaf308bb6a489bf38e"
+    },
+    {
+      "bytes": 474732,
+      "path": "representative_states.csv",
+      "sha256": "3455c6524030027bebb1a32079ea6ab68c6ac479fd4c5f9b0e1b24ef6dd0c7c3"
+    },
+    {
+      "bytes": 10755,
+      "path": "sm3_ccg_summary.json",
+      "sha256": "ef36308353285902155b705487666c5593bd0163591924b904f141099be0ad90"
+    },
+    {
+      "bytes": 27149,
+      "path": "state_occupancy.csv",
+      "sha256": "eba13e934f5d588c0f27bea7aed73b1d4ebef3260f9be1706371a789a6895d86"
+    },
+    {
+      "bytes": 559459,
+      "path": "state_runs.csv",
+      "sha256": "af8fbe6b6d3e546ec3442ff4f86bb301bf5d6e9146f613f7f123bab913954300"
+    }
+  ],
+  "identity": {
+    "code": "37fc36359f87ffa60b85f24e9fb6d20057eb7210b8f2396626ebb0f3e002e51d",
+    "options": {
+      "aggregateMode": "trial",
+      "ccgTimebase": "step",
+      "ccgWindowSec": [
+        -0.5,
+        1.5
+      ],
+      "demeanMode": "chunk",
+      "interpBlinkSec": 0,
+      "lowpassHz": 2,
+      "minChunkSec": 0.1,
+      "minTrackingSec": 0.1,
+      "stepClockOffsetSec": 0,
+      "targetStepTimingMode": "frame",
+      "trackingBridgeMaxSec": 0
+    },
+    "sidecar_sha256": "c09f1bc56b454784cb7ff31f430f413da4131e002ca49568e9d80efe0af59040"
+  },
+  "schema": "human-pipeline-stage-v1",
+  "stage": "ccg"
+}

@@ -1,0 +1,2 @@
+cd('/Users/grangerej/Desktop/Projects/CoPs/cops-analysis'); setup_cops_analysis; addpath('/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human');
+export_human_session_qc('/Users/grangerej/Desktop/Projects/CoPs/data/human/t012/T012_2026.12.03/experimental/t012_14.51.t161_540-by-30Hz_steps_gs3_noiseMixNull-1-1-1-1-1.mat','/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/qc/1245cbd4ea137ab68edd',{'/Users/grangerej/Desktop/Projects/CoPs/data/human/t012/T012_2026.12.03/t012_14.51.EyeCal/t012_14.51.EyeCal.mat'});

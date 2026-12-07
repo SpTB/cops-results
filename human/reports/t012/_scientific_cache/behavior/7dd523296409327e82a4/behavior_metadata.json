@@ -1,0 +1,80 @@
+{
+  "schema": "cops-human-native-behavior-v1",
+  "heldOut": true,
+  "estimate": "filtered",
+  "nTrials": 146,
+  "nSteps": 78840,
+  "nDetectedSaccades": 3264,
+  "sources": {
+    "path": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t012/T012_2026.12.03/experimental/t012_14.51.t161_540-by-30Hz_steps_gs3_noiseMixNull-1-1-1-1-1.mat",
+    "sha256": "d92b0d244c2a7d5ee259da971f0c57b9a45135d815edf9d65a544b4273e4858d"
+  },
+  "predictionFile": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/heldout_predictions.mat",
+  "predictionSha256": "b502cf09668e44925bc1f2f9ff077af3fddcc14c11e8d1e4dbc6ff57d7a385ed",
+  "inputFile": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/session_input/858dece83d1733d5d11f/session_model_inputs.mat",
+  "inputSha256": "2a699834da91287ba4cb88cfdffcfa091d48f22000dd7894e181686d6bbf9472",
+  "fitConfigFile": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/fit_config.json",
+  "fitConfigSha256": "dde94a4c7e28595274b498e920784ad41ace3037e81de1db2eaef7272b2fbfe5",
+  "code": [
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/export_human_behavior.m",
+      "sha256": "bda896a00d3949740c0e72a6806ba79cd9a49fb5a12d81faecfeefb6f7348412"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/compute_human_behavior_trial.m",
+      "sha256": "d1244ceb2dfa0eb2e84e8d32bc4f5a2652dbe28c2d7b2ec285a86cc3cb7438e4"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/reconstructEyePx.m",
+      "sha256": "3e2e3a96061569af4bab4687ad0fd2e1e04a9e11e989af9728befe13a55cb256"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/mapTargetsByStep.m",
+      "sha256": "4f2865d9fe5a80fbf9c09c6c974a27512515ee168f5fc5bc5fbfc58a021b07af"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/computeStepIndices.m",
+      "sha256": "bb704b158da98aa95ac90b003a2d69cc00acd506ee1785cd94967a9779c89c0c"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/detectTrackingSaccadesCoPs.m",
+      "sha256": "edad016a810bbf958bf7a5458bde4d2e538bbdef11af38979981c6a425c20318"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/computeTrackedBiasMetricsCoPs.m",
+      "sha256": "68e569168d9810bd77799e08d39f182ad165a0267fc0f188ddb437104d3860b7"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/getGaussianCenterPx.m",
+      "sha256": "8e950776f85e235ccc636e361dc95e6ef32e1f7cde87cd62e3523b53f4edec66"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/px2deg.m",
+      "sha256": "80423c45715938474bd6c15c6c201ac4a4e28a5f9f71b1f68598214515b03f5a"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/behavior/7dd523296409327e82a4/behavior_trial_metrics.csv",
+      "sha256": "2a8437760850533da8ebfe5544a875a29dc218b79d873284efee5b4d66df1b6a"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/behavior/7dd523296409327e82a4/behavior_step_metrics.csv",
+      "sha256": "76966327a2673d9290f3f7b083403528e20078ce5be92155a16655b84039d02e"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/behavior/7dd523296409327e82a4/behavior_saccades.csv",
+      "sha256": "1e9ac99bcc0e5f2f669360a55464e1ccc3271d4a9fb1568481aa54d710e455c9"
+    }
+  ],
+  "methods": {
+    "trackingSelection": "Fraction choosing the current reward-nearer target among finite in-texture native GO samples with scored strict held-out filtered MAP L/R and distinct target-reward distances. N, tied MAP maxima, missing scores, and reward-distance ties are excluded and counted.",
+    "stateTimeMapping": "Logged frame steps; initial-left/right identity remains fixed through crossings. Samples outside modeled steps are excluded. No clocks are reset.",
+    "nativeGaze": "Original per-trial calibration, binocular NaN-omitting mean, no interpolation or low-pass filtering.",
+    "saccadeDetection": "Existing detectTrackingSaccadesCoPs: speed >=30 deg/s, smoothed-endpoint amplitude >=1 deg, duration 8 ms to5 s using sample-count support, five-native-sample smoothing. Raw and detector amplitudes are both exported. Finite in-texture modeled GO segments are split at NaNs/out-of-bounds/native clock gaps >1.5 median dt before detection.",
+    "saccadeChoice": "An event enters exactly one target zone: outside at onset and inside at landing, using each instantaneous target position. Zone radius is2.5 times the saved positive targetRadiusPx, applied once. Reward-nearer identity is evaluated at landing; both/neither entries and reward ties are excluded and counted. Physical events are independent of SM3 state; endpoint states/masks are annotations.",
+    "trackingBias": "Existing computeTrackedBiasMetricsCoPs on the same tracking-choice sample mask. Gaze minus current assigned target, projected toward per-trial reward, screen center, and the reward direction orthogonal to the screen-center direction; positive values point toward the named center. Units visual degrees. Undefined axes are NaN and counted. Within-state saccades remain included.",
+    "aggregation": "Trial-level fractions and trial-level mean bias; report groups average whole trials equally and bootstrap whole trials. Counts also permit exposure/event-weighted descriptive fractions.",
+    "interpretation": "Same-gaze-conditioned within-participant descriptions, not independent state validation, causal reward effects, or population inference. Coherence is reported separately from target visibility; do not invent a coherence trend when constant."
+  }
+}

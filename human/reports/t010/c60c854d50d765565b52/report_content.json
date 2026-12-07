@@ -1,0 +1,682 @@
+{
+  "title": "t010 | Session quality report",
+  "subtitle": "t010 | session 2026-12-02 | 1 recording | 2026-12-03",
+  "footer": "t010 | session 2026-12-02 | 1 recording | Standard human analysis",
+  "metrics": [
+    {
+      "value": 146,
+      "label": "SM3-eligible two-target trials"
+    },
+    {
+      "value": "99.56%",
+      "label": "finite eligible-trial gaze samples"
+    },
+    {
+      "value": "500 Hz",
+      "label": "native tracker cadence"
+    },
+    {
+      "value": "120.0 Hz",
+      "label": "typical recorded flip cadence"
+    },
+    {
+      "value": 1,
+      "label": "saved calibration epochs"
+    },
+    {
+      "value": 1,
+      "label": "recording-specific reward blocks"
+    }
+  ],
+  "overview": [
+    "This session comprises 1 recording: 160 main attempts, 160 completed main trials and 146 eligible two-target trials. SM3 excludes 14 single-target, 0 aborted/unscored and 0 completed two-target attempts with no native gaze stream. 1 recordings contribute model trials; zero-eligible recordings remain in the inventory. The full inventory contains 161 saved trial records (160 main; 1 pre); detailed QC covers 161 saved records in the contributing files. The saved reward peak was [0.25, 0.75] on main trials 1-160. Coordinates within the stimulus field run from [0, 0] at the upper left to [1, 1] at the lower right.",
+    "Saved target visibility: 0.6, 0.8, 1. Saved motion coherence: 1. No-background trials remain a separate reference.",
+    "The selected trials cover 1 recording-specific reward blocks and 1 distinct display reward centers. Recording boundaries are marked when multiple recordings are pooled. Original trial indices are preserved in the mapping; analysis indices are unique across recordings."
+  ],
+  "overview_figure": "_qc/figures/qc_overview.png",
+  "overview_caption": "Counts and performance describe this participant. Calibration, timing and inferred-state analyses retain their own denominators. Plot labels identify contributing recordings: R1 = 13:41.",
+  "pages": [
+    {
+      "title": "Clocks and recording quality",
+      "figure": "_qc/figures/timing_quality.png",
+      "figure_height": 305,
+      "caption": "Completed/scored main trials; observed flips, native gaze clocks and saved estimates remain distinct. Plot labels identify contributing recordings: R1 = 13:41.",
+      "paragraphs": [
+        "<b>Clock estimates.</b> Saved refresh metadata: 120.00 Hz; median recorded flip cadence: 120.00 Hz. Native tracker cadence: 500 Hz. Saved refresh estimates, target updates and native gaze clocks remain separate.",
+        "<b>Cadence diagnostic.</b> 122 of 146 selected-trial flags fail; median saved missed-refresh-slot count is 3. These are not lost target-step or photodiode bit-error counts. Nominal target updates: 30.00 Hz.",
+        "<b>Independent verification.</b> Native finite-sample support is 99.56% of 1,413,845 recorded main-trial eye samples. The native clock has 0 recorded gap flags and 0 nonpositive intervals. ADC channel range is 0.01 to 0.74 V; software timestamps alone do not establish physical display onset.",
+        "<b>Matched detailed audit.</b> Sync-active adjacent flips: 435 late of 314,325 (0.14%). Median interior target-onset interval: 33.33 ms; median final schedule drift: 0.11 ms; maximum positive drift: 58.42 ms. These pooled medians use individual intervals/trials, not averages of recording medians."
+      ]
+    },
+    {
+      "title": "Points earned by condition",
+      "figure": "_performance/points_by_condition.png",
+      "figure_height": 220,
+      "caption": "Raw equal-trial means and 95% whole-trial bootstrap intervals (1,000 resamples). No-background controls are separate from the visibility manipulation.",
+      "paragraphs": [
+        "160 completed and scored main trials contribute; practice, pre trials and aborted/unscored attempts are excluded. Points use the saved fractional pointsEarned, rather than the number of reward events. Conditions retain background, target count, target visibility and saved motion coherence."
+      ],
+      "table": [
+        [
+          "Condition",
+          "Trials",
+          "Mean points",
+          "95% CI"
+        ],
+        [
+          "Background 1; 2 targets; visibility 0.6",
+          "44",
+          "10.18",
+          "[9.12, 11.32]"
+        ],
+        [
+          "Background 1; 2 targets; visibility 0.8",
+          "44",
+          "11.23",
+          "[10.56, 11.93]"
+        ],
+        [
+          "Background 1; 2 targets; visibility 1",
+          "45",
+          "13.16",
+          "[12.27, 14.10]"
+        ],
+        [
+          "No background; 1 target",
+          "14",
+          "14.55",
+          "[12.84, 16.63]"
+        ],
+        [
+          "No background; 2 targets",
+          "13",
+          "15.76",
+          "[13.46, 18.39]"
+        ]
+      ],
+      "column_widths": [
+        225,
+        45,
+        90,
+        127
+      ]
+    },
+    {
+      "title": "Visibility-adjusted trial-number trends",
+      "figure": "_performance/trial_trends.png",
+      "figure_height": 220,
+      "caption": "133 completed/scored two-target main trials with background noise. Accuracy uses 133 trials with finite error; points use 133 trials with finite recorded points. Dots remove fitted recording/block/condition offsets; lines are linear trends with 95% confidence intervals.",
+      "paragraphs": [
+        "Negative tracking-error slopes indicate improved accuracy; positive points slopes indicate greater reward collection. Interpret estimates with their uncertainty intervals.",
+        "Accuracy is the median distance from valid native binocular gaze to the nearest target, using the actual logged display steps. Lower error means greater accuracy; this metric is independent of SM3 state labels.",
+        "Trial number retains positions of intervening control trials and resets at recording boundaries. The model adjusts categorically for visibility, background, motion coherence and recording-specific reward blocks. HAC standard errors use three adjacent analyzed-trial lags within each recording, with a finite-sample correction and t reference distribution. No autocovariance crosses recording boundaries.",
+        "These are exploratory within-participant descriptions. Condition means are not visibility-adjusted; trend estimates are adjusted. Intervals do not establish a population effect or absence of learning."
+      ],
+      "table": [
+        [
+          "Outcome",
+          "N",
+          "Change / 10 trials",
+          "95% CI",
+          "p"
+        ],
+        [
+          "Median error (deg)",
+          "133",
+          "-0.014",
+          "[-0.042, +0.014]",
+          "0.33"
+        ],
+        [
+          "Points per trial",
+          "133",
+          "+0.199",
+          "[+0.102, +0.295]",
+          "<0.001"
+        ]
+      ],
+      "column_widths": [
+        120,
+        32,
+        112,
+        168,
+        55
+      ]
+    },
+    {
+      "title": "SM3 fit: data, cross-validation and convergence",
+      "figure": "_fit/sm3_fit_convergence.png",
+      "figure_height": 225,
+      "caption": "All training histories and selected-model held-out scores. Starts are selected per fold using training NLL only. NA cells contain no held-out observations; observation-weighted NLL aggregates exclude those cells rather than assigning zero NLL.",
+      "paragraphs": [
+        "The existing distance-gated three-state model was jointly fit to 146 whole trials, with 5 frozen folds and 3 starts. 78,714 of 78,840 exported steps were scored; 126 remain missing. Included recordings share scientific parameters; every trial restarts its state sequence.",
+        "Filtered MAP labels 7,265 scored steps as non-tracking and 71,449 as a target. Held-out NLL: 2.9514 per observation. 0 start/fold fits reached the cycle budget; 0 report an inner-optimizer failure. Minimum filtered-MAP start agreement: 99.968%. These checks assess numerical stability, not model identification or state accuracy.",
+        "Whole-trial folds are balanced by condition within the included recording(s); held-out trials do not test a new recording or day. Condition-stratified whole trials; a recording/condition cell has fewer than two trials or only one recording is selected.",
+        "Eligibility: 160 main attempts, 160 completed main trials, and 146 completed/scored two-target model trials. Excluded from SM3: 14 single-target main trials and 0 aborted/unscored main attempts and 0 completed two-target trials without a recorded native gaze stream. 1 of 1 recordings contribute eligible trials."
+      ],
+      "table": [
+        [
+          "Fold",
+          "Train trials",
+          "Test trials",
+          "Scored steps",
+          "Test NLL",
+          "Start",
+          "Cycles"
+        ],
+        [
+          "1",
+          117,
+          29,
+          15628,
+          "2.9491",
+          1,
+          23
+        ],
+        [
+          "2",
+          117,
+          29,
+          15626,
+          "2.8782",
+          1,
+          23
+        ],
+        [
+          "3",
+          117,
+          29,
+          15639,
+          "2.9109",
+          1,
+          26
+        ],
+        [
+          "4",
+          117,
+          29,
+          15653,
+          "2.8072",
+          3,
+          47
+        ],
+        [
+          "5",
+          116,
+          30,
+          16168,
+          "3.2031",
+          3,
+          44
+        ]
+      ],
+      "column_widths": [
+        36,
+        62,
+        60,
+        94,
+        87,
+        66,
+        94
+      ]
+    },
+    {
+      "title": "SM3 final all-trial parameters and interpretation",
+      "figure": "_fit/sm3_fit_parameters.png",
+      "figure_height": 280,
+      "caption": "Parameters come from a separate fit to all eligible trials. Expected switches per tracking second equal the fitted step probability divided by the reference step duration (33.00 ms). This rate applies to steps that stay in tracking. The held-out switching page summarizes observed-step transitions separately.",
+      "table": [
+        [
+          "Fit",
+          "Motor SD (deg)",
+          "Velocity scaling beta",
+          "Fitted latency (ms)"
+        ],
+        [
+          "All 146 trials",
+          "0.322",
+          "0.577",
+          "200.00"
+        ]
+      ],
+      "column_widths": [
+        50,
+        120,
+        150,
+        179
+      ],
+      "paragraphs": [
+        "All-trial training NLL: 2.9493 per observation; selected start 2 using training NLL only. Selected optimization converged: True; all starts converged: True; all inner optimizers successful: True. These are in-sample fit diagnostics, not held-out performance.",
+        "Parameters at configured bounds: sensorimotor_latency_ms. A boundary value is constrained by the fit and is not a measured physiological latency.",
+        "This all-two-target analysis jointly estimates sensory, motor and latency terms without a one-target calibration. Model gaze uses 5-Hz zero-phase filtering, short-blink interpolation and median step aggregation. Final all-trial estimates do not replace held-out states in CCG or behavior summaries."
+      ]
+    },
+    {
+      "title": "SM3 held-out tracking and nontracking time",
+      "figure": "_states/sm3_state_time.png",
+      "figure_height": 245,
+      "caption": "Bars partition all actual GO time; table state fractions condition on scored time. These are time-weighted pooled summaries, not step counts or averages of trial percentages. Posterior-weighted occupancy is primary; strict-MAP labels are descriptive. Gray time is not nontracking. All scored steps contribute; the CCG minimum-run filter is not applied.",
+      "paragraphs": [
+        "Original frame timestamps cover 2640.33 s of GO; 2636.13 s have scored model observations. Masked model support: 4.20 s; native timestamp gaps: 0.00 s; unmapped frame support: 0.00 s. Tracking means L or R; N means nontracking. MAP tied maxima remain separate (0.000 s).",
+        "Each scored step's posterior describes its entire displayed interval; substep gaze-sampling support is not resolved. L/R identify the initially left/right targets, fixed through crossings. Only held-out filtered CV states are used; the all-trial fit supplies no labels here. Prepared gaze includes zero-phase preprocessing, so these are model-based descriptions, not independent validation."
+      ],
+      "table": [
+        [
+          "Condition",
+          "GO / scored s",
+          "Posterior T / N (scored)",
+          "MAP T / N (scored)"
+        ],
+        [
+          "Overall",
+          "2640.3 / 2636.1",
+          "0.907 / 0.093",
+          "0.908 / 0.092"
+        ],
+        [
+          "v=0.6",
+          "795.7 / 795.2",
+          "0.819 / 0.181",
+          "0.820 / 0.180"
+        ],
+        [
+          "v=0.8",
+          "795.7 / 794.1",
+          "0.922 / 0.078",
+          "0.923 / 0.077"
+        ],
+        [
+          "v=1",
+          "813.8 / 812.2",
+          "0.957 / 0.043",
+          "0.958 / 0.042"
+        ],
+        [
+          "No bg",
+          "235.1 / 234.7",
+          "0.981 / 0.019",
+          "0.981 / 0.019"
+        ]
+      ],
+      "column_widths": [
+        75,
+        120,
+        145,
+        145
+      ]
+    },
+    {
+      "title": "SM3 held-out switching and observed bouts",
+      "figure": "_states/sm3_state_switches.png",
+      "figure_height": 235,
+      "caption": "Expected counts come from authentic filtered pairwise state posteriors, not multiplied marginals. Matrix rows normalize expected counts across the observed variable-duration intervals; self-transitions remain included. Rates divide by the matching origin-state exposure and use a log axis; table values are linear.",
+      "paragraphs": [
+        "Eligible adjacent intervals: 78,521, spanning 2623.33 s. Expected L/R target switches: 26.18; tracking losses: 190.88; acquisitions: 296.12. Strict-MAP descriptive counts are 102, 447, and 488, respectively. No transition crosses a trial, missing observation, nonconsecutive saved step, or native tracker gap. Late but valid display intervals remain included.",
+        "MAP bouts are observed fragments censored at trial/gap/missing/tied-state edges, not fitted switch probabilities converted to durations. Nontracking: median 0.233 s, 532 fragments (129 edge-censored); Tracking: median 2.767 s, 596 fragments (239 edge-censored). These summaries do not identify physical saccades or physiological latency."
+      ],
+      "table": [
+        [
+          "Condition",
+          "L/R switches / T s",
+          "Tracking losses / T s",
+          "Acquisitions / N s",
+          "T / N origin seconds"
+        ],
+        [
+          "Overall",
+          "0.011",
+          "0.080",
+          "1.212",
+          "2378.907 / 244.423"
+        ],
+        [
+          "v=0.6",
+          "0.020",
+          "0.090",
+          "0.619",
+          "648.049 / 143.513"
+        ],
+        [
+          "v=0.8",
+          "0.013",
+          "0.070",
+          "1.382",
+          "728.264 / 61.931"
+        ],
+        [
+          "v=1",
+          "0.004",
+          "0.075",
+          "2.757",
+          "773.380 / 34.607"
+        ],
+        [
+          "No bg",
+          "0.004",
+          "0.103",
+          "6.018",
+          "229.214 / 4.372"
+        ]
+      ],
+      "column_widths": [
+        65,
+        105,
+        105,
+        105,
+        105
+      ]
+    },
+    {
+      "title": "SM3-based CCG across target visibility",
+      "figure": "figures/sm3_ccg_filtered.png",
+      "figure_height": 350,
+      "caption": "Held-out filtered strict-MAP target states; non-tracking, ties and missing states excluded. Positive lag means gaze follows the inferred tracked target.",
+      "paragraphs": [
+        "Gaze is filtered at 2 Hz. Curves retain the established actual-frame-to-target-step mapping, minimum 0.1-s run/chunk rules, no bridging, and equal-trial aggregation. Bands are pointwise 95% whole-trial bootstrap intervals.",
+        "These are descriptive state-conditioned associations. The same gaze contributes to state inference and zero-phase model preparation has lookahead. Held-out parameters do not make the labels independent tracking validation or establish physiological latency."
+      ]
+    },
+    {
+      "title": "Illustrative native gaze",
+      "figure": "_qc/figures/representative_gaze_1.png",
+      "figure_height": 430,
+      "caption": "Recording 2026-12-02_1341, source trial 4 = analysis trial 4. Recording 2026-12-02_1341, source trial 12 = analysis trial 12. Full saved trial duration. The pale vertical line at zero marks GO.",
+      "paragraphs": [
+        "Examples use the first usable completed and scored main trial per condition. Native samples are unfiltered, and missing samples and clock gaps break the gaze lines. Targets follow the saved display flips.",
+        "The dashed green lines mark the reward peak projected onto each gaze axis. In the reward panel, the dotted horizontal line is the saved threshold. Vertical marks show accepted crossings. Evidence resets use the saved scoring times; some recordings retain crossings without a time-aligned evidence trace."
+      ]
+    },
+    {
+      "title": "Illustrative native gaze (continued)",
+      "figure": "_qc/figures/representative_gaze_2.png",
+      "figure_height": 430,
+      "caption": "Recording 2026-12-02_1341, source trial 2 = analysis trial 2. Recording 2026-12-02_1341, source trial 5. Full saved trial duration. The pale vertical line at zero marks GO.",
+      "paragraphs": [
+        "Examples use the first usable completed and scored main trial per condition. Native samples are unfiltered, and missing samples and clock gaps break the gaze lines. Targets follow the saved display flips.",
+        "The dashed green lines mark the reward peak projected onto each gaze axis. In the reward panel, the dotted horizontal line is the saved threshold. Vertical marks show accepted crossings. Evidence resets use the saved scoring times; some recordings retain crossings without a time-aligned evidence trace."
+      ]
+    },
+    {
+      "title": "Illustrative native gaze (continued)",
+      "figure": "_qc/figures/representative_gaze_3.png",
+      "figure_height": 430,
+      "caption": "Recording 2026-12-02_1341, source trial 11 = analysis trial 11. Full saved trial duration. The pale vertical line at zero marks GO.",
+      "paragraphs": [
+        "Examples use the first usable completed and scored main trial per condition. Native samples are unfiltered, and missing samples and clock gaps break the gaze lines. Targets follow the saved display flips.",
+        "The dashed green lines mark the reward peak projected onto each gaze axis. In the reward panel, the dotted horizontal line is the saved threshold. Vertical marks show accepted crossings. Evidence resets use the saved scoring times; some recordings retain crossings without a time-aligned evidence trace."
+      ]
+    },
+    {
+      "title": "Choosing the target closer to reward",
+      "figure": "figures/behavior_selection.png",
+      "figure_height": 230,
+      "caption": "Dots give equal weight to eligible trials. Bars span the 2.5th to 97.5th percentiles of 1,000 resamples of whole trials within each condition. n counts eligible trials and the dashed 0.5 line provides a visual reference.",
+      "paragraphs": [
+        "Tracking the nearer target uses each trial\u2019s fraction of eligible tracking samples spent on the nearer target. Eligibility requires finite, in-texture native GO gaze, a held-out filtered strict-MAP L/R state, and a unique nearer target at that sample.",
+        "Chose closer averages each trial\u2019s fraction of single-target entries toward the nearer target. A saccade starts outside and lands inside the target zone (2.5\u00d7 saved target radius). The detector uses 30 deg/s, a 1 deg minimum smoothed amplitude, 8 ms\u20135 s sample support, and five-sample smoothing. Missing gaze, gaps and off-texture segments split detection.",
+        "Acquire first uses the earliest detected target-entering saccade during modeled GO, classified by distance to reward at landing. Trials with no candidate (11) or an ambiguous first landing (3) are excluded. Gaze already on a target at GO and smooth-pursuit entries fall outside this definition.",
+        "Disjoint sample exclusions (invalid gaze first): invalid/out of bounds 4,622; missing model 0; N 119,646; MAP ties 0; reward ties/invalid 0. Event exclusions: neither entry 2,482; both 14; reward ties 0; invalid geometry 0."
+      ],
+      "table": [
+        [
+          "Visibility",
+          "Tracking nearer / samples",
+          "Chose closer / entries",
+          "First closer / trials",
+          "Trials track / chose / first"
+        ],
+        [
+          "0.6",
+          "179669 / 325,814",
+          "110 / 194",
+          "24 / 42",
+          "44 / 43 / 42"
+        ],
+        [
+          "0.8",
+          "176157 / 366,122",
+          "82 / 156",
+          "23 / 40",
+          "44 / 41 / 40"
+        ],
+        [
+          "1",
+          "244131 / 388,669",
+          "79 / 134",
+          "23 / 41",
+          "45 / 42 / 41"
+        ],
+        [
+          "No bg 1",
+          "68541 / 115,051",
+          "16 / 30",
+          "5 / 9",
+          "13 / 9 / 9"
+        ]
+      ],
+      "column_widths": [
+        63,
+        111,
+        104,
+        104,
+        100
+      ]
+    },
+    {
+      "title": "Choosing left vs right and up vs down",
+      "figure": "figures/behavior_directional_choice.png",
+      "figure_height": 386,
+      "caption": "Dots give equal weight to eligible trials within each condition. Bars show the 95% interval from 1,000 whole-trial bootstrap draws. n counts eligible trials.",
+      "paragraphs": [
+        "Direction is relative to the two displayed targets. The left target has the smaller screen X coordinate and the upper target the smaller screen Y coordinate. Their ordering can change during a trial.",
+        "Tracking uses eligible native samples in a held-out strict-MAP tracking state. Chose uses all qualifying single-target saccade landings. Acquire first uses the earliest detected entry in each trial. Equal target positions along an axis and ambiguous first landings are excluded from that estimate."
+      ]
+    },
+    {
+      "title": "Tracking choices over time",
+      "figure": "figures/behavior_tracking_time.png",
+      "figure_height": 410,
+      "caption": "Points give equal weight to trials with eligible tracking samples in each bin. Shaded intervals show pointwise 95% whole-trial bootstrap intervals. The dotted line marks a 0.5 reference.",
+      "paragraphs": [
+        "Each bin estimates the fraction of native tracking samples spent on the target currently nearer reward, farther left, or higher on screen. Target ordering is evaluated at the displayed step. Equal positions or distances leave that choice undefined.",
+        "Time zero is the saved GO timestamp. Bins are two seconds wide, with a short final remainder joined to the preceding bin. Each target step contributes all of its sample counts to the bin of its first logged GO display onset."
+      ]
+    },
+    {
+      "title": "Condition-adjusted selection across trials",
+      "figure": "figures/behavior_selection_trial_trends.png",
+      "figure_height": 340,
+      "caption": "Lines show fitted selection at a fixed condition mix within each panel. Shading gives pointwise 95% confidence intervals. The dotted horizontal line marks 50%.",
+      "paragraphs": [
+        "Each eligible two-target trial has equal weight. The fit uses a common linear slope with separate baselines for each recording, reward block and task-condition combination. Conditions include background, visibility and motion coherence. No-background trials form a separate condition.",
+        "Main-trial number keeps the original positions of one-target and other ineligible attempts. The table gives change in percentage points per 10 main attempts, 95% intervals and eligible trial counts. Intervals use within-recording HAC errors with up to three adjacent analyzed trials."
+      ],
+      "table": [
+        [
+          "Target",
+          "Tracking",
+          "Saccade choices",
+          "First acquisition"
+        ],
+        [
+          "Nearer to reward",
+          "+2.24 [+1.09, +3.38], n=146",
+          "+2.19 [+0.98, +3.40], n=135",
+          "+4.00 [+2.71, +5.29], n=132"
+        ],
+        [
+          "Left",
+          "+1.18 [-0.08, +2.43], n=146",
+          "+1.08 [-0.21, +2.37], n=135",
+          "+1.12 [-0.56, +2.79], n=132"
+        ],
+        [
+          "Upper",
+          "-2.57 [-3.74, -1.40], n=146",
+          "-2.24 [-3.45, -1.02], n=135",
+          "-3.63 [-5.37, -1.89], n=132"
+        ]
+      ],
+      "column_widths": [
+        88,
+        127,
+        127,
+        141
+      ]
+    },
+    {
+      "title": "Gaze occupancy at reward center [0.25, 0.75]",
+      "figure": "_qc/figures/gaze_target_occupancy.png",
+      "figure_height": 365,
+      "caption": "146 of 146 completed and scored two-target main trials at this center contributed 1,315,302 valid gaze and 2,630,604 paired target samples.",
+      "paragraphs": [
+        "Each heatmap uses one reward center with at least 30 contributing trials. Locations are normalized to the stimulus field, with [0, 0] at the upper left.",
+        "Following MATLAB gazeHeat, both target positions are sampled at valid gaze times during GO. The densities use 0.25\u00b0 bins and 0.5\u00b0 Gaussian smoothing. The ratio adds 1e-6 to each density before taking log2.",
+        "Warm colors mark where gaze density exceeds target density. Cool colors show the reverse. The two density panels use the same scale."
+      ]
+    },
+    {
+      "title": "Tracking-state gaze bias by visibility and coherence",
+      "figure": "figures/behavior_tracking_bias.png",
+      "figure_height": 230,
+      "caption": "Gaze minus the current displayed inferred target, with no latency correction. Positive projections point toward the named center; they do not establish causal reward attraction. Within-state saccades are included, matching the existing HMM override metric. Controls are geometric projections, not statistical causal adjustments.",
+      "paragraphs": [
+        "The existing bias helper projects unfiltered native gaze error on the same valid tracking-choice sample mask toward reward, toward screen center, and along the reward direction orthogonal to the screen-center direction. Undefined/zero-length axes are excluded separately. Dots average each trial's mean equally; intervals resample whole trials with states fixed.",
+        "Motion coherence is constant at 1; these data support no coherence trend. Zero reward-axis samples: 0. This is a same-gaze-conditioned description, not independent tracking validation or population inference."
+      ],
+      "table": [
+        [
+          "Condition",
+          "Reward bias deg [95% CI]",
+          "Trials / native samples"
+        ],
+        [
+          "0.6",
+          "0.454 [0.330, 0.589]",
+          "44 / 325,814"
+        ],
+        [
+          "0.8",
+          "0.296 [0.191, 0.397]",
+          "44 / 366,122"
+        ],
+        [
+          "1",
+          "0.207 [0.132, 0.276]",
+          "45 / 388,669"
+        ],
+        [
+          "No bg 1",
+          "0.041 [-0.080, 0.164]",
+          "13 / 115,051"
+        ]
+      ],
+      "column_widths": [
+        100,
+        230,
+        144
+      ]
+    },
+    {
+      "title": "Calibration epoch 1: t010_13.40.EyeCal.mat",
+      "figure": "_calibration/calibration_epoch_1.png",
+      "figure_height": 340,
+      "caption": "Recording 2026-12-02_1341; 50 presentations. Applied to 146 main trials (analysis indices 2-161); original source indices 2-161.",
+      "paragraphs": [
+        "Each eye retains its own measured offset and radial error. Repeated location measurements remain separate. Later calibrations are not retroactively applied to earlier trials."
+      ],
+      "table": [
+        [
+          "Eye",
+          "Valid n",
+          "Median error (deg)",
+          "95th pct (deg)",
+          "Max (deg)",
+          "Median SD X (px)",
+          "Median SD Y (px)"
+        ],
+        [
+          "Right",
+          50,
+          "0.63",
+          "1.48",
+          "2.23",
+          "1.00",
+          "1.12"
+        ],
+        [
+          "Left",
+          50,
+          "0.85",
+          "1.47",
+          "1.93",
+          "1.02",
+          "1.14"
+        ]
+      ],
+      "column_widths": [
+        44,
+        42,
+        83,
+        72,
+        60,
+        98,
+        100
+      ]
+    },
+    {
+      "title": "Methods and reproducibility",
+      "table": [
+        [
+          "Item",
+          "Choice"
+        ],
+        [
+          "Input",
+          "1 session, 1 recording (1 contributing), 146 completed/scored two-target model trials; explicit source/analysis trial mapping."
+        ],
+        [
+          "Geometry",
+          "1920 x 1080 pixels; 54.00 cm monitor; 65.00 cm viewing distance."
+        ],
+        [
+          "Native gaze",
+          "Already calibrated pixels; original tracker/PTB anchors; mean available eyes; original per-trial calibration."
+        ],
+        [
+          "SM3",
+          "Existing distance-gated three-state model; 5-fold whole-trial CV; separate final all-eligible-trial fit for parameter estimates; fixed initial-left/right target identities. State and CCG summaries retain held-out filtered CV predictions."
+        ],
+        [
+          "State summaries",
+          "Actual elapsed-time occupancy and authentic pairwise transition posteriors; observed adjacent steps only; missing time separate; no transitions across trial or recording boundaries."
+        ],
+        [
+          "State-conditioned CCG",
+          "Held-out filtered strict-MAP L/R runs; N/ties/missing excluded; no bridging; 0.1-s minimum; 2-Hz gaze; step timebase; equal-trial aggregation."
+        ],
+        [
+          "Uncertainty",
+          "1,000 whole-trial bootstrap resamples within condition (seed 20261124); pointwise 95% bands require at least two supported trials. Fitted states/parameters are fixed; no population or new-session inference."
+        ],
+        [
+          "Calibration",
+          "1 saved epochs, 1 with recorded validation measurements. Trial coverage is tracked by epoch."
+        ],
+        [
+          "Limits",
+          "Within-participant, same-gaze-conditioned descriptions; no physiological latency, population or causal reward-effect claims."
+        ]
+      ],
+      "column_widths": [
+        102,
+        397
+      ],
+      "paragraphs": [
+        "Raw recordings and frozen scientific results remain unchanged. Per-trial calibration, reward location, clocks and source identities are retained. Trial sequences remain independent across trials and recording boundaries.",
+        "The report manifest records final artifact hashes. Generation provenance records code and scientific inputs; tables retain original and analysis trial identities. Detailed selection exclusions and detector settings accompany their respective pages and exported tables.",
+        "Behavior uses finite native GO gaze and held-out filtered strict-MAP states. Target-entry saccades use the existing native detector, not state switches. Choice fractions condition on explicit eligible samples/events; bias uses current target positions without latency correction. Trial means and whole-trial intervals are descriptive and state-conditioned. Full criteria, exclusions, source hashes and zero-denominator conditions are retained in the behavior artifacts."
+      ]
+    }
+  ]
+}

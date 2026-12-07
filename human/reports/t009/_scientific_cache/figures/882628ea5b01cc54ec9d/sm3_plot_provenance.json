@@ -1,0 +1,120 @@
+{
+  "schema": "cops-human-sm3-plot-provenance-v1",
+  "bootstrapSeed": 20261124,
+  "rawFilesOpened": false,
+  "inputDirectory": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/ccg/92717d426c4d7eede240",
+  "fitDirectory": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/fit/5ea71358619dd244ef85",
+  "sources": [
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/ccg/92717d426c4d7eede240/ccg_curves.csv",
+      "sha256": "9135f93e7d34b33d992342c4ec95b400277e97b80f0f97c72690fa855e066d02"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/ccg/92717d426c4d7eede240/ccg_trials.csv",
+      "sha256": "00ec2af876031d2f7420aa0a919f1c0050997973a9571b07a0bb3c1af42ab4bd"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/ccg/92717d426c4d7eede240/condition_groups.csv",
+      "sha256": "8dde4c0ebe13a3d1beebb6fff2df2170892c4d923328e7668a75df3588ce9edd"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/ccg/92717d426c4d7eede240/state_occupancy.csv",
+      "sha256": "1da502a4272a11798b10365ff97e01cf2e51fbbe89b957eafbabf327a2f8a043"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/ccg/92717d426c4d7eede240/state_runs.csv",
+      "sha256": "c5d4e9f03ccda07948f878ffea6f1bbe7a2c4d9f00a253fbd151892f0e372d04"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/ccg/92717d426c4d7eede240/representative_states.csv",
+      "sha256": "80b2cd5080ceb5c9a7d39351cb393e0314fe01cdd5074d7043ecffcc53e9c755"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/ccg/92717d426c4d7eede240/sm3_ccg_summary.json",
+      "sha256": "c9dfeb5cd29a301cfa05d86adfabe1358fa27d0182b45cff62527ec775575944"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/fit/5ea71358619dd244ef85/fit_config.json",
+      "sha256": "5f5921e7340e32441bdfb49f7946c6a1748c2c5c393b8b286b69a1b31b628cc7"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/fit/5ea71358619dd244ef85/fit_diagnostics.json",
+      "sha256": "14b9f57488050e5bea8c6fa96282ec0fe869c0c320dcde82fc2414e368ac1f1a"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/fit/5ea71358619dd244ef85/folds.csv",
+      "sha256": "d7faf9feb030a16c31e9b1d9cb37c94a91c8d92e02351947d3a662c357991395"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/build_human_sm3_plots.py",
+      "sha256": "9db9c386652eb61aaed882b80e4f474519ab01cbdfa24f370f0a468cdbf30781"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "sm3_ccg_bootstrap.csv",
+      "sha256": "7f2f9d7f45f4ac31ea0f9553a3dd807786e002d89e5e13c27dd9fcece84737a5"
+    },
+    {
+      "path": "sm3_ccg_descriptive_peaks.csv",
+      "sha256": "1059d7389f0c79e77e4b1e3a6f312313d24a43924e33516aa63690b68354a8ed"
+    },
+    {
+      "path": "sm3_ccg_filtered.png",
+      "sha256": "b032e99c2855a15f5970bff8923eb61da7d6a5c8abdf6b19fa1de6f807df3c2d"
+    },
+    {
+      "path": "sm3_ccg_filtered.svg",
+      "sha256": "d1091c54d10b9a649c1f1f0cbae86841328343f1098b4233a3701453585876a6"
+    },
+    {
+      "path": "sm3_ccg_smoothed_sensitivity.png",
+      "sha256": "4607bb8817f860092f41e9dfc08d0a84e1320ef5a2fdd3bdc098feda9806e004"
+    },
+    {
+      "path": "sm3_ccg_smoothed_sensitivity.svg",
+      "sha256": "b2c52dd8dd21974a59b9a244662193040a8fff84d52646f8fda6ae1318caf448"
+    },
+    {
+      "path": "sm3_plot_summary.json",
+      "sha256": "7f7bfa42a8a1b23b0a23ce0e700df43bbaaad4096442a3de7888d6938223c1f2"
+    },
+    {
+      "path": "sm3_representative_states.png",
+      "sha256": "194e1e52731c463aff655c148cca4f697f5ec62cd9a089328de2aa3b836c7005"
+    },
+    {
+      "path": "sm3_representative_states.svg",
+      "sha256": "dd9a27985e4cf6726bd558d075ba34c8f71ba2a75d32ef80de08be083bff2c9b"
+    },
+    {
+      "path": "sm3_state_condition_summary.csv",
+      "sha256": "44aa9353da61de27e6f99d074e28615b464b42bdac387ec7a12c46dfb4537db6"
+    },
+    {
+      "path": "sm3_state_occupancy.png",
+      "sha256": "2a1bf627ba4059d7007eaaccee0bfc75ffd1d967032807d7d1ebd6ce564fad3e"
+    },
+    {
+      "path": "sm3_state_occupancy.svg",
+      "sha256": "4767cc4c9b3993b2e7d41bc017e7c23e27b08d46554d71d4d0172f58544b50b6"
+    },
+    {
+      "path": "sm3_target_run_durations.png",
+      "sha256": "b8d21dfa904556eb3ddcc9a15aa205240b6d04b91407c00e813740839422f395"
+    },
+    {
+      "path": "sm3_target_run_durations.svg",
+      "sha256": "e6b29ce664c136b0cefb0ceb66de4dbeaed88c3d76125cc72b6fe77b94712fdf"
+    },
+    {
+      "path": "sm3_target_run_summary.csv",
+      "sha256": "c34e67f1a2bd55fcfc3eb42630ebeeb6f4e46692775c2f5098809f8d022f89cb"
+    }
+  ],
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "matplotlib": "3.11.0"
+  }
+}

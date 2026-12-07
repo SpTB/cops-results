@@ -1,0 +1,110 @@
+{
+  "files": [
+    {
+      "bytes": 61674,
+      "path": "sm3_ccg_bootstrap.csv",
+      "sha256": "7f2f9d7f45f4ac31ea0f9553a3dd807786e002d89e5e13c27dd9fcece84737a5"
+    },
+    {
+      "bytes": 1627,
+      "path": "sm3_ccg_descriptive_peaks.csv",
+      "sha256": "1059d7389f0c79e77e4b1e3a6f312313d24a43924e33516aa63690b68354a8ed"
+    },
+    {
+      "bytes": 281313,
+      "path": "sm3_ccg_filtered.png",
+      "sha256": "b032e99c2855a15f5970bff8923eb61da7d6a5c8abdf6b19fa1de6f807df3c2d"
+    },
+    {
+      "bytes": 58007,
+      "path": "sm3_ccg_filtered.svg",
+      "sha256": "d1091c54d10b9a649c1f1f0cbae86841328343f1098b4233a3701453585876a6"
+    },
+    {
+      "bytes": 279839,
+      "path": "sm3_ccg_smoothed_sensitivity.png",
+      "sha256": "4607bb8817f860092f41e9dfc08d0a84e1320ef5a2fdd3bdc098feda9806e004"
+    },
+    {
+      "bytes": 58003,
+      "path": "sm3_ccg_smoothed_sensitivity.svg",
+      "sha256": "b2c52dd8dd21974a59b9a244662193040a8fff84d52646f8fda6ae1318caf448"
+    },
+    {
+      "bytes": 5260,
+      "path": "sm3_plot_provenance.json",
+      "sha256": "02cf9f025e374fda5efb8e8dc12515ff95a106d85e28f4dcf6cf02de32fb0f97"
+    },
+    {
+      "bytes": 20276,
+      "path": "sm3_plot_summary.json",
+      "sha256": "7f7bfa42a8a1b23b0a23ce0e700df43bbaaad4096442a3de7888d6938223c1f2"
+    },
+    {
+      "bytes": 428460,
+      "path": "sm3_representative_states.png",
+      "sha256": "194e1e52731c463aff655c148cca4f697f5ec62cd9a089328de2aa3b836c7005"
+    },
+    {
+      "bytes": 102560,
+      "path": "sm3_representative_states.svg",
+      "sha256": "dd9a27985e4cf6726bd558d075ba34c8f71ba2a75d32ef80de08be083bff2c9b"
+    },
+    {
+      "bytes": 1788,
+      "path": "sm3_state_condition_summary.csv",
+      "sha256": "44aa9353da61de27e6f99d074e28615b464b42bdac387ec7a12c46dfb4537db6"
+    },
+    {
+      "bytes": 266473,
+      "path": "sm3_state_occupancy.png",
+      "sha256": "2a1bf627ba4059d7007eaaccee0bfc75ffd1d967032807d7d1ebd6ce564fad3e"
+    },
+    {
+      "bytes": 63873,
+      "path": "sm3_state_occupancy.svg",
+      "sha256": "4767cc4c9b3993b2e7d41bc017e7c23e27b08d46554d71d4d0172f58544b50b6"
+    },
+    {
+      "bytes": 146659,
+      "path": "sm3_target_run_durations.png",
+      "sha256": "b8d21dfa904556eb3ddcc9a15aa205240b6d04b91407c00e813740839422f395"
+    },
+    {
+      "bytes": 58993,
+      "path": "sm3_target_run_durations.svg",
+      "sha256": "e6b29ce664c136b0cefb0ceb66de4dbeaed88c3d76125cc72b6fe77b94712fdf"
+    },
+    {
+      "bytes": 475,
+      "path": "sm3_target_run_summary.csv",
+      "sha256": "c34e67f1a2bd55fcfc3eb42630ebeeb6f4e46692775c2f5098809f8d022f89cb"
+    }
+  ],
+  "identity": {
+    "ccg_identity": {
+      "code": "37fc36359f87ffa60b85f24e9fb6d20057eb7210b8f2396626ebb0f3e002e51d",
+      "options": {
+        "aggregateMode": "trial",
+        "ccgTimebase": "step",
+        "ccgWindowSec": [
+          -0.5,
+          1.5
+        ],
+        "demeanMode": "chunk",
+        "interpBlinkSec": 0,
+        "lowpassHz": 2,
+        "minChunkSec": 0.1,
+        "minTrackingSec": 0.1,
+        "stepClockOffsetSec": 0,
+        "targetStepTimingMode": "frame",
+        "trackingBridgeMaxSec": 0
+      },
+      "sidecar_sha256": "bbae715c3599cc749dedd46bb4661f83df6351a86e52d108ea43ad0009acd52d"
+    },
+    "code": "9db9c386652eb61aaed882b80e4f474519ab01cbdfa24f370f0a468cdbf30781",
+    "seed": 20261124
+  },
+  "schema": "human-pipeline-stage-v1",
+  "stage": "figures"
+}

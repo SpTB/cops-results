@@ -1,0 +1,2906 @@
+{
+  "base_content": {
+    "title": "t012 | Session quality report",
+    "subtitle": "t012 | session 2026-12-03 | 1 recording | 2026-12-03",
+    "footer": "t012 | session 2026-12-03 | 1 recording | Standard human analysis",
+    "metrics": [
+      {
+        "value": 146,
+        "label": "SM3-eligible two-target trials"
+      },
+      {
+        "value": "99.22%",
+        "label": "finite eligible-trial gaze samples"
+      },
+      {
+        "value": "500 Hz",
+        "label": "native tracker cadence"
+      },
+      {
+        "value": "120.0 Hz",
+        "label": "typical recorded flip cadence"
+      },
+      {
+        "value": 1,
+        "label": "saved calibration epochs"
+      },
+      {
+        "value": 1,
+        "label": "recording-specific reward blocks"
+      }
+    ],
+    "overview": [
+      "This session comprises 1 recording: 160 main attempts, 160 completed main trials and 146 eligible two-target trials. SM3 excludes 14 single-target, 0 aborted/unscored and 0 completed two-target attempts with no native gaze stream. 1 recordings contribute model trials; zero-eligible recordings remain in the inventory. The full inventory contains 161 saved trial records (160 main; 1 pre); detailed QC covers 161 saved records in the contributing files. The saved reward peak was [0.25, 0.25] on main trials 1-160. Coordinates within the stimulus field run from [0, 0] at the upper left to [1, 1] at the lower right.",
+      "Saved target visibility: 0.6, 0.8, 1. Saved motion coherence: 1. No-background trials remain a separate reference.",
+      "The selected trials cover 1 recording-specific reward blocks and 1 distinct display reward centers. Recording boundaries are marked when multiple recordings are pooled. Original trial indices are preserved in the mapping; analysis indices are unique across recordings."
+    ],
+    "overview_figure": "_qc/figures/qc_overview.png",
+    "overview_caption": "Counts and performance describe this participant. Calibration, timing and inferred-state analyses retain their own denominators. Plot labels identify contributing recordings: R1 = 14:51.",
+    "pages": [
+      {
+        "title": "Clocks and recording quality",
+        "figure": "_qc/figures/timing_quality.png",
+        "figure_height": 305,
+        "caption": "Completed/scored main trials; observed flips, native gaze clocks and saved estimates remain distinct. Plot labels identify contributing recordings: R1 = 14:51.",
+        "paragraphs": [
+          "<b>Clock estimates.</b> Saved refresh metadata: 120.00 Hz; median recorded flip cadence: 120.00 Hz. Native tracker cadence: 500 Hz. Saved refresh estimates, target updates and native gaze clocks remain separate.",
+          "<b>Cadence diagnostic.</b> 128 of 146 selected-trial flags fail; median saved missed-refresh-slot count is 3. These are not lost target-step or photodiode bit-error counts. Nominal target updates: 30.00 Hz.",
+          "<b>Independent verification.</b> Native finite-sample support is 99.22% of 1,413,957 recorded main-trial eye samples. The native clock has 0 recorded gap flags and 0 nonpositive intervals. ADC channel range is 0.01 to 0.72 V; software timestamps alone do not establish physical display onset.",
+          "<b>Matched detailed audit.</b> Sync-active adjacent flips: 499 late of 314,250 (0.16%). Median interior target-onset interval: 33.33 ms; median final schedule drift: 0.10 ms; maximum positive drift: 58.37 ms. These pooled medians use individual intervals/trials, not averages of recording medians."
+        ]
+      },
+      {
+        "title": "Methods and reproducibility",
+        "table": [
+          [
+            "Item",
+            "Choice"
+          ],
+          [
+            "Input",
+            "1 session, 1 recording (1 contributing), 146 completed/scored two-target model trials; explicit source/analysis trial mapping."
+          ],
+          [
+            "Geometry",
+            "1920 x 1080 pixels; 54.00 cm monitor; 65.00 cm viewing distance."
+          ],
+          [
+            "Native gaze",
+            "Already calibrated pixels; original tracker/PTB anchors; mean available eyes; original per-trial calibration."
+          ],
+          [
+            "SM3",
+            "Existing distance-gated three-state model; joint sensory/motor/latency pilot fit; fixed initial-left/right identities; whole-trial CV."
+          ],
+          [
+            "State-conditioned CCG",
+            "Strict MAP L/R runs; N/ties/missing excluded; no bridging; 0.1-s minimum; 2-Hz gaze; step timebase; equal-trial aggregate."
+          ],
+          [
+            "Uncertainty",
+            "1,000 whole-trial resamples within condition; seed 20261124; pointwise bands; fitted states/models held fixed."
+          ],
+          [
+            "Calibration",
+            "1 saved epochs, 1 with recorded validation measurements. Trial coverage is tracked by epoch."
+          ],
+          [
+            "Limits",
+            "Within-participant, same-gaze-conditioned descriptions; no physiological latency, population or causal reward-effect claims."
+          ]
+        ],
+        "column_widths": [
+          102,
+          397
+        ],
+        "paragraphs": [
+          "One participant; a session is one recording day and may contain multiple raw recordings. Recordings are pooled as independent trial sequences, with original per-trial clocks, calibration, targets and source mapping retained. Equal-trial summaries weight trials rather than recordings equally.",
+          "Whole-trial folds are frozen before fitting and balanced by condition. This evaluates held-out trials within included recordings, not a new recording or day. Condition-stratified whole trials; a recording/condition cell has fewer than two trials or only one recording is selected.",
+          "Strict held-out three-state MAP defines tracking; non-tracking/ties/missing steps are excluded from CCG runs. Minimum retained target-run duration is 0.1 s, with no bridging. CCG separately uses 2-Hz gaze filtering, no blink interpolation, actual frame-step target mapping, step aggregation and equal-trial means.",
+          "Pointwise whole-trial CCG bootstrap intervals condition on the fitted models and inferred states; they exclude refitting and between-participant uncertainty. Gaze-derived state selection is not independent behavioral validation; CCG peaks and fitted latency terms are not physiological latency measurements.",
+          "Calibration arrows use saved numeric target/gaze means and signed errors from the matching companion MAT validation summary. Calibration validation accuracy and within-fixation spread are distinct from task-tracking precision. No raw gaze stream or participant free text is copied into report data."
+        ]
+      }
+    ]
+  },
+  "fit_pages": [
+    {
+      "title": "SM3 fit: data, cross-validation and convergence",
+      "figure": "_fit/sm3_fit_convergence.png",
+      "figure_height": 225,
+      "caption": "All training histories and selected-model held-out scores. Starts are selected per fold using training NLL only. NA cells contain no held-out observations; observation-weighted NLL aggregates exclude those cells rather than assigning zero NLL.",
+      "paragraphs": [
+        "The existing distance-gated three-state model was jointly fit to 146 whole trials, with 5 frozen folds and 3 starts. 78,549 of 78,840 exported steps were scored; 291 remain missing. Included recordings share scientific parameters; every trial restarts its state sequence.",
+        "Filtered MAP labels 4,204 scored steps as non-tracking and 74,345 as a target. Held-out NLL: 3.4654 per observation. 0 start/fold fits reached the cycle budget; 0 report an inner-optimizer failure. Minimum filtered-MAP start agreement: 99.976%. These checks assess numerical stability, not model identification or state accuracy.",
+        "Whole-trial folds are balanced by condition within the included recording(s); held-out trials do not test a new recording or day. Condition-stratified whole trials; a recording/condition cell has fewer than two trials or only one recording is selected.",
+        "Eligibility: 160 main attempts, 160 completed main trials, and 146 completed/scored two-target model trials. Excluded from SM3: 14 single-target main trials and 0 aborted/unscored main attempts and 0 completed two-target trials without a recorded native gaze stream. 1 of 1 recordings contribute eligible trials."
+      ],
+      "table": [
+        [
+          "Fold",
+          "Train trials",
+          "Test trials",
+          "Scored steps",
+          "Test NLL",
+          "Start",
+          "Cycles"
+        ],
+        [
+          "1",
+          117,
+          29,
+          15638,
+          "3.3452",
+          1,
+          44
+        ],
+        [
+          "2",
+          117,
+          29,
+          15639,
+          "3.5537",
+          2,
+          35
+        ],
+        [
+          "3",
+          117,
+          29,
+          15612,
+          "3.4824",
+          2,
+          29
+        ],
+        [
+          "4",
+          117,
+          29,
+          15586,
+          "3.4217",
+          3,
+          50
+        ],
+        [
+          "5",
+          116,
+          30,
+          16074,
+          "3.5224",
+          1,
+          41
+        ]
+      ],
+      "column_widths": [
+        36,
+        62,
+        60,
+        94,
+        87,
+        66,
+        94
+      ]
+    },
+    {
+      "title": "SM3 final all-trial parameters and interpretation",
+      "figure": "_fit/sm3_fit_parameters.png",
+      "figure_height": 280,
+      "caption": "Parameters come from a separate fit to all eligible trials. Expected switches per tracking second equal the fitted step probability divided by the reference step duration (33.00 ms). This rate applies to steps that stay in tracking. The held-out switching page summarizes observed-step transitions separately.",
+      "table": [
+        [
+          "Fit",
+          "Motor SD (deg)",
+          "Velocity scaling beta",
+          "Fitted latency (ms)"
+        ],
+        [
+          "All 146 trials",
+          "0.842",
+          "0.319",
+          "200.00"
+        ]
+      ],
+      "column_widths": [
+        50,
+        120,
+        150,
+        179
+      ],
+      "paragraphs": [
+        "All-trial training NLL: 3.4630 per observation; selected start 2 using training NLL only. Selected optimization converged: True; all starts converged: True; all inner optimizers successful: True. These are in-sample fit diagnostics, not held-out performance.",
+        "Parameters at configured bounds: loss background slope, sensorimotor_latency_ms. A boundary value is constrained by the fit and is not a measured physiological latency.",
+        "This all-two-target analysis jointly estimates sensory, motor and latency terms without a one-target calibration. Model gaze uses 5-Hz zero-phase filtering, short-blink interpolation and median step aggregation. Final all-trial estimates do not replace held-out states in CCG or behavior summaries."
+      ]
+    }
+  ],
+  "state_pages": [
+    {
+      "title": "SM3 held-out tracking and nontracking time",
+      "figure": "_states/sm3_state_time.png",
+      "figure_height": 245,
+      "caption": "Bars partition all actual GO time; table state fractions condition on scored time. These are time-weighted pooled summaries, not step counts or averages of trial percentages. Posterior-weighted occupancy is primary; strict-MAP labels are descriptive. Gray time is not nontracking. All scored steps contribute; the CCG minimum-run filter is not applied.",
+      "paragraphs": [
+        "Original frame timestamps cover 2640.35 s of GO; 2630.69 s have scored model observations. Masked model support: 9.66 s; native timestamp gaps: 0.00 s; unmapped frame support: 0.00 s. Tracking means L or R; N means nontracking. MAP tied maxima remain separate (0.000 s).",
+        "Each scored step's posterior describes its entire displayed interval; substep gaze-sampling support is not resolved. L/R identify the initially left/right targets, fixed through crossings. Only held-out filtered CV states are used; the all-trial fit supplies no labels here. Prepared gaze includes zero-phase preprocessing, so these are model-based descriptions, not independent validation."
+      ],
+      "table": [
+        [
+          "Condition",
+          "GO / scored s",
+          "Posterior T / N (scored)",
+          "MAP T / N (scored)"
+        ],
+        [
+          "Overall",
+          "2640.4 / 2630.7",
+          "0.946 / 0.054",
+          "0.947 / 0.053"
+        ],
+        [
+          "v=0.6",
+          "795.7 / 794.9",
+          "0.877 / 0.123",
+          "0.878 / 0.122"
+        ],
+        [
+          "v=0.8",
+          "795.7 / 794.5",
+          "0.964 / 0.036",
+          "0.964 / 0.036"
+        ],
+        [
+          "v=1",
+          "813.8 / 808.9",
+          "0.985 / 0.015",
+          "0.985 / 0.015"
+        ],
+        [
+          "No bg",
+          "235.1 / 232.4",
+          "0.987 / 0.013",
+          "0.987 / 0.013"
+        ]
+      ],
+      "column_widths": [
+        75,
+        120,
+        145,
+        145
+      ]
+    },
+    {
+      "title": "SM3 held-out switching and observed bouts",
+      "figure": "_states/sm3_state_switches.png",
+      "figure_height": 235,
+      "caption": "Expected counts come from authentic filtered pairwise state posteriors, not multiplied marginals. Matrix rows normalize expected counts across the observed variable-duration intervals; self-transitions remain included. Rates divide by the matching origin-state exposure and use a log axis; table values are linear.",
+      "paragraphs": [
+        "Eligible adjacent intervals: 78,344, spanning 2617.36 s. Expected L/R target switches: 23.89; tracking losses: 77.04; acquisitions: 160.34. Strict-MAP descriptive counts are 132, 239, and 295, respectively. No transition crosses a trial, missing observation, nonconsecutive saved step, or native tracker gap. Late but valid display intervals remain included.",
+        "MAP bouts are observed fragments censored at trial/gap/missing/tied-state edges, not fitted switch probabilities converted to durations. Nontracking: median 0.200 s, 319 fragments (103 edge-censored); Tracking: median 4.067 s, 420 fragments (253 edge-censored). These summaries do not identify physical saccades or physiological latency."
+      ],
+      "table": [
+        [
+          "Condition",
+          "L/R switches / T s",
+          "Tracking losses / T s",
+          "Acquisitions / N s",
+          "T / N origin seconds"
+        ],
+        [
+          "Overall",
+          "0.010",
+          "0.031",
+          "1.135",
+          "2476.122 / 141.235"
+        ],
+        [
+          "v=0.6",
+          "0.013",
+          "0.044",
+          "0.595",
+          "693.701 / 97.613"
+        ],
+        [
+          "v=0.8",
+          "0.009",
+          "0.020",
+          "1.490",
+          "762.312 / 28.602"
+        ],
+        [
+          "v=1",
+          "0.009",
+          "0.016",
+          "2.353",
+          "792.514 / 12.205"
+        ],
+        [
+          "No bg",
+          "0.003",
+          "0.082",
+          "10.973",
+          "227.594 / 2.816"
+        ]
+      ],
+      "column_widths": [
+        65,
+        105,
+        105,
+        105,
+        105
+      ]
+    }
+  ],
+  "calibration_pages": [
+    {
+      "title": "Calibration epoch 1: t012_14.51.EyeCal.mat",
+      "figure": "_calibration/calibration_epoch_1.png",
+      "figure_height": 340,
+      "caption": "Recording 2026-12-03_1451; 50 presentations. Applied to 146 main trials (analysis indices 2-161); original source indices 2-161.",
+      "paragraphs": [
+        "Each eye retains its own measured offset and radial error. Repeated location measurements remain separate. Later calibrations are not retroactively applied to earlier trials."
+      ],
+      "table": [
+        [
+          "Eye",
+          "Valid n",
+          "Median error (deg)",
+          "95th pct (deg)",
+          "Max (deg)",
+          "Median SD X (px)",
+          "Median SD Y (px)"
+        ],
+        [
+          "Right",
+          50,
+          "1.34",
+          "2.05",
+          "2.54",
+          "1.07",
+          "1.24"
+        ],
+        [
+          "Left",
+          50,
+          "1.17",
+          "1.76",
+          "1.95",
+          "1.06",
+          "1.35"
+        ]
+      ],
+      "column_widths": [
+        44,
+        42,
+        83,
+        72,
+        60,
+        98,
+        100
+      ]
+    }
+  ],
+  "native_page": {
+    "title": "Illustrative native gaze",
+    "figure": "_qc/figures/representative_gaze_1.png",
+    "figure_height": 430,
+    "caption": "Recording 2026-12-03_1451, source trial 2 = analysis trial 2. Recording 2026-12-03_1451, source trial 6 = analysis trial 6. Full saved trial duration. The pale vertical line at zero marks GO.",
+    "paragraphs": [
+      "Examples use the first usable completed and scored main trial per condition. Native samples are unfiltered, and missing samples and clock gaps break the gaze lines. Targets follow the saved display flips.",
+      "The dashed green lines mark the reward peak projected onto each gaze axis. In the reward panel, the dotted horizontal line is the saved threshold. Vertical marks show accepted crossings. Evidence resets use the saved scoring times; some recordings retain crossings without a time-aligned evidence trace."
+    ]
+  },
+  "native_pages": [
+    {
+      "title": "Illustrative native gaze",
+      "figure": "_qc/figures/representative_gaze_1.png",
+      "figure_height": 430,
+      "caption": "Recording 2026-12-03_1451, source trial 2 = analysis trial 2. Recording 2026-12-03_1451, source trial 6 = analysis trial 6. Full saved trial duration. The pale vertical line at zero marks GO.",
+      "paragraphs": [
+        "Examples use the first usable completed and scored main trial per condition. Native samples are unfiltered, and missing samples and clock gaps break the gaze lines. Targets follow the saved display flips.",
+        "The dashed green lines mark the reward peak projected onto each gaze axis. In the reward panel, the dotted horizontal line is the saved threshold. Vertical marks show accepted crossings. Evidence resets use the saved scoring times; some recordings retain crossings without a time-aligned evidence trace."
+      ]
+    },
+    {
+      "title": "Illustrative native gaze (continued)",
+      "figure": "_qc/figures/representative_gaze_2.png",
+      "figure_height": 430,
+      "caption": "Recording 2026-12-03_1451, source trial 8 = analysis trial 8. Recording 2026-12-03_1451, source trial 3. Full saved trial duration. The pale vertical line at zero marks GO.",
+      "paragraphs": [
+        "Examples use the first usable completed and scored main trial per condition. Native samples are unfiltered, and missing samples and clock gaps break the gaze lines. Targets follow the saved display flips.",
+        "The dashed green lines mark the reward peak projected onto each gaze axis. In the reward panel, the dotted horizontal line is the saved threshold. Vertical marks show accepted crossings. Evidence resets use the saved scoring times; some recordings retain crossings without a time-aligned evidence trace."
+      ]
+    },
+    {
+      "title": "Illustrative native gaze (continued)",
+      "figure": "_qc/figures/representative_gaze_3.png",
+      "figure_height": 430,
+      "caption": "Recording 2026-12-03_1451, source trial 9 = analysis trial 9. Full saved trial duration. The pale vertical line at zero marks GO.",
+      "paragraphs": [
+        "Examples use the first usable completed and scored main trial per condition. Native samples are unfiltered, and missing samples and clock gaps break the gaze lines. Targets follow the saved display flips.",
+        "The dashed green lines mark the reward peak projected onto each gaze axis. In the reward panel, the dotted horizontal line is the saved threshold. Vertical marks show accepted crossings. Evidence resets use the saved scoring times; some recordings retain crossings without a time-aligned evidence trace."
+      ]
+    }
+  ],
+  "gaze_heatmap_pages": [
+    {
+      "title": "Gaze occupancy at reward center [0.25, 0.25]",
+      "figure": "_qc/figures/gaze_target_occupancy.png",
+      "figure_height": 365,
+      "caption": "146 of 146 completed and scored two-target main trials at this center contributed 1,313,188 valid gaze and 2,626,376 paired target samples.",
+      "paragraphs": [
+        "Each heatmap uses one reward center with at least 30 contributing trials. Locations are normalized to the stimulus field, with [0, 0] at the upper left.",
+        "Following MATLAB gazeHeat, both target positions are sampled at valid gaze times during GO. The densities use 0.25\u00b0 bins and 0.5\u00b0 Gaussian smoothing. The ratio adds 1e-6 to each density before taking log2.",
+        "Warm colors mark where gaze density exceeds target density. Cool colors show the reverse. The two density panels use the same scale."
+      ]
+    }
+  ],
+  "methods_notes": [
+    "One participant; a session is one recording day and may contain multiple raw recordings. Recordings are pooled as independent trial sequences, with original per-trial clocks, calibration, targets and source mapping retained. Equal-trial summaries weight trials rather than recordings equally.",
+    "Whole-trial folds are frozen before fitting and balanced by condition. This evaluates held-out trials within included recordings, not a new recording or day. Condition-stratified whole trials; a recording/condition cell has fewer than two trials or only one recording is selected.",
+    "Strict held-out three-state MAP defines tracking; non-tracking/ties/missing steps are excluded from CCG runs. Minimum retained target-run duration is 0.1 s, with no bridging. CCG separately uses 2-Hz gaze filtering, no blink interpolation, actual frame-step target mapping, step aggregation and equal-trial means.",
+    "Pointwise whole-trial CCG bootstrap intervals condition on the fitted models and inferred states; they exclude refitting and between-participant uncertainty. Gaze-derived state selection is not independent behavioral validation; CCG peaks and fitted latency terms are not physiological latency measurements.",
+    "Calibration arrows use saved numeric target/gaze means and signed errors from the matching companion MAT validation summary. Calibration validation accuracy and within-fixation spread are distinct from task-tracking precision. No raw gaze stream or participant free text is copied into report data."
+  ],
+  "metrics": {
+    "participant": "t012",
+    "nSessions": 1,
+    "nRecordings": 1,
+    "nContributingRecordings": 1,
+    "selectionSummary": {
+      "aborted_or_unscored_main": 0,
+      "completed_main_attempts": 160,
+      "main_attempts": 160,
+      "one_target_main": 14,
+      "sm3_eligible_trials": 146,
+      "unobserved_two_target_main": 0,
+      "unsupported_target_main": 14
+    },
+    "sessionDates": [
+      "2026-12-03"
+    ],
+    "recordingDates": [
+      "2026-12-03"
+    ],
+    "nSavedTrials": 161,
+    "nSavedTrialsScope": "All inventoried recordings, including zero-eligible recordings",
+    "phaseCounts": {
+      "main": 160,
+      "pre": 1
+    },
+    "nContributingSavedTrials": 161,
+    "contributingPhaseCounts": {
+      "main": 160,
+      "pre": 1
+    },
+    "foldPolicy": "condition_balanced",
+    "foldPolicyNote": "Condition-stratified whole trials; a recording/condition cell has fewer than two trials or only one recording is selected",
+    "nMainTrials": 146,
+    "nNativeMainSamples": 1413957,
+    "weightedFiniteNativeFraction": 0.9922189995876819,
+    "conditionCounts": [
+      {
+        "background": 1,
+        "visibility": 0.6,
+        "nTrialsRequested": 44,
+        "groupIndex": 1
+      },
+      {
+        "background": 1,
+        "visibility": 0.8,
+        "nTrialsRequested": 44,
+        "groupIndex": 2
+      },
+      {
+        "background": 1,
+        "visibility": 1.0,
+        "nTrialsRequested": 45,
+        "groupIndex": 3
+      },
+      {
+        "background": -1,
+        "visibility": 1.0,
+        "nTrialsRequested": 13,
+        "groupIndex": 4
+      }
+    ],
+    "nRecordingSpecificRewardBlocks": 1,
+    "rewardCentersPx": [
+      {
+        "rewardCenterDisplayXpx": 694.5,
+        "rewardCenterDisplayYpx": 274.5
+      }
+    ],
+    "rewardPeakByMainTrial": [
+      {
+        "recordingIndex": 1,
+        "firstMainTrial": 1,
+        "lastMainTrial": 160,
+        "displayPx": [
+          694.5,
+          274.5
+        ],
+        "stimulusRelative": [
+          0.25,
+          0.25
+        ]
+      }
+    ],
+    "storedQcRewardCentersPx": [
+      {
+        "rewardCenterXpx": 268,
+        "rewardCenterYpx": 268
+      }
+    ],
+    "rewardCenterSource": "Frozen model input trialMeta.rewardCenterPx from getGaussianCenterPx; absolute display pixels.",
+    "calibrationEpochs": [
+      {
+        "epochId": 1,
+        "calibrationSavedAtPTB": 1796327469.588804,
+        "calibrationFile": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t012/T012_2026.12.03/t012_14.51.EyeCal/t012_14.51.EyeCal.mat",
+        "sourceSha256": "ff2919d17f762657519b5104b8419ab3be679b2a9efe5e7667984e0eb574a6da",
+        "rawSourceSha256": "d92b0d244c2a7d5ee259da971f0c57b9a45135d815edf9d65a544b4273e4858d",
+        "firstOriginalTrialIndex": 2,
+        "lastOriginalTrialIndex": 161,
+        "originalTrialIndices": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161
+        ],
+        "nMainTrials": 146,
+        "validationPresentations": 50,
+        "medianRightRadialErrorDeg": 1.3384015764439727,
+        "medianLeftRadialErrorDeg": 1.1724653081139675,
+        "maxRightRadialErrorDeg": 2.5375040899481376,
+        "maxLeftRadialErrorDeg": 1.9489589856256724,
+        "sourceEpochId": 1,
+        "sessionIndex": 1,
+        "sessionId": "2026-12-03_1451",
+        "globalTrialIndices": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161
+        ]
+      }
+    ],
+    "timing": {
+      "sources": [
+        {
+          "sessionId": "2026-12-03_1451",
+          "nActiveIntervals": 314250,
+          "nLateIntervals": 499,
+          "missedRefreshSlots": 533,
+          "summaryPath": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/timing/dc84831facb645b38966/timing_summary.json",
+          "maximumPositiveScheduleDriftMs": 58.36920738220197,
+          "maximumFinalScheduleDriftMs": 8.457008997599047
+        }
+      ],
+      "nSourcesSupplied": 1,
+      "nSourcesExpected": 1,
+      "allSourcesSupplied": true,
+      "nActiveIntervals": 314250,
+      "nLateIntervals": 499,
+      "medianActiveIntervalMs": 8.3334445953369,
+      "nInteriorTargetIntervals": 78548,
+      "medianInteriorTargetIntervalMs": 33.333539962768555,
+      "medianFinalScheduleDriftMs": 0.1032988230385001,
+      "maximumPositiveScheduleDriftMs": 58.36920738220197
+    },
+    "fit": {
+      "schema": "human-standard-fit-audit-v1",
+      "config": {
+        "background_noise_gt": null,
+        "base_defaults": {
+          "beta_velocity_bounds": [
+            0.0,
+            3.0
+          ],
+          "initial_sensory_sd": 0.001,
+          "p_switch_bounds": [
+            0.0001,
+            0.5
+          ],
+          "sensorimotor_latency_bounds_ms": [
+            60.0,
+            200.0
+          ],
+          "sensory_sd_bounds": [
+            0.001,
+            30.0
+          ],
+          "sigma_bounds": [
+            0.001,
+            15.0
+          ]
+        },
+        "block_cycles": 128,
+        "block_tol": 1e-06,
+        "engine": "Existing tid.py CPU/Numba + SciPy L-BFGS-B; no JAX/GPU",
+        "folds_sha256": "955dc41bfb3ce70758d248494b9d437bab427e58048822d5bbe28ae6b207bfd2",
+        "heldout_cell_policy": "Zero test trials in a condition/fold are allowed; every training condition and overall test fold remains nonempty",
+        "input_export_sha256": "2a699834da91287ba4cb88cfdffcfa091d48f22000dd7894e181686d6bbf9472",
+        "maxiter": 160,
+        "n_folds": 5,
+        "n_trials": 146,
+        "numba_available": true,
+        "platform": "macOS-15.8.3-arm64-arm-64bit",
+        "python": "3.11.18 (main, Oct 26 2026, 18:15:19) [Clang 20.1.8 ]",
+        "raw_source_sha256": "d92b0d244c2a7d5ee259da971f0c57b9a45135d815edf9d65a544b4273e4858d",
+        "schema": "human-direct-sm3-cv-v1",
+        "scientific_note": "All-2T joint sensory/motor/latency pilot fit without one-target calibration. Condition speed/process-Q scaling uses only known target motion across the export.",
+        "seed": 20261124,
+        "sm3_defaults": {
+          "difficulty_slope_bounds": [
+            0.0,
+            3.0
+          ],
+          "exclusion_radius": 4.0,
+          "hazard_rate_bounds": [
+            0.001,
+            20.0
+          ],
+          "initial_acquisition_rate": 2.0,
+          "initial_loss_rate": 0.1,
+          "initial_tracking_probability": 0.99,
+          "integration_step": 0.2,
+          "near_target_floor": 0.01,
+          "transition_width": 0.5
+        },
+        "source_hashes": {
+          "human/fit_human_sm3.py": "6eaa56ae33ce84db9a457e8efd357a97eb95f95b141bb3347d194e480994a446",
+          "human/sm3_full_fit.py": "d46aa2f4b57a29e65395d35014e097f7e14e506bae6d39738faf3eda8a25d3bc",
+          "lqg-main/notebooks/cops_eye.py": "52271416d3e2f7103073bcb63124a474d9d19f75f3a96d6d9d9b8ea4b92768c1",
+          "lqg-main/notebooks/sm.py": "e803b8cb3cdfb3d011740cb42c154d27958cdbfb937439b0ef376cfcfe84c23b",
+          "lqg-main/notebooks/tid.py": "3c5563cd4517a57359f807115f341887d4598e062437293b104d4dedd901a219"
+        },
+        "sparse_heldout_condition_cells": false,
+        "starts": [
+          {
+            "initial_sensorimotor_latency_ms": 130.0,
+            "start_beta_velocity": 0.15,
+            "start_sensory_sd": 1.0,
+            "start_sigma": 2.5
+          },
+          {
+            "initial_sensorimotor_latency_ms": 90.0,
+            "start_beta_velocity": 0.05,
+            "start_sensory_sd": 0.5,
+            "start_sigma": 1.0
+          },
+          {
+            "initial_sensorimotor_latency_ms": 180.0,
+            "start_beta_velocity": 0.4,
+            "start_sensory_sd": 2.0,
+            "start_sigma": 5.0
+          }
+        ],
+        "versions": {
+          "joblib": "1.5.3",
+          "numba": "0.66.0",
+          "numpy": "2.4.6",
+          "scipy": "1.17.1"
+        }
+      },
+      "cvMetrics": {
+        "n_observations": 78549,
+        "nll_per_observation": 3.4654372006180947,
+        "mean_p_nontracking": 0.05599239242385548
+      },
+      "nTrials": 146,
+      "trialIds": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161
+      ],
+      "nSteps": 78840,
+      "nScoredSteps": 78549,
+      "nMaskedSteps": 291,
+      "selectedFolds": [
+        {
+          "fold": 1,
+          "nTrainTrials": 117,
+          "nTestTrials": 29,
+          "nTestObservations": 15638,
+          "heldOutNll": 3.3452437662018064,
+          "selectedStart": 1,
+          "cycles": 44,
+          "latencyMs": 200.0,
+          "betaVelocity": 0.4388385809974397,
+          "sigmaMotorDeg": 0.8639802458038595,
+          "theta": [
+            1.1566339701985546,
+            0.19532962109439775,
+            0.508819547251337,
+            -2.4780649629986033,
+            0.0,
+            0.48829235040627866
+          ]
+        },
+        {
+          "fold": 2,
+          "nTrainTrials": 117,
+          "nTestTrials": 29,
+          "nTestObservations": 15639,
+          "heldOutNll": 3.5536880489632248,
+          "selectedStart": 2,
+          "cycles": 35,
+          "latencyMs": 200.0,
+          "betaVelocity": 0.3612908416181612,
+          "sigmaMotorDeg": 0.8322807761173047,
+          "theta": [
+            1.1139279768484005,
+            0.3402491075133849,
+            0.3966395023348793,
+            -2.512769721707369,
+            0.0,
+            0.4311232778911096
+          ]
+        },
+        {
+          "fold": 3,
+          "nTrainTrials": 117,
+          "nTestTrials": 29,
+          "nTestObservations": 15612,
+          "heldOutNll": 3.4824088485206124,
+          "selectedStart": 2,
+          "cycles": 29,
+          "latencyMs": 200.0,
+          "betaVelocity": 0.2402093229477504,
+          "sigmaMotorDeg": 0.83324915108202,
+          "theta": [
+            1.1455905840927565,
+            0.3942005743725614,
+            0.4463497075335102,
+            -2.589900117479185,
+            0.0,
+            0.533424575502299
+          ]
+        },
+        {
+          "fold": 4,
+          "nTrainTrials": 117,
+          "nTestTrials": 29,
+          "nTestObservations": 15586,
+          "heldOutNll": 3.4216862075994396,
+          "selectedStart": 3,
+          "cycles": 50,
+          "latencyMs": 200.0,
+          "betaVelocity": 0.623270524297783,
+          "sigmaMotorDeg": 0.8444567460065261,
+          "theta": [
+            1.059055614903944,
+            0.38659213343980875,
+            0.3697622876159183,
+            -2.547473733281775,
+            0.0,
+            0.5506290364056112
+          ]
+        },
+        {
+          "fold": 5,
+          "nTrainTrials": 116,
+          "nTestTrials": 30,
+          "nTestObservations": 16074,
+          "heldOutNll": 3.522446751462134,
+          "selectedStart": 1,
+          "cycles": 41,
+          "latencyMs": 200.0,
+          "betaVelocity": 0.4790385875224165,
+          "sigmaMotorDeg": 0.8439329174703543,
+          "theta": [
+            1.0781932388929345,
+            0.3443213300852024,
+            0.3803107281966225,
+            -2.5531676186000003,
+            0.0,
+            0.4412145856073106
+          ]
+        }
+      ],
+      "allStarts": [
+        {
+          "start": 1,
+          "sha256": "a1a82b35c497432a0bbcfb7e23541ed0b1b7a1047c9657e3c794116e0784d48f",
+          "folds": [
+            {
+              "fold": 1,
+              "cycles": 44,
+              "trainObjective": 3.4929041383490573,
+              "lastImprovement": 3.26960958174638e-06,
+              "stoppingThreshold": 3.4929074079586388e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 2,
+              "cycles": 39,
+              "trainObjective": 3.44067878816859,
+              "lastImprovement": 3.319239146648556e-06,
+              "stoppingThreshold": 3.4406821074077366e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 3,
+              "cycles": 41,
+              "trainObjective": 3.458711812844541,
+              "lastImprovement": 3.45241636923177e-06,
+              "stoppingThreshold": 3.45871526526091e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 4,
+              "cycles": 36,
+              "trainObjective": 3.473505820057326,
+              "lastImprovement": 3.3606993992130185e-06,
+              "stoppingThreshold": 3.473509180756725e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 5,
+              "cycles": 41,
+              "trainObjective": 3.4478654027159563,
+              "lastImprovement": 3.4050144948061245e-06,
+              "stoppingThreshold": 3.447868807730451e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            }
+          ],
+          "heldOutNll": 3.465378894448309,
+          "filteredMapAgreementWithSelected": 0.9998344982113075
+        },
+        {
+          "start": 2,
+          "sha256": "fd3af390e543a11e54abd4f7cc7705cca5971540c5dd3c67f294ec246c6e232e",
+          "folds": [
+            {
+              "fold": 1,
+              "cycles": 30,
+              "trainObjective": 3.4929054439585636,
+              "lastImprovement": 3.351686408414878e-06,
+              "stoppingThreshold": 3.492908795644972e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 2,
+              "cycles": 35,
+              "trainObjective": 3.4406777515472857,
+              "lastImprovement": 3.1725039013608125e-06,
+              "stoppingThreshold": 3.440680924051187e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 3,
+              "cycles": 29,
+              "trainObjective": 3.4587088738247544,
+              "lastImprovement": 3.1410196750236707e-06,
+              "stoppingThreshold": 3.4587120148444294e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 4,
+              "cycles": 38,
+              "trainObjective": 3.473503426795187,
+              "lastImprovement": 3.1444084500620306e-06,
+              "stoppingThreshold": 3.473506571203637e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 5,
+              "cycles": 31,
+              "trainObjective": 3.447865685654092,
+              "lastImprovement": 3.4370896466739964e-06,
+              "stoppingThreshold": 3.4478691227437386e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            }
+          ],
+          "heldOutNll": 3.4654136781347766,
+          "filteredMapAgreementWithSelected": 0.9997581127703726
+        },
+        {
+          "start": 3,
+          "sha256": "8f66dcfc345bf84d8c8984cc015d396b555684ff75c5ac7c75875dc36deae9f9",
+          "folds": [
+            {
+              "fold": 1,
+              "cycles": 57,
+              "trainObjective": 3.4929044496659114,
+              "lastImprovement": 3.202663499290992e-06,
+              "stoppingThreshold": 3.4929076523294105e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 2,
+              "cycles": 52,
+              "trainObjective": 3.440680722626277,
+              "lastImprovement": 3.3863926978128234e-06,
+              "stoppingThreshold": 3.4406841090189746e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 3,
+              "cycles": 53,
+              "trainObjective": 3.4587120863089305,
+              "lastImprovement": 3.2831224712204232e-06,
+              "stoppingThreshold": 3.4587153694314017e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 4,
+              "cycles": 50,
+              "trainObjective": 3.4735029007140286,
+              "lastImprovement": 3.176258613013516e-06,
+              "stoppingThreshold": 3.4735060769726415e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            },
+            {
+              "fold": 5,
+              "cycles": 53,
+              "trainObjective": 3.4478664569347104,
+              "lastImprovement": 3.4316043944215835e-06,
+              "stoppingThreshold": 3.447869888539105e-06,
+              "reachedCycleBudget": false,
+              "optimizerSuccess": true
+            }
+          ],
+          "heldOutNll": 3.465386225401669,
+          "filteredMapAgreementWithSelected": 0.9998344982113075
+        }
+      ],
+      "conditionPerformance": [
+        {
+          "background": -1.0,
+          "visibility": 1.0,
+          "nObservations": 6937,
+          "heldOutNll": 2.9622574450845205
+        },
+        {
+          "background": 1.0,
+          "visibility": 0.6,
+          "nObservations": 23737,
+          "heldOutNll": 3.9632977717909728
+        },
+        {
+          "background": 1.0,
+          "visibility": 0.8,
+          "nObservations": 23724,
+          "heldOutNll": 3.3704305290686314
+        },
+        {
+          "background": 1.0,
+          "visibility": 1.0,
+          "nObservations": 24151,
+          "heldOutNll": 3.213968518660629
+        }
+      ],
+      "parameterBoundHits": [
+        {
+          "fold": 1,
+          "condition": 1,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 1,
+          "condition": 2,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 1,
+          "condition": 3,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 1,
+          "condition": 4,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 2,
+          "condition": 1,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 2,
+          "condition": 2,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 2,
+          "condition": 3,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 2,
+          "condition": 4,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 3,
+          "condition": 1,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 3,
+          "condition": 2,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 3,
+          "condition": 3,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 3,
+          "condition": 4,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 4,
+          "condition": 1,
+          "parameter": "p_switch",
+          "bound": "lower",
+          "value": 0.0001
+        },
+        {
+          "fold": 4,
+          "condition": 1,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 4,
+          "condition": 2,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 4,
+          "condition": 3,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 4,
+          "condition": 4,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 5,
+          "condition": 1,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 5,
+          "condition": 2,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 5,
+          "condition": 3,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        },
+        {
+          "fold": 5,
+          "condition": 4,
+          "parameter": "sensorimotor_latency_ms",
+          "bound": "upper",
+          "value": 200.0
+        }
+      ],
+      "hazardThetaBoundHits": [
+        {
+          "fold": 1,
+          "parameter": "loss background slope",
+          "bound": "lower",
+          "value": 0.0
+        },
+        {
+          "fold": 2,
+          "parameter": "loss background slope",
+          "bound": "lower",
+          "value": 0.0
+        },
+        {
+          "fold": 3,
+          "parameter": "loss background slope",
+          "bound": "lower",
+          "value": 0.0
+        },
+        {
+          "fold": 4,
+          "parameter": "loss background slope",
+          "bound": "lower",
+          "value": 0.0
+        },
+        {
+          "fold": 5,
+          "parameter": "loss background slope",
+          "bound": "lower",
+          "value": 0.0
+        }
+      ],
+      "occupancy": [
+        {
+          "estimate": "filtered",
+          "nLeft": 44756,
+          "nRight": 29589,
+          "nNonTracking": 4204,
+          "nScored": 78549,
+          "nMissing": 291
+        },
+        {
+          "estimate": "smoothed",
+          "nLeft": 44577,
+          "nRight": 29578,
+          "nNonTracking": 4394,
+          "nScored": 78549,
+          "nMissing": 291
+        }
+      ],
+      "fitConfigSha256": "dde94a4c7e28595274b498e920784ad41ace3037e81de1db2eaef7272b2fbfe5",
+      "inputSha256": "2a699834da91287ba4cb88cfdffcfa091d48f22000dd7894e181686d6bbf9472",
+      "sourceSha256": "d92b0d244c2a7d5ee259da971f0c57b9a45135d815edf9d65a544b4273e4858d",
+      "inferenceCaveat": "Held-out parameters exclude the whole trial. States still use that trial's gaze; zero-phase preprocessing uses future samples. This is not independent gaze validation.",
+      "finalAllTrials": {
+        "schema": "human-final-all-trials-parameter-audit-v1",
+        "nTrials": 146,
+        "trialIds": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161
+        ],
+        "selectedStart": 2,
+        "trainingNll": 3.4630189178631787,
+        "inSampleNll": 3.4630189178631787,
+        "convergence": {
+          "completed_cycles": 33,
+          "converged": true,
+          "last_cycle_improvement": 3.242251319868217e-06,
+          "optimizer_success": true,
+          "reached_cycle_budget": false,
+          "stopping_threshold": 3.4630221601144986e-06
+        },
+        "allStartsConverged": true,
+        "allInnerOptimizersSuccessful": true,
+        "sharedParameters": {
+          "beta_velocity": 0.3189847436938614,
+          "sigma_motor": 0.8417932133067532,
+          "sensorimotor_latency_ms": 200.0
+        },
+        "scalarParameterBoundHits": [
+          {
+            "condition": 1,
+            "parameter": "sensorimotor_latency_ms",
+            "bound": "upper",
+            "value": 200.0
+          },
+          {
+            "condition": 2,
+            "parameter": "sensorimotor_latency_ms",
+            "bound": "upper",
+            "value": 200.0
+          },
+          {
+            "condition": 3,
+            "parameter": "sensorimotor_latency_ms",
+            "bound": "upper",
+            "value": 200.0
+          },
+          {
+            "condition": 4,
+            "parameter": "sensorimotor_latency_ms",
+            "bound": "upper",
+            "value": 200.0
+          }
+        ],
+        "hazardTheta": [
+          1.1199899865329086,
+          0.3234662142094709,
+          0.4254598869687857,
+          -2.541560100706985,
+          0.0,
+          0.4972356288455132
+        ],
+        "hazardThetaBoundHits": [
+          {
+            "parameter": "loss background slope",
+            "bound": "lower",
+            "value": 0.0
+          }
+        ],
+        "switchReferenceStepSec": 0.03300011157989502,
+        "provenance": [
+          {
+            "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/all_trials/sm3_model.joblib",
+            "sha256": "e77475d7398f431d9da731982b6a376b74f8dfc191cb0c689b548b1a172436f5"
+          },
+          {
+            "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/all_trials/parameters_by_condition.csv",
+            "sha256": "eb805a8e159deba553a63e56cebc50d2ab059271bc5ec5fca82f62f2bd973083"
+          },
+          {
+            "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/all_trials/fit_config.json",
+            "sha256": "a0ed720ef348426dbbadd16e8a9b04a2f1cf9a37de5b9198f7f8e2aa013c1032"
+          },
+          {
+            "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/all_trials/fit_diagnostics.json",
+            "sha256": "23eb82f9720e9aa354684ab391eabc9080f5e95548d251c2ea728b5068f78cd2"
+          },
+          {
+            "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/all_trials/optimization_history.json",
+            "sha256": "1795f94806656d99c39297e73776392a830f5948adadb6a2f1e51ecefd7ec68b"
+          }
+        ]
+      },
+      "foldSessionCounts": [
+        {
+          "fold": 1,
+          "sessionId": "2026-12-03_1451",
+          "heldOutTrials": 29
+        },
+        {
+          "fold": 2,
+          "sessionId": "2026-12-03_1451",
+          "heldOutTrials": 29
+        },
+        {
+          "fold": 3,
+          "sessionId": "2026-12-03_1451",
+          "heldOutTrials": 29
+        },
+        {
+          "fold": 4,
+          "sessionId": "2026-12-03_1451",
+          "heldOutTrials": 29
+        },
+        {
+          "fold": 5,
+          "sessionId": "2026-12-03_1451",
+          "heldOutTrials": 30
+        }
+      ]
+    },
+    "gazeHeatmap": {
+      "nCandidateTrials": 146,
+      "nContributingTrials": 146,
+      "nGazeSamples": 1313188,
+      "nTargetSamples": 2626376,
+      "binSizeDeg": 0.25,
+      "smoothSigmaDeg": 0.5,
+      "densityPseudocount": 1e-06,
+      "options": "gazeHeat: paired valid native GO samples in texture, both targets, log2 PDF ratio",
+      "recordings": [
+        {
+          "recording": "2026-12-03_1451",
+          "nCandidateTrials": 146,
+          "nContributingTrials": 146,
+          "nGazeSamples": 1313188,
+          "nTargetSamples": 2626376
+        }
+      ],
+      "minCenterTrials": 30,
+      "nHeatmaps": 1,
+      "nCandidateTrialsWithoutCenter": 0,
+      "rewardCenters": [
+        {
+          "relativeCenter": [
+            0.25,
+            0.25
+          ],
+          "mapPixels": [
+            268.0,
+            268.0
+          ],
+          "nCandidateTrials": 146,
+          "nContributingTrials": 146,
+          "nGazeSamplesInBins": 1313188,
+          "nTargetSamplesInBins": 2626376,
+          "included": true
+        }
+      ],
+      "nGazeSamplesInBins": 1313188,
+      "nTargetSamplesInBins": 2626376
+    },
+    "states": {
+      "schema": "cops-human-heldout-state-statistics-v1",
+      "estimate": "filtered",
+      "nTrials": 146,
+      "occupancy": [
+        {
+          "groupIndex": 0,
+          "label": "Overall",
+          "background": null,
+          "visibility": null,
+          "coherence": null,
+          "nTrials": 146,
+          "rawGoSec": 2640.350571155548,
+          "scoredSec": 2630.6929273605347,
+          "maskedSec": 9.657643795013428,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 1498.0444942415982,
+          "expectedRightSec": 991.539481358049,
+          "expectedNontrackingSec": 141.10895176088724,
+          "mapLeftSec": 1498.5885014533997,
+          "mapRightSec": 991.9860770702362,
+          "mapNontrackingSec": 140.1183488368988,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 78549.0,
+          "nMaskedSteps": 291.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 2489.583975599647,
+          "mapTrackingSec": 2490.574578523636,
+          "posteriorTrackingFraction": 0.9463605385891742,
+          "posteriorNontrackingFraction": 0.0536394614108256,
+          "mapTrackingFraction": 0.946737094481991,
+          "mapNontrackingFraction": 0.05326290551800905
+        },
+        {
+          "groupIndex": 1,
+          "label": "v=0.6",
+          "background": 1.0,
+          "visibility": 0.6,
+          "coherence": 1.0,
+          "nTrials": 44,
+          "rawGoSec": 795.7088379859924,
+          "scoredSec": 794.9421646595001,
+          "maskedSec": 0.7666733264923096,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 364.47287116671504,
+          "expectedRightSec": 333.04529580762255,
+          "expectedNontrackingSec": 97.42399768516226,
+          "mapLeftSec": 364.7040264606476,
+          "mapRightSec": 333.5463857650757,
+          "mapNontrackingSec": 96.69175243377686,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 23737.0,
+          "nMaskedSteps": 23.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 697.5181669743376,
+          "mapTrackingSec": 698.2504122257233,
+          "posteriorTrackingFraction": 0.8774451752387642,
+          "posteriorNontrackingFraction": 0.12255482476123551,
+          "mapTrackingFraction": 0.878366305459224,
+          "mapNontrackingFraction": 0.12163369454077595
+        },
+        {
+          "groupIndex": 2,
+          "label": "v=0.8",
+          "background": 1.0,
+          "visibility": 0.8,
+          "coherence": 1.0,
+          "nTrials": 44,
+          "rawGoSec": 795.7156617641449,
+          "scoredSec": 794.5156507492065,
+          "maskedSec": 1.2000110149383545,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 497.48204620585386,
+          "expectedRightSec": 268.589628349377,
+          "expectedNontrackingSec": 28.44397619397566,
+          "mapLeftSec": 497.6035294532776,
+          "mapRightSec": 268.60924649238586,
+          "mapNontrackingSec": 28.30287480354309,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 23724.0,
+          "nMaskedSteps": 36.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 766.0716745552309,
+          "mapTrackingSec": 766.2127759456635,
+          "posteriorTrackingFraction": 0.9641996024028554,
+          "posteriorNontrackingFraction": 0.03580039759714459,
+          "mapTrackingFraction": 0.9643771966268326,
+          "mapNontrackingFraction": 0.03562280337316735
+        },
+        {
+          "groupIndex": 3,
+          "label": "v=1",
+          "background": 1.0,
+          "visibility": 1.0,
+          "coherence": 1.0,
+          "nTrials": 45,
+          "rawGoSec": 813.8183963298798,
+          "scoredSec": 808.8688235282898,
+          "maskedSec": 4.949572801589966,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 532.048770546071,
+          "expectedRightSec": 264.6654113985963,
+          "expectedNontrackingSec": 12.154641583622515,
+          "mapLeftSec": 532.3039085865021,
+          "mapRightSec": 264.45740962028503,
+          "mapNontrackingSec": 12.107505321502686,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 24151.0,
+          "nMaskedSteps": 149.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 796.7141819446672,
+          "mapTrackingSec": 796.7613182067871,
+          "posteriorTrackingFraction": 0.9849732846290156,
+          "posteriorNontrackingFraction": 0.01502671537098427,
+          "mapTrackingFraction": 0.9850315589260943,
+          "mapNontrackingFraction": 0.014968441073905764
+        },
+        {
+          "groupIndex": 4,
+          "label": "No bg",
+          "background": -1.0,
+          "visibility": 1.0,
+          "coherence": 1.0,
+          "nTrials": 13,
+          "rawGoSec": 235.107675075531,
+          "scoredSec": 232.3662884235382,
+          "maskedSec": 2.741386651992798,
+          "nativeGapSec": 0.0,
+          "unmappedFrameSec": 0.0,
+          "expectedLeftSec": 104.04080632295823,
+          "expectedRightSec": 125.23914580245321,
+          "expectedNontrackingSec": 3.086336298126785,
+          "mapLeftSec": 103.97703695297241,
+          "mapRightSec": 125.37303519248962,
+          "mapNontrackingSec": 3.016216278076172,
+          "mapTieSec": 0.0,
+          "nScoredSteps": 6937.0,
+          "nMaskedSteps": 83.0,
+          "nNativeGaps": 0.0,
+          "expectedTrackingSec": 229.27995212541146,
+          "mapTrackingSec": 229.35007214546204,
+          "posteriorTrackingFraction": 0.9867177966345048,
+          "posteriorNontrackingFraction": 0.01328220336549536,
+          "mapTrackingFraction": 0.9870195616647348,
+          "mapNontrackingFraction": 0.01298043833526514
+        }
+      ],
+      "transitions": [
+        {
+          "groupIndex": 0,
+          "label": "Overall",
+          "background": null,
+          "visibility": null,
+          "coherence": null,
+          "nTrials": 146,
+          "nEligiblePairs": 78344.0,
+          "pairElapsedSec": 2617.357001543045,
+          "expectedTrackingOriginSec": 2476.1218843351558,
+          "expectedNontrackingOriginSec": 141.2351172078894,
+          "expectedTargetSwitches": 23.888431770310998,
+          "expectedTrackingLosses": 77.04012366989116,
+          "expectedTrackingAcquisitions": 160.3440936459337,
+          "mapTrackingOriginSec": 2478.0190000534058,
+          "mapNontrackingOriginSec": 139.33800148963928,
+          "mapTargetSwitches": 132.0,
+          "mapTrackingLosses": 239.0,
+          "mapTrackingAcquisitions": 295.0,
+          "expectedTargetSwitchesPerTrackingSec": 0.009647518533492988,
+          "expectedTrackingLossesPerTrackingSec": 0.031113219489426146,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 1.1352990447122089,
+          "mapTargetSwitchesPerTrackingSec": 0.05326835669829617,
+          "mapTrackingLossesPerTrackingSec": 0.09644800947646048,
+          "mapTrackingAcquisitionsPerNontrackingSec": 2.117153948285495
+        },
+        {
+          "groupIndex": 1,
+          "label": "v=0.6",
+          "background": 1.0,
+          "visibility": 0.6,
+          "coherence": 1.0,
+          "nTrials": 44,
+          "nEligiblePairs": 23687.0,
+          "pairElapsedSec": 791.3140000104904,
+          "expectedTrackingOriginSec": 693.7014655020358,
+          "expectedNontrackingOriginSec": 97.61253450845447,
+          "expectedTargetSwitches": 9.194667097651879,
+          "expectedTrackingLosses": 30.243818947617957,
+          "expectedTrackingAcquisitions": 58.12113023868966,
+          "mapTrackingOriginSec": 694.9429985284805,
+          "mapNontrackingOriginSec": 96.37100148200989,
+          "mapTargetSwitches": 43.0,
+          "mapTrackingLosses": 131.0,
+          "mapTrackingAcquisitions": 143.0,
+          "expectedTargetSwitchesPerTrackingSec": 0.013254501474921411,
+          "expectedTrackingLossesPerTrackingSec": 0.04359774406088407,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 0.5954269144979084,
+          "mapTargetSwitchesPerTrackingSec": 0.0618755784158573,
+          "mapTrackingLossesPerTrackingSec": 0.1885046691273792,
+          "mapTrackingAcquisitionsPerNontrackingSec": 1.4838488528802372
+        },
+        {
+          "groupIndex": 2,
+          "label": "v=0.8",
+          "background": 1.0,
+          "visibility": 0.8,
+          "coherence": 1.0,
+          "nTrials": 44,
+          "nEligiblePairs": 23674.0,
+          "pairElapsedSec": 790.9140006303787,
+          "expectedTrackingOriginSec": 762.3124778163979,
+          "expectedNontrackingOriginSec": 28.601522813980978,
+          "expectedTargetSwitches": 6.656746170800685,
+          "expectedTrackingLosses": 15.411950065738719,
+          "expectedTrackingAcquisitions": 42.61128328538086,
+          "mapTrackingOriginSec": 762.8029997348785,
+          "mapNontrackingOriginSec": 28.111000895500183,
+          "mapTargetSwitches": 47.0,
+          "mapTrackingLosses": 54.0,
+          "mapTrackingAcquisitions": 71.0,
+          "expectedTargetSwitchesPerTrackingSec": 0.008732306455049205,
+          "expectedTrackingLossesPerTrackingSec": 0.02021736560037086,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 1.4898256838461634,
+          "mapTargetSwitchesPerTrackingSec": 0.06161485995248501,
+          "mapTrackingLossesPerTrackingSec": 0.07079154122200405,
+          "mapTrackingAcquisitionsPerNontrackingSec": 2.5257016021569405
+        },
+        {
+          "groupIndex": 3,
+          "label": "v=1",
+          "background": 1.0,
+          "visibility": 1.0,
+          "coherence": 1.0,
+          "nTrials": 45,
+          "nEligiblePairs": 24086.0,
+          "pairElapsedSec": 804.7189999818802,
+          "expectedTrackingOriginSec": 792.5136085233511,
+          "expectedNontrackingOriginSec": 12.205391458528934,
+          "expectedTargetSwitches": 7.372731391509216,
+          "expectedTrackingLosses": 12.700554153413687,
+          "expectedTrackingAcquisitions": 28.715426759384393,
+          "mapTrackingOriginSec": 792.4800010919571,
+          "mapNontrackingOriginSec": 12.238998889923096,
+          "mapTargetSwitches": 38.0,
+          "mapTrackingLosses": 28.0,
+          "mapTrackingAcquisitions": 47.0,
+          "expectedTargetSwitchesPerTrackingSec": 0.009302971346127972,
+          "expectedTrackingLossesPerTrackingSec": 0.01602566065342141,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 2.352683800183935,
+          "mapTargetSwitchesPerTrackingSec": 0.047950736861043626,
+          "mapTrackingLossesPerTrackingSec": 0.03533212189761109,
+          "mapTrackingAcquisitionsPerNontrackingSec": 3.8401833697931913
+        },
+        {
+          "groupIndex": 4,
+          "label": "No bg",
+          "background": -1.0,
+          "visibility": 1.0,
+          "coherence": 1.0,
+          "nTrials": 13,
+          "nEligiblePairs": 6897.0,
+          "pairElapsedSec": 230.41000092029572,
+          "expectedTrackingOriginSec": 227.59433249337073,
+          "expectedNontrackingOriginSec": 2.815668426925028,
+          "expectedTargetSwitches": 0.6642871103492202,
+          "expectedTrackingLosses": 18.6838005031208,
+          "expectedTrackingAcquisitions": 30.896253362478763,
+          "mapTrackingOriginSec": 227.7930006980896,
+          "mapNontrackingOriginSec": 2.6170002222061157,
+          "mapTargetSwitches": 4.0,
+          "mapTrackingLosses": 26.0,
+          "mapTrackingAcquisitions": 34.0,
+          "expectedTargetSwitchesPerTrackingSec": 0.0029187330944129256,
+          "expectedTrackingLossesPerTrackingSec": 0.08209255607744544,
+          "expectedTrackingAcquisitionsPerNontrackingSec": 10.972972906550773,
+          "mapTargetSwitchesPerTrackingSec": 0.017559802047216924,
+          "mapTrackingLossesPerTrackingSec": 0.11413871330691001,
+          "mapTrackingAcquisitionsPerNontrackingSec": 12.991974441384725
+        }
+      ],
+      "bouts": [
+        {
+          "representation": "three_state",
+          "state": "L",
+          "nBouts": 309,
+          "medianObservedSec": 2.8333473205566406,
+          "meanObservedSec": 4.849800975577345,
+          "nEdgeCensored": 163
+        },
+        {
+          "representation": "three_state",
+          "state": "N",
+          "nBouts": 319,
+          "medianObservedSec": 0.19999909400939941,
+          "meanObservedSec": 0.43924247284294293,
+          "nEdgeCensored": 103
+        },
+        {
+          "representation": "three_state",
+          "state": "R",
+          "nBouts": 243,
+          "medianObservedSec": 2.36667799949646,
+          "meanObservedSec": 4.082247230741713,
+          "nEdgeCensored": 99
+        },
+        {
+          "representation": "tracking",
+          "state": "Nontracking",
+          "nBouts": 319,
+          "medianObservedSec": 0.19999909400939941,
+          "meanObservedSec": 0.43924247284294293,
+          "nEdgeCensored": 103
+        },
+        {
+          "representation": "tracking",
+          "state": "Tracking",
+          "nBouts": 420,
+          "medianObservedSec": 4.06669008731842,
+          "meanObservedSec": 5.929939472675324,
+          "nEdgeCensored": 253
+        }
+      ],
+      "replayTestRows": [
+        {
+          "fold": 1,
+          "conditionIndex": 1,
+          "test_rows": [
+            13,
+            131
+          ],
+          "trial_idx": [
+            16,
+            147
+          ]
+        },
+        {
+          "fold": 1,
+          "conditionIndex": 2,
+          "test_rows": [
+            28,
+            31,
+            42,
+            65,
+            98,
+            104,
+            109,
+            112,
+            128
+          ],
+          "trial_idx": [
+            31,
+            34,
+            48,
+            74,
+            112,
+            119,
+            124,
+            127,
+            144
+          ]
+        },
+        {
+          "fold": 1,
+          "conditionIndex": 3,
+          "test_rows": [
+            34,
+            49,
+            53,
+            70,
+            76,
+            101,
+            105,
+            111,
+            138
+          ],
+          "trial_idx": [
+            39,
+            56,
+            60,
+            80,
+            88,
+            116,
+            120,
+            126,
+            154
+          ]
+        },
+        {
+          "fold": 1,
+          "conditionIndex": 4,
+          "test_rows": [
+            0,
+            1,
+            27,
+            32,
+            33,
+            47,
+            50,
+            84,
+            91
+          ],
+          "trial_idx": [
+            2,
+            4,
+            30,
+            37,
+            38,
+            54,
+            57,
+            96,
+            104
+          ]
+        },
+        {
+          "fold": 2,
+          "conditionIndex": 1,
+          "test_rows": [
+            6,
+            89
+          ],
+          "trial_idx": [
+            9,
+            102
+          ]
+        },
+        {
+          "fold": 2,
+          "conditionIndex": 2,
+          "test_rows": [
+            7,
+            39,
+            54,
+            55,
+            61,
+            78,
+            97,
+            125,
+            135
+          ],
+          "trial_idx": [
+            10,
+            45,
+            61,
+            62,
+            70,
+            90,
+            111,
+            141,
+            151
+          ]
+        },
+        {
+          "fold": 2,
+          "conditionIndex": 3,
+          "test_rows": [
+            4,
+            18,
+            43,
+            48,
+            66,
+            81,
+            110,
+            123,
+            126
+          ],
+          "trial_idx": [
+            7,
+            21,
+            49,
+            55,
+            75,
+            93,
+            125,
+            139,
+            142
+          ]
+        },
+        {
+          "fold": 2,
+          "conditionIndex": 4,
+          "test_rows": [
+            8,
+            38,
+            52,
+            69,
+            102,
+            118,
+            132,
+            140,
+            142
+          ],
+          "trial_idx": [
+            11,
+            43,
+            59,
+            78,
+            117,
+            133,
+            148,
+            156,
+            158
+          ]
+        },
+        {
+          "fold": 3,
+          "conditionIndex": 1,
+          "test_rows": [
+            25,
+            107,
+            124
+          ],
+          "trial_idx": [
+            28,
+            122,
+            140
+          ]
+        },
+        {
+          "fold": 3,
+          "conditionIndex": 2,
+          "test_rows": [
+            9,
+            29,
+            51,
+            75,
+            96,
+            106,
+            117,
+            122,
+            141
+          ],
+          "trial_idx": [
+            12,
+            32,
+            58,
+            85,
+            110,
+            121,
+            132,
+            138,
+            157
+          ]
+        },
+        {
+          "fold": 3,
+          "conditionIndex": 3,
+          "test_rows": [
+            3,
+            36,
+            44,
+            46,
+            56,
+            114,
+            139,
+            145
+          ],
+          "trial_idx": [
+            6,
+            41,
+            50,
+            53,
+            63,
+            129,
+            155,
+            161
+          ]
+        },
+        {
+          "fold": 3,
+          "conditionIndex": 4,
+          "test_rows": [
+            2,
+            10,
+            35,
+            71,
+            85,
+            88,
+            119,
+            127,
+            136
+          ],
+          "trial_idx": [
+            5,
+            13,
+            40,
+            81,
+            97,
+            101,
+            134,
+            143,
+            152
+          ]
+        },
+        {
+          "fold": 4,
+          "conditionIndex": 1,
+          "test_rows": [
+            12,
+            60,
+            100
+          ],
+          "trial_idx": [
+            15,
+            67,
+            114
+          ]
+        },
+        {
+          "fold": 4,
+          "conditionIndex": 2,
+          "test_rows": [
+            11,
+            21,
+            77,
+            80,
+            99,
+            115,
+            121,
+            130,
+            134
+          ],
+          "trial_idx": [
+            14,
+            24,
+            89,
+            92,
+            113,
+            130,
+            137,
+            146,
+            150
+          ]
+        },
+        {
+          "fold": 4,
+          "conditionIndex": 3,
+          "test_rows": [
+            15,
+            16,
+            17,
+            24,
+            30,
+            62,
+            95,
+            103,
+            143
+          ],
+          "trial_idx": [
+            18,
+            19,
+            20,
+            27,
+            33,
+            71,
+            109,
+            118,
+            159
+          ]
+        },
+        {
+          "fold": 4,
+          "conditionIndex": 4,
+          "test_rows": [
+            23,
+            26,
+            57,
+            73,
+            83,
+            86,
+            87,
+            90
+          ],
+          "trial_idx": [
+            26,
+            29,
+            64,
+            83,
+            95,
+            98,
+            100,
+            103
+          ]
+        },
+        {
+          "fold": 5,
+          "conditionIndex": 1,
+          "test_rows": [
+            41,
+            67,
+            137
+          ],
+          "trial_idx": [
+            47,
+            76,
+            153
+          ]
+        },
+        {
+          "fold": 5,
+          "conditionIndex": 2,
+          "test_rows": [
+            5,
+            37,
+            40,
+            59,
+            64,
+            92,
+            108,
+            116,
+            133
+          ],
+          "trial_idx": [
+            8,
+            42,
+            46,
+            66,
+            73,
+            105,
+            123,
+            131,
+            149
+          ]
+        },
+        {
+          "fold": 5,
+          "conditionIndex": 3,
+          "test_rows": [
+            20,
+            58,
+            63,
+            68,
+            72,
+            74,
+            79,
+            82,
+            129
+          ],
+          "trial_idx": [
+            23,
+            65,
+            72,
+            77,
+            82,
+            84,
+            91,
+            94,
+            145
+          ]
+        },
+        {
+          "fold": 5,
+          "conditionIndex": 4,
+          "test_rows": [
+            14,
+            19,
+            22,
+            45,
+            93,
+            94,
+            113,
+            120,
+            144
+          ],
+          "trial_idx": [
+            17,
+            22,
+            25,
+            51,
+            107,
+            108,
+            128,
+            136,
+            160
+          ]
+        }
+      ],
+      "methods": {
+        "occupancy": "Posterior probabilities weighted by actual frame-step GO durations; native clock gap time and masked model observations remain separate.",
+        "transitions": "Authentic filtered pairwise joints at t: P(S[t-1],S[t]|observations through t), never products of marginals. Both adjacent saved steps must be scored; nonpositive times, step discontinuities and native tracker gaps break support. Valid delayed display steps are retained.",
+        "exposure": "Origin-state exposure is sum(pairwise origin probability times actual model-timestamp interval). Rates are expected events per corresponding origin-state second; row-normalized matrix uses expected origin-transition counts.",
+        "bouts": "Observed strict-MAP run fragments; missing/tied/gap/trial edges censor runs. Durations use displayed-step support. Not inferred from fitted p_switch and not saccade durations."
+      },
+      "provenance": [
+        {
+          "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/sm3_model.joblib",
+          "sha256": "6253c5b802f38903e1530376dd0c65a56df2395eb6e01d5829192cf489aeacd8"
+        },
+        {
+          "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/fit_config.json",
+          "sha256": "dde94a4c7e28595274b498e920784ad41ace3037e81de1db2eaef7272b2fbfe5"
+        },
+        {
+          "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/heldout_predictions.mat",
+          "sha256": "b502cf09668e44925bc1f2f9ff077af3fddcc14c11e8d1e4dbc6ff57d7a385ed"
+        },
+        {
+          "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/session_input/858dece83d1733d5d11f/session_model_inputs.mat",
+          "sha256": "2a699834da91287ba4cb88cfdffcfa091d48f22000dd7894e181686d6bbf9472"
+        },
+        {
+          "path": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t012/T012_2026.12.03/experimental/t012_14.51.t161_540-by-30Hz_steps_gs3_noiseMixNull-1-1-1-1-1.mat",
+          "sha256": "d92b0d244c2a7d5ee259da971f0c57b9a45135d815edf9d65a544b4273e4858d"
+        },
+        {
+          "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/standard_report_states.py",
+          "sha256": "f16078b3be6fbe4a72c47f6d4a40028bd6c1191bc73ddc40800354a738b132eb"
+        },
+        {
+          "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/sm3_replay.py",
+          "sha256": "d9d202d1d0bfaf2c0c0cfb3d6ff1fd11f4a28fc1b95be183b6663f6ca36921bf"
+        },
+        {
+          "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/lqg-main/notebooks/tid.py",
+          "sha256": "3c5563cd4517a57359f807115f341887d4598e062437293b104d4dedd901a219"
+        }
+      ]
+    }
+  },
+  "artifacts": {
+    "_qc/figures/gaze_target_occupancy.png": "_qc/figures/gaze_target_occupancy.png",
+    "_qc/figures/gaze_target_occupancy.svg": "_qc/figures/gaze_target_occupancy.svg",
+    "_qc/figures/qc_overview.png": "_qc/figures/qc_overview.png",
+    "_qc/figures/representative_gaze_1.png": "_qc/figures/representative_gaze_1.png",
+    "_qc/figures/timing_quality.svg": "_qc/figures/timing_quality.svg",
+    "_qc/figures/representative_gaze_3.png": "_qc/figures/representative_gaze_3.png",
+    "_qc/figures/representative_gaze_2.png": "_qc/figures/representative_gaze_2.png",
+    "_qc/figures/representative_gaze_2.svg": "_qc/figures/representative_gaze_2.svg",
+    "_qc/figures/representative_gaze_3.svg": "_qc/figures/representative_gaze_3.svg",
+    "_qc/figures/timing_quality.png": "_qc/figures/timing_quality.png",
+    "_qc/figures/representative_gaze_1.svg": "_qc/figures/representative_gaze_1.svg",
+    "_qc/figures/qc_overview.svg": "_qc/figures/qc_overview.svg",
+    "_qc/data/trial_mapping.csv": "_qc/data/trial_mapping.csv",
+    "_qc/data/calibration_validation.csv": "_qc/data/calibration_validation.csv",
+    "_qc/data/condition_groups.csv": "_qc/data/condition_groups.csv",
+    "_qc/data/pooled_qc.json": "_qc/data/pooled_qc.json",
+    "_qc/data/main_trials.csv": "_qc/data/main_trials.csv",
+    "_fit/sm3_fit_convergence.png": "_fit/sm3_fit_convergence.png",
+    "_fit/optimization_history.json": "_fit/optimization_history.json",
+    "_fit/fold_source_mapping.csv": "_fit/fold_source_mapping.csv",
+    "_fit/sm3_fit_parameters.svg": "_fit/sm3_fit_parameters.svg",
+    "_fit/sm3_fit_parameters.png": "_fit/sm3_fit_parameters.png",
+    "_fit/parameters_by_condition_all_trials.csv": "_fit/parameters_by_condition_all_trials.csv",
+    "_fit/sm3_fit_convergence.svg": "_fit/sm3_fit_convergence.svg",
+    "_fit/parameters_by_fold_condition.csv": "_fit/parameters_by_fold_condition.csv",
+    "_fit/final_all_trial_fit_audit.json": "_fit/final_all_trial_fit_audit.json",
+    "_fit/fit_audit.json": "_fit/fit_audit.json",
+    "_calibration/validation_vectors.csv": "_calibration/validation_vectors.csv",
+    "_calibration/calibration_epoch_1.png": "_calibration/calibration_epoch_1.png",
+    "_calibration/calibration_epoch_1.svg": "_calibration/calibration_epoch_1.svg",
+    "_states/state_statistics.json": "_states/state_statistics.json",
+    "_states/state_bouts.csv": "_states/state_bouts.csv",
+    "_states/state_transition_summary.csv": "_states/state_transition_summary.csv",
+    "_states/state_transition_matrix.csv": "_states/state_transition_matrix.csv",
+    "_states/sm3_state_time.png": "_states/sm3_state_time.png",
+    "_states/sm3_state_switches.png": "_states/sm3_state_switches.png",
+    "_states/state_time_by_trial.csv": "_states/state_time_by_trial.csv",
+    "_states/state_time_summary.csv": "_states/state_time_summary.csv",
+    "_states/state_bout_summary.csv": "_states/state_bout_summary.csv",
+    "_states/state_transitions_by_trial.csv": "_states/state_transitions_by_trial.csv"
+  },
+  "source_files": [
+    {
+      "role": "report_preparation_code",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/standard_report_data.py",
+      "sha256": "07f1aa22897f4a82ff73e3f3c6eba3a7e2aa64899c0681ca0753e8960367be37"
+    },
+    {
+      "role": "frozen_qc",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/qc/1245cbd4ea137ab68edd/session_qc.json",
+      "sha256": "49e273b4d5c33c9ed039a244ed91cd4b68e14644ce7e1591d2b42e33bb3bbb54"
+    },
+    {
+      "role": "frozen_qc",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/qc/1245cbd4ea137ab68edd/trials.csv",
+      "sha256": "39305d1bf156a4e904dc70e0be831137a82e03554f66eb0f2db0895d2c32ba28"
+    },
+    {
+      "role": "frozen_qc",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/qc/1245cbd4ea137ab68edd/calibration_validation.csv",
+      "sha256": "76bc4c1ceb91374149c477726b26cd6bded23c0a8e062df13d92155051ebcfd7"
+    },
+    {
+      "role": "native_gaze_example_recording",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t012/T012_2026.12.03/experimental/t012_14.51.t161_540-by-30Hz_steps_gs3_noiseMixNull-1-1-1-1-1.mat",
+      "sha256": "d92b0d244c2a7d5ee259da971f0c57b9a45135d815edf9d65a544b4273e4858d"
+    },
+    {
+      "role": "gaze_heatmap_recording",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t012/T012_2026.12.03/experimental/t012_14.51.t161_540-by-30Hz_steps_gs3_noiseMixNull-1-1-1-1-1.mat",
+      "sha256": "d92b0d244c2a7d5ee259da971f0c57b9a45135d815edf9d65a544b4273e4858d"
+    },
+    {
+      "role": "numeric_calibration_validation_summary",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t012/T012_2026.12.03/t012_14.51.EyeCal/t012_14.51.EyeCal.mat",
+      "sha256": "ff2919d17f762657519b5104b8419ab3be679b2a9efe5e7667984e0eb574a6da"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/fit_config.json",
+      "sha256": "dde94a4c7e28595274b498e920784ad41ace3037e81de1db2eaef7272b2fbfe5"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/sm3_model.joblib",
+      "sha256": "6253c5b802f38903e1530376dd0c65a56df2395eb6e01d5829192cf489aeacd8"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/folds.csv",
+      "sha256": "955dc41bfb3ce70758d248494b9d437bab427e58048822d5bbe28ae6b207bfd2"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/all_trials/fit_config.json",
+      "sha256": "a0ed720ef348426dbbadd16e8a9b04a2f1cf9a37de5b9198f7f8e2aa013c1032"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/all_trials/sm3_model.joblib",
+      "sha256": "e77475d7398f431d9da731982b6a376b74f8dfc191cb0c689b548b1a172436f5"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/all_trials/parameters_by_condition.csv",
+      "sha256": "eb805a8e159deba553a63e56cebc50d2ab059271bc5ec5fca82f62f2bd973083"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/all_trials/fit_diagnostics.json",
+      "sha256": "23eb82f9720e9aa354684ab391eabc9080f5e95548d251c2ea728b5068f78cd2"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/all_trials/optimization_history.json",
+      "sha256": "1795f94806656d99c39297e73776392a830f5948adadb6a2f1e51ecefd7ec68b"
+    },
+    {
+      "role": "frozen_sm3",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/ccg/894cb555027a259e4693/sm3_ccg_summary.json",
+      "sha256": "317a9c2b7de9fbde3ffd3174101c1af622db34aac7903b5d9e3b6ecf2795b1fe"
+    },
+    {
+      "role": "heldout_state_statistics",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/sm3_model.joblib",
+      "sha256": "6253c5b802f38903e1530376dd0c65a56df2395eb6e01d5829192cf489aeacd8"
+    },
+    {
+      "role": "heldout_state_statistics",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/fit_config.json",
+      "sha256": "dde94a4c7e28595274b498e920784ad41ace3037e81de1db2eaef7272b2fbfe5"
+    },
+    {
+      "role": "heldout_state_statistics",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/fit/84a7efc840a110d4c238/heldout_predictions.mat",
+      "sha256": "b502cf09668e44925bc1f2f9ff077af3fddcc14c11e8d1e4dbc6ff57d7a385ed"
+    },
+    {
+      "role": "heldout_state_statistics",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/session_input/858dece83d1733d5d11f/session_model_inputs.mat",
+      "sha256": "2a699834da91287ba4cb88cfdffcfa091d48f22000dd7894e181686d6bbf9472"
+    },
+    {
+      "role": "heldout_state_statistics",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t012/T012_2026.12.03/experimental/t012_14.51.t161_540-by-30Hz_steps_gs3_noiseMixNull-1-1-1-1-1.mat",
+      "sha256": "d92b0d244c2a7d5ee259da971f0c57b9a45135d815edf9d65a544b4273e4858d"
+    },
+    {
+      "role": "heldout_state_statistics",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/standard_report_states.py",
+      "sha256": "f16078b3be6fbe4a72c47f6d4a40028bd6c1191bc73ddc40800354a738b132eb"
+    },
+    {
+      "role": "heldout_state_statistics",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/sm3_replay.py",
+      "sha256": "d9d202d1d0bfaf2c0c0cfb3d6ff1fd11f4a28fc1b95be183b6663f6ca36921bf"
+    },
+    {
+      "role": "heldout_state_statistics",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/lqg-main/notebooks/tid.py",
+      "sha256": "3c5563cd4517a57359f807115f341887d4598e062437293b104d4dedd901a219"
+    }
+  ]
+}

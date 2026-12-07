@@ -1,0 +1,209 @@
+{
+  "schema": "cops-human-performance-v1",
+  "nCompletedMainTrials": 160,
+  "nNoisyTwoTargetTrials": 133,
+  "pointsByCondition": [
+    {
+      "background": 1.0,
+      "targetNum": 2,
+      "visibility": 0.6,
+      "coherence": 1.0,
+      "condition": "Background 1; 2 targets; visibility 0.6",
+      "nTrials": 44,
+      "nRecordings": 1,
+      "meanPoints": 10.995477943501923,
+      "sdPoints": 3.374633540048011,
+      "ciLow": 10.065245287102202,
+      "ciHigh": 11.982325865416604
+    },
+    {
+      "background": 1.0,
+      "targetNum": 2,
+      "visibility": 0.8,
+      "coherence": 1.0,
+      "condition": "Background 1; 2 targets; visibility 0.8",
+      "nTrials": 44,
+      "nRecordings": 1,
+      "meanPoints": 14.226304258719013,
+      "sdPoints": 4.026628873248447,
+      "ciLow": 13.123527009857265,
+      "ciHigh": 15.42785190229813
+    },
+    {
+      "background": 1.0,
+      "targetNum": 2,
+      "visibility": 1.0,
+      "coherence": 1.0,
+      "condition": "Background 1; 2 targets; visibility 1",
+      "nTrials": 45,
+      "nRecordings": 1,
+      "meanPoints": 14.494645547579866,
+      "sdPoints": 4.712249412957722,
+      "ciLow": 13.138456067003224,
+      "ciHigh": 15.874999356404302
+    },
+    {
+      "background": -1.0,
+      "targetNum": 1,
+      "visibility": 1.0,
+      "coherence": 1.0,
+      "condition": "No background; 1 target",
+      "nTrials": 14,
+      "nRecordings": 1,
+      "meanPoints": 14.536158131958143,
+      "sdPoints": 5.205111996134504,
+      "ciLow": 12.251304337644184,
+      "ciHigh": 17.425375454239497
+    },
+    {
+      "background": -1.0,
+      "targetNum": 2,
+      "visibility": 1.0,
+      "coherence": 1.0,
+      "condition": "No background; 2 targets",
+      "nTrials": 13,
+      "nRecordings": 1,
+      "meanPoints": 13.596854008046087,
+      "sdPoints": 4.114737643663611,
+      "ciLow": 11.474521086934432,
+      "ciHigh": 15.759488725195641
+    }
+  ],
+  "trialTrends": [
+    {
+      "available": true,
+      "outcome": "medianNearestTargetDistanceDeg",
+      "nTrials": 133,
+      "nRecordings": 1,
+      "nIntercepts": 3,
+      "degreesOfFreedom": 129,
+      "changePer10Trials": 0.028334393015379076,
+      "standardError": 0.00505439892363271,
+      "ciLow": 0.01833414095526536,
+      "ciHigh": 0.03833464507549279,
+      "pValue": 1.202052027916283e-07,
+      "hacLags": 3,
+      "mean": 2.0346329301162602
+    },
+    {
+      "available": true,
+      "outcome": "pointsEarned",
+      "nTrials": 133,
+      "nRecordings": 1,
+      "nIntercepts": 3,
+      "degreesOfFreedom": 129,
+      "changePer10Trials": 0.04729112459764247,
+      "standardError": 0.06289252761406003,
+      "ciLow": -0.07714328161781082,
+      "ciHigh": 0.17172553081309577,
+      "pValue": 0.45345960510051364,
+      "hacLags": 3,
+      "mean": 13.248251628111392
+    }
+  ],
+  "sensitivity": [
+    {
+      "available": true,
+      "outcome": "medianNearestTargetDistanceDeg",
+      "nTrials": 133,
+      "nRecordings": 1,
+      "nIntercepts": 3,
+      "degreesOfFreedom": 129,
+      "changePer10Trials": 0.028334393015379076,
+      "standardError": 0.005299251642809055,
+      "ciLow": 0.01784969385356967,
+      "ciHigh": 0.038819092177188486,
+      "pValue": 3.9375079976419395e-07,
+      "hacLags": 1,
+      "mean": 2.0346329301162602
+    },
+    {
+      "available": true,
+      "outcome": "medianNearestTargetDistanceDeg",
+      "nTrials": 133,
+      "nRecordings": 1,
+      "nIntercepts": 3,
+      "degreesOfFreedom": 129,
+      "changePer10Trials": 0.028334393015379076,
+      "standardError": 0.005238744072439771,
+      "ciLow": 0.017969409563465204,
+      "ciHigh": 0.03869937646729295,
+      "pValue": 2.9759224779306086e-07,
+      "hacLags": 5,
+      "mean": 2.0346329301162602
+    },
+    {
+      "available": true,
+      "outcome": "medianNearestTargetDistanceDeg",
+      "nTrials": 133,
+      "nRecordings": 1,
+      "nIntercepts": 3,
+      "degreesOfFreedom": 129,
+      "changePer10Trials": 0.028334393015379076,
+      "standardError": 0.005156533990158304,
+      "ciLow": 0.01813206422470561,
+      "ciHigh": 0.03853672180605254,
+      "pValue": 2.0067992911655242e-07,
+      "hacLags": 8,
+      "mean": 2.0346329301162602
+    },
+    {
+      "available": true,
+      "outcome": "pointsEarned",
+      "nTrials": 133,
+      "nRecordings": 1,
+      "nIntercepts": 3,
+      "degreesOfFreedom": 129,
+      "changePer10Trials": 0.04729112459764247,
+      "standardError": 0.06963396124774769,
+      "ciLow": -0.09048137316974388,
+      "ciHigh": 0.18506362236502882,
+      "pValue": 0.49826662818248674,
+      "hacLags": 1,
+      "mean": 13.248251628111392
+    },
+    {
+      "available": true,
+      "outcome": "pointsEarned",
+      "nTrials": 133,
+      "nRecordings": 1,
+      "nIntercepts": 3,
+      "degreesOfFreedom": 129,
+      "changePer10Trials": 0.04729112459764247,
+      "standardError": 0.054584467380276495,
+      "ciLow": -0.06070558096858522,
+      "ciHigh": 0.15528783016387016,
+      "pValue": 0.38788803026058344,
+      "hacLags": 5,
+      "mean": 13.248251628111392
+    },
+    {
+      "available": true,
+      "outcome": "pointsEarned",
+      "nTrials": 133,
+      "nRecordings": 1,
+      "nIntercepts": 3,
+      "degreesOfFreedom": 129,
+      "changePer10Trials": 0.04729112459764247,
+      "standardError": 0.04870464620547776,
+      "ciLow": -0.04907221076872757,
+      "ciHigh": 0.1436544599640125,
+      "pValue": 0.33337647333982023,
+      "hacLags": 8,
+      "mean": 13.248251628111392
+    }
+  ],
+  "bootstrapResamples": 1000,
+  "bootstrapSeed": 20261124,
+  "interpretation": "Negative tracking-error slopes indicate improved accuracy; positive points slopes indicate greater reward collection. Interpret estimates with their uncertainty intervals.",
+  "sourceFiles": [
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/qc/1245cbd4ea137ab68edd/trials.csv",
+      "sha256": "39305d1bf156a4e904dc70e0be831137a82e03554f66eb0f2db0895d2c32ba28"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t012/_scientific_cache/qc/1245cbd4ea137ab68edd/session_qc.json",
+      "sha256": "49e273b4d5c33c9ed039a244ed91cd4b68e14644ce7e1591d2b42e33bb3bbb54"
+    }
+  ]
+}

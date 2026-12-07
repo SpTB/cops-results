@@ -1,0 +1,2 @@
+cd('/Users/grangerej/Desktop/Projects/CoPs/cops-analysis'); setup_cops_analysis; addpath('/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human');
+export_human_sm3_inputs('/Users/grangerej/Desktop/Projects/CoPs/data/human/t010/T010_2026.12.02/experimental/t010_13.41.t161_540-by-30Hz_steps_gs3_noiseMixNull-1-1-1-1-1.mat','/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t010/_scientific_cache/session_input/f1e7a229f0ad318e9426');

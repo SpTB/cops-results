@@ -1,0 +1,77 @@
+["/Applications/MATLAB_R2025a.app/bin/matlab", "-batch", "run('/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/behavior/27da26915f8e49528e6c/pipeline_export.m');"]
+CoPs analysis: /Users/grangerej/Desktop/Projects/CoPs/cops-analysis
+WARNING: package sun.awt.X11 not in java.desktop
+WARNING: package sun.awt.X11 not in java.desktop
+[Warning: Variable 'pooledTrialMapping' not found.] 
+[> In export_human_behavior (line 21)
+In pipeline_export (line 2)
+In run (line 112)] 
+[Warning: Variable 'poolingManifest' not found.] 
+[> In export_human_behavior (line 21)
+In pipeline_export (line 2)
+In run (line 112)] 
+Behavior: trial 2, tracking samples 9041, target-entry events 0/16.
+Behavior: trial 4, tracking samples 8799, target-entry events 3/15.
+Behavior: trial 5, tracking samples 9007, target-entry events 1/17.
+Behavior: trial 6, tracking samples 9008, target-entry events 1/19.
+Behavior: trial 7, tracking samples 9040, target-entry events 2/15.
+Behavior: trial 8, tracking samples 8975, target-entry events 1/18.
+Behavior: trial 9, tracking samples 9040, target-entry events 0/17.
+Behavior: trial 11, tracking samples 8934, target-entry events 3/28.
+Behavior: trial 12, tracking samples 8915, target-entry events 3/23.
+Behavior: trial 13, tracking samples 8990, target-entry events 0/19.
+Behavior: trial 14, tracking samples 9040, target-entry events 1/23.
+Behavior: trial 15, tracking samples 8999, target-entry events 1/17.
+Behavior: trial 16, tracking samples 8390, target-entry events 2/20.
+Behavior: trial 17, tracking samples 8900, target-entry events 0/15.
+Behavior: trial 19, tracking samples 9041, target-entry events 0/16.
+Behavior: trial 20, tracking samples 9040, target-entry events 0/10.
+Behavior: trial 21, tracking samples 9041, target-entry events 0/16.
+Behavior: trial 22, tracking samples 9040, target-entry events 0/17.
+Behavior: trial 23, tracking samples 9045, target-entry events 0/13.
+Behavior: trial 24, tracking samples 8849, target-entry events 3/23.
+Behavior: trial 25, tracking samples 8808, target-entry events 0/14.
+Behavior: trial 26, tracking samples 8889, target-entry events 2/17.
+Behavior: trial 27, tracking samples 9040, target-entry events 0/28.
+Behavior: trial 28, tracking samples 8857, target-entry events 5/22.
+Behavior: trial 29, tracking samples 9033, target-entry events 0/16.
+Behavior: trial 30, tracking samples 9040, target-entry events 1/14.
+Behavior: trial 31, tracking samples 8957, target-entry events 3/20.
+Behavior: trial 32, tracking samples 8874, target-entry events 1/10.
+Behavior: trial 33, tracking samples 9032, target-entry events 1/11.
+Behavior: trial 34, tracking samples 9000, target-entry events 0/10.
+Behavior: trial 35, tracking samples 8817, target-entry events 2/16.
+Behavior: trial 36, tracking samples 9040, target-entry events 0/11.
+Behavior: trial 38, tracking samples 8191, target-entry events 1/19.
+Behavior: trial 39, tracking samples 8757, target-entry events 2/16.
+Behavior: trial 40, tracking samples 9040, target-entry events 0/9.
+Behavior: trial 41, tracking samples 9041, target-entry events 1/15.
+Behavior: trial 42, tracking samples 9041, target-entry events 0/12.
+Behavior: trial 43, tracking samples 9041, target-entry events 0/14.
+Behavior: trial 44, tracking samples 8873, target-entry events 1/16.
+Behavior: trial 45, tracking samples 8791, target-entry events 1/14.
+Behavior: trial 46, tracking samples 9041, target-entry events 1/22.
+Behavior: trial 47, tracking samples 9041, target-entry events 0/9.
+Behavior: trial 48, tracking samples 9007, target-entry events 1/17.
+Behavior: trial 49, tracking samples 9041, target-entry events 0/12.
+Behavior: trial 50, tracking samples 9040, target-entry events 0/17.
+Behavior: trial 51, tracking samples 9041, target-entry events 0/19.
+Behavior: trial 52, tracking samples 8858, target-entry events 3/17.
+Behavior: trial 54, tracking samples 9044, target-entry events 0/21.
+Behavior: trial 55, tracking samples 9041, target-entry events 0/10.
+Behavior: trial 56, tracking samples 9040, target-entry events 2/14.
+Behavior: trial 57, tracking samples 9041, target-entry events 0/17.
+Behavior: trial 58, tracking samples 8699, target-entry events 2/18.
+Behavior: trial 59, tracking samples 8574, target-entry events 3/21.
+Behavior: trial 60, tracking samples 8999, target-entry events 0/7.
+Behavior: trial 61, tracking samples 9041, target-entry events 0/21.
+Behavior: trial 62, tracking samples 9041, target-entry events 0/17.
+Behavior: trial 63, tracking samples 9041, target-entry events 1/13.
+Behavior: trial 65, tracking samples 9040, target-entry events 0/16.
+Behavior: trial 66, tracking samples 8483, target-entry events 2/21.
+Behavior: trial 67, tracking samples 9044, target-entry events 0/14.
+Behavior: trial 68, tracking samples 9040, target-entry events 0/12.
+Behavior: trial 69, tracking samples 9038, target-entry events 0/9.
+Behavior: trial 70, tracking samples 8966, target-entry events 2/16.
+Behavior: trial 71, tracking samples 9041, target-entry events 0/13.
+Behavior: trial 72, tracking samples 9041, target-entry events 1/11.

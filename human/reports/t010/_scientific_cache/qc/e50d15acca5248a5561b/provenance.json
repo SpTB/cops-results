@@ -1,0 +1,87 @@
+{
+  "schema": "cops-human-session-provenance-v1",
+  "matlabVersion": "25.1.0.2943329 (R2025a)",
+  "analysisRoot": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis",
+  "files": [
+    {
+      "role": "raw_input",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t010/T010_2026.12.02/experimental/t010_13.41.t161_540-by-30Hz_steps_gs3_noiseMixNull-1-1-1-1-1.mat",
+      "bytes": 7.9587441E+7,
+      "sha256": "dfb534aaf912d57cd9c0c3e298b4446eb0dda354a326c34752d131c23e7fa56d"
+    },
+    {
+      "role": "analysis_code",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/export_human_session_qc.m",
+      "bytes": 32142,
+      "sha256": "05a81dc13169ed5695d36b6bc58ea23a993f5f5cf5e8cdf2d6c640b786382804"
+    },
+    {
+      "role": "analysis_code",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/select_human_sm3_trials.m",
+      "bytes": 1694,
+      "sha256": "dbc213721a5e665beed886f76c3d367b38954b0631ca8fba0dbcbde0258d2e18"
+    },
+    {
+      "role": "analysis_code",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/align_human_ccg_axes.m",
+      "bytes": 925,
+      "sha256": "ed9dfa047dd13f52200294acccca87a3b6d976cbf635a53dc118d2a7e87ac18c"
+    },
+    {
+      "role": "analysis_code",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/ccg.m",
+      "bytes": 140458,
+      "sha256": "05935271552e78ab6b08631e1ebf55a450243d15babeb4820664dee9202b7e68"
+    },
+    {
+      "role": "analysis_code",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/plotCCG2.m",
+      "bytes": 30702,
+      "sha256": "df537333bd1d4de5b4172f0a877bd3b85bb7d8f3826e1f245104e63a2f2d119e"
+    },
+    {
+      "role": "analysis_code",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/reconstructEyePx.m",
+      "bytes": 40052,
+      "sha256": "3e2e3a96061569af4bab4687ad0fd2e1e04a9e11e989af9728befe13a55cb256"
+    },
+    {
+      "role": "analysis_code",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/mapTargetsByStep.m",
+      "bytes": 1297,
+      "sha256": "4f2865d9fe5a80fbf9c09c6c974a27512515ee168f5fc5bc5fbfc58a021b07af"
+    },
+    {
+      "role": "analysis_code",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/computeStepIndices.m",
+      "bytes": 24682,
+      "sha256": "bb704b158da98aa95ac90b003a2d69cc00acd506ee1785cd94967a9779c89c0c"
+    },
+    {
+      "role": "analysis_code",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/preprocessGazeForCcgCoPs.m",
+      "bytes": 2912,
+      "sha256": "00864b5eb3f7d7d4105d8845c274b1976210c08e0a59c7f9f24f730054e4c65a"
+    },
+    {
+      "role": "analysis_code",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/px2deg.m",
+      "bytes": 1491,
+      "sha256": "80423c45715938474bd6c15c6c201ac4a4e28a5f9f71b1f68598214515b03f5a"
+    },
+    {
+      "role": "analysis_code",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/inferFs.m",
+      "bytes": 194,
+      "sha256": "5930451352f4df0db1d40f7104dc5bef1e7b4135da6411aeb4f634aefad51764"
+    },
+    {
+      "role": "analysis_code",
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/refGroupTrialGroupsCoPs.m",
+      "bytes": 6448,
+      "sha256": "f5dfc372a99a8fd7958b324eee3eca5779acf752396c1a73e9a312746854359e"
+    }
+  ],
+  "rawDataPolicy": "Read-only originals; no raw recording copied or modified.",
+  "privacyPolicy": "No participant feedback, header comments or free-text responses exported."
+}

@@ -1,0 +1,49 @@
+{
+  "mirror_pdf": null,
+  "mirror_version_dir": null,
+  "notebook_source_sha256": "2c397c9b8fa15da273f4fca0d1acc516eb37300411e0fb8f48f8b9caef9155cc",
+  "participant": "t011",
+  "pipeline_source_sha256": "42b601742db6b4262ce384475856c53fc5af9e4d84511b05a399a36128ff7dcd",
+  "plan_sha256": "be6200ece477829456399b0500c18a40993c1a7806509d05ebcb143f49f5d1a0",
+  "python": "3.11.18 (main, Oct 26 2026, 18:15:19) [Clang 20.1.8 ]",
+  "report_sha256": "d0ca074656a8a60560fc691ed8ec3eba8832fe5d1b22fedb262acc6408ebbe52",
+  "schema": "cops-human-report-pipeline-run-v1",
+  "scientific_reuse": [
+    {
+      "action": "compute",
+      "directory": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/qc/46f1d237fb36078319cc",
+      "stage": "qc"
+    },
+    {
+      "action": "compute",
+      "directory": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/timing/683616930d63a0908d12",
+      "stage": "timing"
+    },
+    {
+      "action": "compute",
+      "directory": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/session_input/c24aa741c648bd6d125e",
+      "stage": "session_input"
+    },
+    {
+      "action": "compute",
+      "directory": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/fit/4107e06f3b37c86ef056",
+      "stage": "fit"
+    },
+    {
+      "action": "compute",
+      "directory": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/ccg/dbd665756757ba69c7ac",
+      "stage": "ccg"
+    },
+    {
+      "action": "compute",
+      "directory": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/figures/b330d4a9f694f90f7152",
+      "stage": "figures"
+    },
+    {
+      "action": "compute",
+      "directory": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/behavior/75531e84cddf4fcd88bb",
+      "stage": "behavior"
+    }
+  ],
+  "stable_pdf": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011_report.pdf"
+}

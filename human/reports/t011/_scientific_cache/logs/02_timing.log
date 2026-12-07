@@ -1,0 +1,87 @@
+["/opt/anaconda3/envs/cops-report/bin/python", "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/build_human_timing_report.py", "/Users/grangerej/Desktop/Projects/CoPs/data/human/t011/T011_2026.12.02/experimental/t011_15.14.t161_540-by-30Hz_steps_gs3_noiseMixNull-1-1-1-1-1.mat", "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/timing/683616930d63a0908d12"]
+findfont: Failed to find font weight semibold, now using 700.
+{
+  "output": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/timing/683616930d63a0908d12",
+  "mainFlipTiming": {
+    "intervals": 342451,
+    "lateIntervals": 311,
+    "lateIntervalPercent": 0.09081591234950402,
+    "missedRefreshSlots": 363,
+    "expectedRefreshSlots": 342814,
+    "nonpositiveIntervals": 0,
+    "intervalMsQuantiles": {
+      "n": 342451,
+      "min": 7.68280029296875,
+      "p01": 8.327484130859375,
+      "p05": 8.328676223754883,
+      "p25": 8.331537246704102,
+      "median": 8.333444595336914,
+      "p75": 8.335351943969727,
+      "p95": 8.337974548339844,
+      "p99": 8.339166641235352,
+      "max": 58.33554267883301
+    },
+    "lateOnlyIntervalMsQuantiles": {
+      "n": 311,
+      "min": 16.661405563354492,
+      "p01": 16.66262149810791,
+      "p05": 16.663551330566406,
+      "p25": 16.666412353515625,
+      "median": 16.66855812072754,
+      "p75": 16.67046546936035,
+      "p95": 24.996280670166016,
+      "p99": 49.999070167541504,
+      "max": 58.33554267883301
+    }
+  },
+  "mainTargetTiming": {
+    "nInteriorOnsetIntervals": 85542,
+    "nominalTargetHz": [
+      30.0
+    ],
+    "uniqueGoSteps": [
+      540
+    ],
+    "skippedStepJumps": 0,
+    "nonmonotonicSteps": 0,
+    "intervalMsQuantiles": {
+      "n": 85542,
+      "min": 8.32986831665039,
+      "p01": 33.327341079711914,
+      "p05": 33.32877159118652,
+      "p25": 33.33163261413574,
+      "median": 33.333539962768555,
+      "p75": 33.33544731140137,
+      "p95": 33.338308334350586,
+      "p99": 33.339738845825195,
+      "max": 83.33373069763184
+    },
+    "interiorEffectiveTargetHzQuantiles": {
+      "n": 159,
+      "min": 29.985872803512947,
+      "p01": 29.985885905080565,
+      "p05": 29.999784361251525,
+      "p25": 29.999807254441354,
+      "median": 29.999814034661078,
+      "p75": 29.999820416047147,
+      "p95": 29.999827196272822,
+      "p99": 29.999829692991998,
+      "max": 29.99983517301283
+    },
+    "finalScheduleDriftMsQuantiles": {
+      "n": 159,
+      "min": 0.09853045145646888,
+      "p01": 0.10180632273332435,
+      "p05": 0.10329882303850013,
+      "p25": 0.1073519388832267,
+      "median": 0.1111666361488517,
+      "p75": 0.11521975199357826,
+      "p95": 0.12890497843400794,
+      "p99": 8.441063563028735,
+      "max": 8.448902765909594
+    },
+    "maximumPositiveScheduleDriftMs": 50.09768803914483,
+    "nShorterThanNominalHalfRefresh": 459,
+    "nLongerThanNominalHalfRefresh": 446
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "schema": "human-final-all-trials-parameter-audit-v1",
+  "nTrials": 65,
+  "trialIds": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72
+  ],
+  "selectedStart": 2,
+  "trainingNll": 2.365768353662244,
+  "inSampleNll": 2.365768353662244,
+  "convergence": {
+    "completed_cycles": 37,
+    "converged": true,
+    "last_cycle_improvement": 2.247712093783605e-06,
+    "optimizer_success": true,
+    "reached_cycle_budget": false,
+    "stopping_threshold": 2.3657706013743376e-06
+  },
+  "allStartsConverged": true,
+  "allInnerOptimizersSuccessful": true,
+  "sharedParameters": {
+    "beta_velocity": 0.5303830697225355,
+    "sigma_motor": 0.3676365371323071,
+    "sensorimotor_latency_ms": 200.0
+  },
+  "scalarParameterBoundHits": [
+    {
+      "condition": 1,
+      "parameter": "p_switch",
+      "bound": "lower",
+      "value": 0.0001
+    },
+    {
+      "condition": 1,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "condition": 2,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "condition": 3,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "condition": 4,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "condition": 5,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    },
+    {
+      "condition": 6,
+      "parameter": "sensorimotor_latency_ms",
+      "bound": "upper",
+      "value": 200.0
+    }
+  ],
+  "hazardTheta": [
+    1.7987887562649922,
+    0.1983155280275017,
+    0.5411025548808204,
+    -3.535648288065505,
+    0.0,
+    0.1170608822235957
+  ],
+  "hazardThetaBoundHits": [
+    {
+      "parameter": "loss background slope",
+      "bound": "lower",
+      "value": 0.0
+    }
+  ],
+  "switchReferenceStepSec": 0.03300011157989502,
+  "provenance": [
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/fit/12a73bb43fde704c902e/all_trials/sm3_model.joblib",
+      "sha256": "a23162e71be2016bd8b2a507ae62fb013e57ed59eb84dcdfa434c9f35fb58c67"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/fit/12a73bb43fde704c902e/all_trials/parameters_by_condition.csv",
+      "sha256": "8ddefd137ccc20c6bf1e7ac263296ff7e0f7f567392a25bce7cf71423a530c4d"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/fit/12a73bb43fde704c902e/all_trials/fit_config.json",
+      "sha256": "e100ee914fb74215609e6f00bdbcdd334fc719aa5d6be17509a0aa168e03cfa9"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/fit/12a73bb43fde704c902e/all_trials/fit_diagnostics.json",
+      "sha256": "b36f33b198dea1df5a7e46e6bf185ca6782b089494dd87ba5adfa2d6d8641172"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/fit/12a73bb43fde704c902e/all_trials/optimization_history.json",
+      "sha256": "b363bed39bfa99546eccb864cff9d294861e203785d5238ac2910d0b2ec403f8"
+    }
+  ]
+}

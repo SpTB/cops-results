@@ -1,0 +1,2285 @@
+{
+  "participant": "t011",
+  "nSessions": 1,
+  "nRecordings": 1,
+  "nContributingRecordings": 1,
+  "selectionSummary": {
+    "aborted_or_unscored_main": 1,
+    "completed_main_attempts": 159,
+    "main_attempts": 160,
+    "one_target_main": 14,
+    "sm3_eligible_trials": 145,
+    "unobserved_two_target_main": 0,
+    "unsupported_target_main": 14
+  },
+  "sessionDates": [
+    "2026-12-02"
+  ],
+  "recordingDates": [
+    "2026-12-02"
+  ],
+  "nSavedTrials": 161,
+  "nSavedTrialsScope": "All inventoried recordings, including zero-eligible recordings",
+  "phaseCounts": {
+    "main": 160,
+    "pre": 1
+  },
+  "nContributingSavedTrials": 161,
+  "contributingPhaseCounts": {
+    "main": 160,
+    "pre": 1
+  },
+  "foldPolicy": "condition_balanced",
+  "foldPolicyNote": "Condition-stratified whole trials; a recording/condition cell has fewer than two trials or only one recording is selected",
+  "nMainTrials": 145,
+  "nNativeMainSamples": 1404175,
+  "weightedFiniteNativeFraction": 0.9629882315238485,
+  "conditionCounts": [
+    {
+      "background": 1,
+      "visibility": 0.6,
+      "nTrialsRequested": 43,
+      "groupIndex": 1
+    },
+    {
+      "background": 1,
+      "visibility": 0.8,
+      "nTrialsRequested": 44,
+      "groupIndex": 2
+    },
+    {
+      "background": 1,
+      "visibility": 1.0,
+      "nTrialsRequested": 45,
+      "groupIndex": 3
+    },
+    {
+      "background": -1,
+      "visibility": 1.0,
+      "nTrialsRequested": 13,
+      "groupIndex": 4
+    }
+  ],
+  "nRecordingSpecificRewardBlocks": 1,
+  "rewardCentersPx": [
+    {
+      "rewardCenterDisplayXpx": 694.5,
+      "rewardCenterDisplayYpx": 807.5
+    }
+  ],
+  "rewardPeakByMainTrial": [
+    {
+      "recordingIndex": 1,
+      "firstMainTrial": 1,
+      "lastMainTrial": 160,
+      "displayPx": [
+        694.5,
+        807.5
+      ],
+      "stimulusRelative": [
+        0.25,
+        0.75
+      ]
+    }
+  ],
+  "storedQcRewardCentersPx": [
+    {
+      "rewardCenterXpx": 268,
+      "rewardCenterYpx": 801
+    }
+  ],
+  "rewardCenterSource": "Frozen model input trialMeta.rewardCenterPx from getGaussianCenterPx; absolute display pixels.",
+  "calibrationEpochs": [
+    {
+      "epochId": 1,
+      "calibrationSavedAtPTB": 1796242693.62743,
+      "calibrationFile": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t011/T011_2026.12.02/t011_15.18.EyeCal/t011_15.18.EyeCal.mat",
+      "sourceSha256": "48a1752f83fae8ccfb338150af1180b1dbbb17467e2d5d0232fd705e889515df",
+      "rawSourceSha256": "c947173aedfafb25dcfd782f3397b9c87820c74b0fd91ba382882c2ce1a13572",
+      "firstOriginalTrialIndex": 2,
+      "lastOriginalTrialIndex": 9,
+      "originalTrialIndices": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "nMainTrials": 6,
+      "validationPresentations": 0,
+      "medianRightRadialErrorDeg": null,
+      "medianLeftRadialErrorDeg": null,
+      "maxRightRadialErrorDeg": null,
+      "maxLeftRadialErrorDeg": null,
+      "sourceEpochId": 1,
+      "sessionIndex": 1,
+      "sessionId": "2026-12-02_1514",
+      "globalTrialIndices": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "epochId": 2,
+      "calibrationSavedAtPTB": 1796243141.1745622,
+      "calibrationFile": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t011/T011_2026.12.02/t011_15.25.EyeCal/t011_15.25.EyeCal.mat",
+      "sourceSha256": "1910c75af88e2f988291f88f72f5be7d8c324413e1aa9596665a745405964c1a",
+      "rawSourceSha256": "c947173aedfafb25dcfd782f3397b9c87820c74b0fd91ba382882c2ce1a13572",
+      "firstOriginalTrialIndex": 10,
+      "lastOriginalTrialIndex": 65,
+      "originalTrialIndices": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        58,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "nMainTrials": 51,
+      "validationPresentations": 0,
+      "medianRightRadialErrorDeg": null,
+      "medianLeftRadialErrorDeg": null,
+      "maxRightRadialErrorDeg": null,
+      "maxLeftRadialErrorDeg": null,
+      "sourceEpochId": 2,
+      "sessionIndex": 1,
+      "sessionId": "2026-12-02_1514",
+      "globalTrialIndices": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        58,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ]
+    },
+    {
+      "epochId": 3,
+      "calibrationSavedAtPTB": 1796244799.4560914,
+      "calibrationFile": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t011/T011_2026.12.02/t011_15.53.EyeCal/t011_15.53.EyeCal.mat",
+      "sourceSha256": "0b6b6cd53f7959fd976ab4c99e6314896cec1ff511e29b297c7482d34aca9f24",
+      "rawSourceSha256": "c947173aedfafb25dcfd782f3397b9c87820c74b0fd91ba382882c2ce1a13572",
+      "firstOriginalTrialIndex": 68,
+      "lastOriginalTrialIndex": 81,
+      "originalTrialIndices": [
+        68,
+        69,
+        70,
+        72,
+        73,
+        74,
+        75,
+        76,
+        78,
+        79,
+        80,
+        81
+      ],
+      "nMainTrials": 12,
+      "validationPresentations": 0,
+      "medianRightRadialErrorDeg": null,
+      "medianLeftRadialErrorDeg": null,
+      "maxRightRadialErrorDeg": null,
+      "maxLeftRadialErrorDeg": null,
+      "sourceEpochId": 3,
+      "sessionIndex": 1,
+      "sessionId": "2026-12-02_1514",
+      "globalTrialIndices": [
+        68,
+        69,
+        70,
+        72,
+        73,
+        74,
+        75,
+        76,
+        78,
+        79,
+        80,
+        81
+      ]
+    },
+    {
+      "epochId": 4,
+      "calibrationSavedAtPTB": 1796245239.649349,
+      "calibrationFile": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t011/T011_2026.12.02/t011_16.00.EyeCal/t011_16.00.EyeCal.mat",
+      "sourceSha256": "2f91c885d3097cf93de4e36fd98eb2697af1e696f2c2ead830e1247c301f7d09",
+      "rawSourceSha256": "c947173aedfafb25dcfd782f3397b9c87820c74b0fd91ba382882c2ce1a13572",
+      "firstOriginalTrialIndex": 82,
+      "lastOriginalTrialIndex": 141,
+      "originalTrialIndices": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141
+      ],
+      "nMainTrials": 58,
+      "validationPresentations": 0,
+      "medianRightRadialErrorDeg": null,
+      "medianLeftRadialErrorDeg": null,
+      "maxRightRadialErrorDeg": null,
+      "maxLeftRadialErrorDeg": null,
+      "sourceEpochId": 4,
+      "sessionIndex": 1,
+      "sessionId": "2026-12-02_1514",
+      "globalTrialIndices": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141
+      ]
+    },
+    {
+      "epochId": 5,
+      "calibrationSavedAtPTB": 1796246829.5609646,
+      "calibrationFile": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t011/T011_2026.12.02/t011_16.27.EyeCal/t011_16.27.EyeCal.mat",
+      "sourceSha256": "daa4448a94f117dba9980b04f42db9cedbe7d3a467021c8e7e75edf121c13eff",
+      "rawSourceSha256": "c947173aedfafb25dcfd782f3397b9c87820c74b0fd91ba382882c2ce1a13572",
+      "firstOriginalTrialIndex": 143,
+      "lastOriginalTrialIndex": 160,
+      "originalTrialIndices": [
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160
+      ],
+      "nMainTrials": 18,
+      "validationPresentations": 0,
+      "medianRightRadialErrorDeg": null,
+      "medianLeftRadialErrorDeg": null,
+      "maxRightRadialErrorDeg": null,
+      "maxLeftRadialErrorDeg": null,
+      "sourceEpochId": 5,
+      "sessionIndex": 1,
+      "sessionId": "2026-12-02_1514",
+      "globalTrialIndices": [
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160
+      ]
+    }
+  ],
+  "timing": {
+    "sources": [
+      {
+        "sessionId": "2026-12-02_1514",
+        "nActiveIntervals": 312293,
+        "nLateIntervals": 296,
+        "missedRefreshSlots": 336,
+        "summaryPath": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/timing/683616930d63a0908d12/timing_summary.json",
+        "maximumPositiveScheduleDriftMs": 41.77651405334614,
+        "maximumFinalScheduleDriftMs": 8.448902765909594
+      }
+    ],
+    "nSourcesSupplied": 1,
+    "nSourcesExpected": 1,
+    "allSourcesSupplied": true,
+    "nActiveIntervals": 312293,
+    "nLateIntervals": 296,
+    "medianActiveIntervalMs": 8.3334445953369,
+    "nInteriorTargetIntervals": 78010,
+    "medianInteriorTargetIntervalMs": 33.333539962768555,
+    "medianFinalScheduleDriftMs": 0.1109282175697501,
+    "maximumPositiveScheduleDriftMs": 41.77651405334614
+  },
+  "fit": {
+    "schema": "human-standard-fit-audit-v1",
+    "config": {
+      "background_noise_gt": null,
+      "base_defaults": {
+        "beta_velocity_bounds": [
+          0.0,
+          3.0
+        ],
+        "initial_sensory_sd": 0.001,
+        "p_switch_bounds": [
+          0.0001,
+          0.5
+        ],
+        "sensorimotor_latency_bounds_ms": [
+          60.0,
+          200.0
+        ],
+        "sensory_sd_bounds": [
+          0.001,
+          30.0
+        ],
+        "sigma_bounds": [
+          0.001,
+          15.0
+        ]
+      },
+      "block_cycles": 128,
+      "block_tol": 1e-06,
+      "engine": "Existing tid.py CPU/Numba + SciPy L-BFGS-B; no JAX/GPU",
+      "folds_sha256": "0b893766685f2e3b84718b923fada4d5a3a1e04da5d4023982b2b4ef4a3aca6a",
+      "heldout_cell_policy": "Zero test trials in a condition/fold are allowed; every training condition and overall test fold remains nonempty",
+      "input_export_sha256": "607d48b064817e79678922fddf57e122b3207e563a71769e4e07dca2320280e0",
+      "maxiter": 160,
+      "n_folds": 5,
+      "n_trials": 145,
+      "numba_available": true,
+      "platform": "macOS-15.8.3-arm64-arm-64bit",
+      "python": "3.11.18 (main, Oct 26 2026, 18:15:19) [Clang 20.1.8 ]",
+      "raw_source_sha256": "c947173aedfafb25dcfd782f3397b9c87820c74b0fd91ba382882c2ce1a13572",
+      "schema": "human-direct-sm3-cv-v1",
+      "scientific_note": "All-2T joint sensory/motor/latency pilot fit without one-target calibration. Condition speed/process-Q scaling uses only known target motion across the export.",
+      "seed": 20261124,
+      "sm3_defaults": {
+        "difficulty_slope_bounds": [
+          0.0,
+          3.0
+        ],
+        "exclusion_radius": 4.0,
+        "hazard_rate_bounds": [
+          0.001,
+          20.0
+        ],
+        "initial_acquisition_rate": 2.0,
+        "initial_loss_rate": 0.1,
+        "initial_tracking_probability": 0.99,
+        "integration_step": 0.2,
+        "near_target_floor": 0.01,
+        "transition_width": 0.5
+      },
+      "source_hashes": {
+        "human/fit_human_sm3.py": "6eaa56ae33ce84db9a457e8efd357a97eb95f95b141bb3347d194e480994a446",
+        "human/sm3_full_fit.py": "d46aa2f4b57a29e65395d35014e097f7e14e506bae6d39738faf3eda8a25d3bc",
+        "lqg-main/notebooks/cops_eye.py": "52271416d3e2f7103073bcb63124a474d9d19f75f3a96d6d9d9b8ea4b92768c1",
+        "lqg-main/notebooks/sm.py": "e803b8cb3cdfb3d011740cb42c154d27958cdbfb937439b0ef376cfcfe84c23b",
+        "lqg-main/notebooks/tid.py": "3c5563cd4517a57359f807115f341887d4598e062437293b104d4dedd901a219"
+      },
+      "sparse_heldout_condition_cells": false,
+      "starts": [
+        {
+          "initial_sensorimotor_latency_ms": 130.0,
+          "start_beta_velocity": 0.15,
+          "start_sensory_sd": 1.0,
+          "start_sigma": 2.5
+        },
+        {
+          "initial_sensorimotor_latency_ms": 90.0,
+          "start_beta_velocity": 0.05,
+          "start_sensory_sd": 0.5,
+          "start_sigma": 1.0
+        },
+        {
+          "initial_sensorimotor_latency_ms": 180.0,
+          "start_beta_velocity": 0.4,
+          "start_sensory_sd": 2.0,
+          "start_sigma": 5.0
+        }
+      ],
+      "versions": {
+        "joblib": "1.5.3",
+        "numba": "0.66.0",
+        "numpy": "2.4.6",
+        "scipy": "1.17.1"
+      }
+    },
+    "cvMetrics": {
+      "n_observations": 76476,
+      "nll_per_observation": 3.6832662592310084,
+      "mean_p_nontracking": 0.14311443271848304
+    },
+    "nTrials": 145,
+    "trialIds": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      25,
+      26,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      55,
+      56,
+      58,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      68,
+      69,
+      70,
+      72,
+      73,
+      74,
+      75,
+      76,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "nSteps": 78300,
+    "nScoredSteps": 76476,
+    "nMaskedSteps": 1824,
+    "selectedFolds": [
+      {
+        "fold": 1,
+        "nTrainTrials": 116,
+        "nTestTrials": 29,
+        "nTestObservations": 15268,
+        "heldOutNll": 3.7266143729771626,
+        "selectedStart": 2,
+        "cycles": 4,
+        "latencyMs": 176.93555028722557,
+        "betaVelocity": 0.2346573617455834,
+        "sigmaMotorDeg": 0.48428596588397743,
+        "theta": [
+          1.292207737075927,
+          0.36656743625526933,
+          0.4592342931276247,
+          -0.8646623681260374,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "fold": 2,
+        "nTrainTrials": 116,
+        "nTestTrials": 29,
+        "nTestObservations": 15322,
+        "heldOutNll": 3.624499048108957,
+        "selectedStart": 3,
+        "cycles": 50,
+        "latencyMs": 174.8276933762399,
+        "betaVelocity": 0.5016101092741446,
+        "sigmaMotorDeg": 0.494662895102959,
+        "theta": [
+          1.220261359007619,
+          0.43198591822639887,
+          0.4868727398888174,
+          -0.8638032968996248,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "fold": 3,
+        "nTrainTrials": 116,
+        "nTestTrials": 29,
+        "nTestObservations": 15294,
+        "heldOutNll": 3.6909889951272654,
+        "selectedStart": 2,
+        "cycles": 13,
+        "latencyMs": 180.31499458073543,
+        "betaVelocity": 0.32430202173831574,
+        "sigmaMotorDeg": 0.49387315725515696,
+        "theta": [
+          1.2437714492589207,
+          0.355840277644751,
+          0.5770936886239348,
+          -0.8537837971388881,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "fold": 4,
+        "nTrainTrials": 116,
+        "nTestTrials": 29,
+        "nTestObservations": 15318,
+        "heldOutNll": 3.701250291583014,
+        "selectedStart": 3,
+        "cycles": 46,
+        "latencyMs": 185.0100831718576,
+        "betaVelocity": 0.519983286577259,
+        "sigmaMotorDeg": 0.4738082215670445,
+        "theta": [
+          1.2390513867493596,
+          0.4874778794245605,
+          0.42487148024266785,
+          -0.8791800070767175,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "fold": 5,
+        "nTrainTrials": 116,
+        "nTestTrials": 29,
+        "nTestObservations": 15274,
+        "heldOutNll": 3.6731183790274198,
+        "selectedStart": 1,
+        "cycles": 36,
+        "latencyMs": 182.24473581621814,
+        "betaVelocity": 0.478964571591587,
+        "sigmaMotorDeg": 0.4787774714779248,
+        "theta": [
+          1.2372831447815444,
+          0.3785332936406522,
+          0.5636208646519784,
+          -0.856751663740466,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "allStarts": [
+      {
+        "start": 1,
+        "sha256": "853594d10184af0bd6c8a04d9262df4433a8e1478d6a2e4a6a498f49236cb7b6",
+        "folds": [
+          {
+            "fold": 1,
+            "cycles": 41,
+            "trainObjective": 3.6666185326951717,
+            "lastImprovement": 3.5876147683744364e-06,
+            "stoppingThreshold": 3.66662212030994e-06,
+            "reachedCycleBudget": false,
+            "optimizerSuccess": true
+          },
+          {
+            "fold": 2,
+            "cycles": 37,
+            "trainObjective": 3.6899133789636207,
+            "lastImprovement": 3.6782019590120285e-06,
+            "stoppingThreshold": 3.6899170571655797e-06,
+            "reachedCycleBudget": false,
+            "optimizerSuccess": true
+          },
+          {
+            "fold": 3,
+            "cycles": 36,
+            "trainObjective": 3.673073987611903,
+            "lastImprovement": 3.577034447754812e-06,
+            "stoppingThreshold": 3.6730775646463505e-06,
+            "reachedCycleBudget": false,
+            "optimizerSuccess": true
+          },
+          {
+            "fold": 4,
+            "cycles": 33,
+            "trainObjective": 3.670966387797701,
+            "lastImprovement": 3.6076121343597833e-06,
+            "stoppingThreshold": 3.6709699954098354e-06,
+            "reachedCycleBudget": false,
+            "optimizerSuccess": true
+          },
+          {
+            "fold": 5,
+            "cycles": 36,
+            "trainObjective": 3.6781306643024076,
+            "lastImprovement": 3.4029040398841914e-06,
+            "stoppingThreshold": 3.6781340672064473e-06,
+            "reachedCycleBudget": false,
+            "optimizerSuccess": true
+          }
+        ],
+        "heldOutNll": 3.6833063745348973,
+        "filteredMapAgreementWithSelected": 0.9997123280506303
+      },
+      {
+        "start": 2,
+        "sha256": "99e43918bffcff51d40507e752874479b709cd82bb43f3fceb670821551bd0db",
+        "folds": [
+          {
+            "fold": 1,
+            "cycles": 4,
+            "trainObjective": 3.6665982306451874,
+            "lastImprovement": 2.9230355429454846e-06,
+            "stoppingThreshold": 3.6666011536807303e-06,
+            "reachedCycleBudget": false,
+            "optimizerSuccess": true
+          },
+          {
+            "fold": 2,
+            "cycles": 9,
+            "trainObjective": 3.6899111230068193,
+            "lastImprovement": 3.528357724214004e-06,
+            "stoppingThreshold": 3.6899146513645434e-06,
+            "reachedCycleBudget": false,
+            "optimizerSuccess": true
+          },
+          {
+            "fold": 3,
+            "cycles": 13,
+            "trainObjective": 3.673073536352519,
+            "lastImprovement": 3.4715459622525202e-06,
+            "stoppingThreshold": 3.673077007898481e-06,
+            "reachedCycleBudget": false,
+            "optimizerSuccess": true
+          },
+          {
+            "fold": 4,
+            "cycles": 18,
+            "trainObjective": 3.6709647365235143,
+            "lastImprovement": 3.2344228828584676e-06,
+            "stoppingThreshold": 3.670967970946397e-06,
+            "reachedCycleBudget": false,
+            "optimizerSuccess": true
+          },
+          {
+            "fold": 5,
+            "cycles": 12,
+            "trainObjective": 3.6781307455105305,
+            "lastImprovement": 3.335921862301916e-06,
+            "stoppingThreshold": 3.678134081432393e-06,
+            "reachedCycleBudget": false,
+            "optimizerSuccess": true
+          }
+        ],
+        "heldOutNll": 3.683134158790508,
+        "filteredMapAgreementWithSelected": 0.999686176055233
+      },
+      {
+        "start": 3,
+        "sha256": "b0be4973762dbe720899c2295d9fc9ca02ca8d4aae951cb8d2d11406499156ff",
+        "folds": [
+          {
+            "fold": 1,
+            "cycles": 53,
+            "trainObjective": 3.6666186321484173,
+            "lastImprovement": 3.477052833655847e-06,
+            "stoppingThreshold": 3.6666221092012506e-06,
+            "reachedCycleBudget": false,
+            "optimizerSuccess": true
+          },
+          {
+            "fold": 2,
+            "cycles": 50,
+            "trainObjective": 3.6899109466048206,
+            "lastImprovement": 3.4743148478177943e-06,
+            "stoppingThreshold": 3.6899144209196684e-06,
+            "reachedCycleBudget": false,
+            "optimizerSuccess": true
+          },
+          {
+            "fold": 3,
+            "cycles": 49,
+            "trainObjective": 3.6730747040833407,
+            "lastImprovement": 3.5677893857055665e-06,
+            "stoppingThreshold": 3.673078271872726e-06,
+            "reachedCycleBudget": false,
+            "optimizerSuccess": true
+          },
+          {
+            "fold": 4,
+            "cycles": 46,
+            "trainObjective": 3.6709642444373554,
+            "lastImprovement": 3.3443478928418813e-06,
+            "stoppingThreshold": 3.670967588785248e-06,
+            "reachedCycleBudget": false,
+            "optimizerSuccess": true
+          },
+          {
+            "fold": 5,
+            "cycles": 48,
+            "trainObjective": 3.678131521108928,
+            "lastImprovement": 3.5021126407741576e-06,
+            "stoppingThreshold": 3.6781350232215687e-06,
+            "reachedCycleBudget": false,
+            "optimizerSuccess": true
+          }
+        ],
+        "heldOutNll": 3.6833063049370143,
+        "filteredMapAgreementWithSelected": 0.9997123280506303
+      }
+    ],
+    "conditionPerformance": [
+      {
+        "background": -1.0,
+        "visibility": 1.0,
+        "nObservations": 6783,
+        "heldOutNll": 2.539086995926543
+      },
+      {
+        "background": 1.0,
+        "visibility": 0.6,
+        "nObservations": 22690,
+        "heldOutNll": 4.4523035139155125
+      },
+      {
+        "background": 1.0,
+        "visibility": 0.8,
+        "nObservations": 23223,
+        "heldOutNll": 3.733319442255033
+      },
+      {
+        "background": 1.0,
+        "visibility": 1.0,
+        "nObservations": 23780,
+        "heldOutNll": 3.2269638019070324
+      }
+    ],
+    "parameterBoundHits": [
+      {
+        "fold": 1,
+        "condition": 1,
+        "parameter": "p_switch",
+        "bound": "lower",
+        "value": 0.0001
+      },
+      {
+        "fold": 2,
+        "condition": 1,
+        "parameter": "p_switch",
+        "bound": "lower",
+        "value": 0.0001
+      },
+      {
+        "fold": 3,
+        "condition": 1,
+        "parameter": "p_switch",
+        "bound": "lower",
+        "value": 0.0001
+      },
+      {
+        "fold": 4,
+        "condition": 1,
+        "parameter": "p_switch",
+        "bound": "lower",
+        "value": 0.0001
+      },
+      {
+        "fold": 5,
+        "condition": 1,
+        "parameter": "p_switch",
+        "bound": "lower",
+        "value": 0.0001
+      }
+    ],
+    "hazardThetaBoundHits": [
+      {
+        "fold": 1,
+        "parameter": "loss background slope",
+        "bound": "lower",
+        "value": 0.0
+      },
+      {
+        "fold": 1,
+        "parameter": "loss visibility slope",
+        "bound": "lower",
+        "value": 0.0
+      },
+      {
+        "fold": 2,
+        "parameter": "loss background slope",
+        "bound": "lower",
+        "value": 0.0
+      },
+      {
+        "fold": 2,
+        "parameter": "loss visibility slope",
+        "bound": "lower",
+        "value": 0.0
+      },
+      {
+        "fold": 3,
+        "parameter": "loss background slope",
+        "bound": "lower",
+        "value": 0.0
+      },
+      {
+        "fold": 3,
+        "parameter": "loss visibility slope",
+        "bound": "lower",
+        "value": 0.0
+      },
+      {
+        "fold": 4,
+        "parameter": "loss background slope",
+        "bound": "lower",
+        "value": 0.0
+      },
+      {
+        "fold": 4,
+        "parameter": "loss visibility slope",
+        "bound": "lower",
+        "value": 0.0
+      },
+      {
+        "fold": 5,
+        "parameter": "loss background slope",
+        "bound": "lower",
+        "value": 0.0
+      },
+      {
+        "fold": 5,
+        "parameter": "loss visibility slope",
+        "bound": "lower",
+        "value": 0.0
+      }
+    ],
+    "occupancy": [
+      {
+        "estimate": "filtered",
+        "nLeft": 36711,
+        "nRight": 28958,
+        "nNonTracking": 10807,
+        "nScored": 76476,
+        "nMissing": 1824
+      },
+      {
+        "estimate": "smoothed",
+        "nLeft": 36630,
+        "nRight": 28907,
+        "nNonTracking": 10939,
+        "nScored": 76476,
+        "nMissing": 1824
+      }
+    ],
+    "fitConfigSha256": "578f93841f307e714d3201c14abe9b0efba8afeb012ca83d8320037294c9a669",
+    "inputSha256": "607d48b064817e79678922fddf57e122b3207e563a71769e4e07dca2320280e0",
+    "sourceSha256": "c947173aedfafb25dcfd782f3397b9c87820c74b0fd91ba382882c2ce1a13572",
+    "inferenceCaveat": "Held-out parameters exclude the whole trial. States still use that trial's gaze; zero-phase preprocessing uses future samples. This is not independent gaze validation.",
+    "finalAllTrials": {
+      "schema": "human-final-all-trials-parameter-audit-v1",
+      "nTrials": 145,
+      "trialIds": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        58,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        68,
+        69,
+        70,
+        72,
+        73,
+        74,
+        75,
+        76,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160
+      ],
+      "selectedStart": 2,
+      "trainingNll": 3.676470992760208,
+      "inSampleNll": 3.676470992760208,
+      "convergence": {
+        "completed_cycles": 8,
+        "converged": true,
+        "last_cycle_improvement": 3.2679638213295448e-06,
+        "optimizer_success": true,
+        "reached_cycle_budget": false,
+        "stopping_threshold": 3.676474260724029e-06
+      },
+      "allStartsConverged": true,
+      "allInnerOptimizersSuccessful": true,
+      "sharedParameters": {
+        "beta_velocity": 0.3000105540027926,
+        "sigma_motor": 0.4821356091841667,
+        "sensorimotor_latency_ms": 179.00379270689427
+      },
+      "scalarParameterBoundHits": [
+        {
+          "condition": 1,
+          "parameter": "p_switch",
+          "bound": "lower",
+          "value": 0.0001
+        }
+      ],
+      "hazardTheta": [
+        1.2448602930932984,
+        0.39991939173957064,
+        0.5103443593452331,
+        -0.8731723715979596,
+        0.0,
+        0.0
+      ],
+      "hazardThetaBoundHits": [
+        {
+          "parameter": "loss background slope",
+          "bound": "lower",
+          "value": 0.0
+        },
+        {
+          "parameter": "loss visibility slope",
+          "bound": "lower",
+          "value": 0.0
+        }
+      ],
+      "switchReferenceStepSec": 0.03300011157989502,
+      "provenance": [
+        {
+          "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/fit/4107e06f3b37c86ef056/all_trials/sm3_model.joblib",
+          "sha256": "9609e04983f24e3d8d0b1b100c604b572dbd8bfed059ba7dabb1c04c0d9aa750"
+        },
+        {
+          "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/fit/4107e06f3b37c86ef056/all_trials/parameters_by_condition.csv",
+          "sha256": "124eebe4cf1561a8c34c7896145feefc0d8fc1521d6ddd7b17f18f9b746fafa7"
+        },
+        {
+          "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/fit/4107e06f3b37c86ef056/all_trials/fit_config.json",
+          "sha256": "8f2b1d13a16b46e401c152b75ee46af677763ae1e693a8e4b03a857a4fde100c"
+        },
+        {
+          "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/fit/4107e06f3b37c86ef056/all_trials/fit_diagnostics.json",
+          "sha256": "9014919b0876b4759fb9de387e4a730b2a4b3f05952c51c0daf58186992e2223"
+        },
+        {
+          "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/fit/4107e06f3b37c86ef056/all_trials/optimization_history.json",
+          "sha256": "124d87344c16cea058d51b47ff62b3215415dc677c19cb3ba8b00f3590506920"
+        }
+      ]
+    },
+    "foldSessionCounts": [
+      {
+        "fold": 1,
+        "sessionId": "2026-12-02_1514",
+        "heldOutTrials": 29
+      },
+      {
+        "fold": 2,
+        "sessionId": "2026-12-02_1514",
+        "heldOutTrials": 29
+      },
+      {
+        "fold": 3,
+        "sessionId": "2026-12-02_1514",
+        "heldOutTrials": 29
+      },
+      {
+        "fold": 4,
+        "sessionId": "2026-12-02_1514",
+        "heldOutTrials": 29
+      },
+      {
+        "fold": 5,
+        "sessionId": "2026-12-02_1514",
+        "heldOutTrials": 29
+      }
+    ]
+  },
+  "gazeHeatmap": {
+    "nCandidateTrials": 145,
+    "nContributingTrials": 145,
+    "nGazeSamples": 1257505,
+    "nTargetSamples": 2515010,
+    "binSizeDeg": 0.25,
+    "smoothSigmaDeg": 0.5,
+    "densityPseudocount": 1e-06,
+    "options": "gazeHeat: paired valid native GO samples in texture, both targets, log2 PDF ratio",
+    "recordings": [
+      {
+        "recording": "2026-12-02_1514",
+        "nCandidateTrials": 145,
+        "nContributingTrials": 145,
+        "nGazeSamples": 1257505,
+        "nTargetSamples": 2515010
+      }
+    ],
+    "minCenterTrials": 30,
+    "nHeatmaps": 1,
+    "nCandidateTrialsWithoutCenter": 0,
+    "rewardCenters": [
+      {
+        "relativeCenter": [
+          0.25,
+          0.75
+        ],
+        "mapPixels": [
+          268.0,
+          801.0
+        ],
+        "nCandidateTrials": 145,
+        "nContributingTrials": 145,
+        "nGazeSamplesInBins": 1257505,
+        "nTargetSamplesInBins": 2515010,
+        "included": true
+      }
+    ],
+    "nGazeSamplesInBins": 1257505,
+    "nTargetSamplesInBins": 2515010
+  },
+  "states": {
+    "schema": "cops-human-heldout-state-statistics-v1",
+    "estimate": "filtered",
+    "nTrials": 145,
+    "occupancy": [
+      {
+        "groupIndex": 0,
+        "label": "Overall",
+        "background": null,
+        "visibility": null,
+        "coherence": null,
+        "nTrials": 145,
+        "rawGoSec": 2622.2558722496033,
+        "scoredSec": 2561.51459813118,
+        "maskedSec": 60.74127411842346,
+        "nativeGapSec": 0.0,
+        "unmappedFrameSec": 0.0,
+        "expectedLeftSec": 1228.756376255544,
+        "expectedRightSec": 969.9717306813989,
+        "expectedNontrackingSec": 362.786491194237,
+        "mapLeftSec": 1228.9301691055298,
+        "mapRightSec": 970.6118903160095,
+        "mapNontrackingSec": 361.9725387096405,
+        "mapTieSec": 0.0,
+        "nScoredSteps": 76476.0,
+        "nMaskedSteps": 1824.0,
+        "nNativeGaps": 0.0,
+        "expectedTrackingSec": 2198.728106936943,
+        "mapTrackingSec": 2199.5420594215393,
+        "posteriorTrackingFraction": 0.858370320645872,
+        "posteriorNontrackingFraction": 0.14162967935412799,
+        "mapTrackingFraction": 0.8586880828343797,
+        "mapNontrackingFraction": 0.14131191716562033
+      },
+      {
+        "groupIndex": 1,
+        "label": "v=0.6",
+        "background": 1.0,
+        "visibility": 0.6,
+        "coherence": 1.0,
+        "nTrials": 43,
+        "rawGoSec": 777.6630098819733,
+        "scoredSec": 760.0212543010712,
+        "maskedSec": 17.6417555809021,
+        "nativeGapSec": 0.0,
+        "unmappedFrameSec": 0.0,
+        "expectedLeftSec": 337.7747448635207,
+        "expectedRightSec": 262.66976829978086,
+        "expectedNontrackingSec": 159.57674113776963,
+        "mapLeftSec": 337.5674171447754,
+        "mapRightSec": 262.88430166244507,
+        "mapNontrackingSec": 159.5695354938507,
+        "mapTieSec": 0.0,
+        "nScoredSteps": 22690.0,
+        "nMaskedSteps": 530.0,
+        "nNativeGaps": 0.0,
+        "expectedTrackingSec": 600.4445131633015,
+        "mapTrackingSec": 600.4517188072205,
+        "posteriorTrackingFraction": 0.7900364756449881,
+        "posteriorNontrackingFraction": 0.20996352435501187,
+        "mapTrackingFraction": 0.7900459564902647,
+        "mapNontrackingFraction": 0.20995404350973532
+      },
+      {
+        "groupIndex": 2,
+        "label": "v=0.8",
+        "background": 1.0,
+        "visibility": 0.8,
+        "coherence": 1.0,
+        "nTrials": 44,
+        "rawGoSec": 795.7138705253601,
+        "scoredSec": 777.8308446407318,
+        "maskedSec": 17.883025884628296,
+        "nativeGapSec": 0.0,
+        "unmappedFrameSec": 0.0,
+        "expectedLeftSec": 381.27137807185386,
+        "expectedRightSec": 283.32075853912363,
+        "expectedNontrackingSec": 113.23870802975436,
+        "mapLeftSec": 381.566143989563,
+        "mapRightSec": 283.4047865867615,
+        "mapNontrackingSec": 112.85991406440735,
+        "mapTieSec": 0.0,
+        "nScoredSteps": 23223.0,
+        "nMaskedSteps": 537.0,
+        "nNativeGaps": 0.0,
+        "expectedTrackingSec": 664.5921366109775,
+        "mapTrackingSec": 664.9709305763245,
+        "posteriorTrackingFraction": 0.8544173083261342,
+        "posteriorNontrackingFraction": 0.14558269167386592,
+        "mapTrackingFraction": 0.8549042959121329,
+        "mapNontrackingFraction": 0.1450957040878671
+      },
+      {
+        "groupIndex": 3,
+        "label": "v=1",
+        "background": 1.0,
+        "visibility": 1.0,
+        "coherence": 1.0,
+        "nTrials": 45,
+        "rawGoSec": 813.7885851860046,
+        "scoredSec": 796.4721591472626,
+        "maskedSec": 17.316426038742065,
+        "nativeGapSec": 0.0,
+        "unmappedFrameSec": 0.0,
+        "expectedLeftSec": 379.7490264316735,
+        "expectedRightSec": 335.584453451797,
+        "expectedNontrackingSec": 81.13867926379204,
+        "mapLeftSec": 379.8277645111084,
+        "mapRightSec": 335.8358359336853,
+        "mapNontrackingSec": 80.80855870246887,
+        "mapTieSec": 0.0,
+        "nScoredSteps": 23780.0,
+        "nMaskedSteps": 520.0,
+        "nNativeGaps": 0.0,
+        "expectedTrackingSec": 715.3334798834705,
+        "mapTrackingSec": 715.6636004447937,
+        "posteriorTrackingFraction": 0.8981274130778625,
+        "posteriorNontrackingFraction": 0.1018725869221375,
+        "mapTrackingFraction": 0.898541891547112,
+        "mapNontrackingFraction": 0.10145810845288804
+      },
+      {
+        "groupIndex": 4,
+        "label": "No bg",
+        "background": -1.0,
+        "visibility": 1.0,
+        "coherence": 1.0,
+        "nTrials": 13,
+        "rawGoSec": 235.09040665626526,
+        "scoredSec": 227.19034004211426,
+        "maskedSec": 7.900066614151001,
+        "nativeGapSec": 0.0,
+        "unmappedFrameSec": 0.0,
+        "expectedLeftSec": 129.9612268884959,
+        "expectedRightSec": 88.39675039069745,
+        "expectedNontrackingSec": 8.832362762920871,
+        "mapLeftSec": 129.968843460083,
+        "mapRightSec": 88.48696613311768,
+        "mapNontrackingSec": 8.734530448913574,
+        "mapTieSec": 0.0,
+        "nScoredSteps": 6783.0,
+        "nMaskedSteps": 237.0,
+        "nNativeGaps": 0.0,
+        "expectedTrackingSec": 218.35797727919334,
+        "mapTrackingSec": 218.45580959320068,
+        "posteriorTrackingFraction": 0.9611235109675716,
+        "posteriorNontrackingFraction": 0.03887648903242812,
+        "mapTrackingFraction": 0.9615541292499741,
+        "mapNontrackingFraction": 0.03844587075002597
+      }
+    ],
+    "transitions": [
+      {
+        "groupIndex": 0,
+        "label": "Overall",
+        "background": null,
+        "visibility": null,
+        "coherence": null,
+        "nTrials": 145,
+        "nEligiblePairs": 75513.0,
+        "pairElapsedSec": 2522.987002015114,
+        "expectedTrackingOriginSec": 2172.771487426819,
+        "expectedNontrackingOriginSec": 350.2155145882946,
+        "expectedTargetSwitches": 32.36777763488221,
+        "expectedTrackingLosses": 460.1974402989774,
+        "expectedTrackingAcquisitions": 693.6812454710773,
+        "mapTrackingOriginSec": 2172.0500061511993,
+        "mapNontrackingOriginSec": 350.9369958639145,
+        "mapTargetSwitches": 115.0,
+        "mapTrackingLosses": 737.0,
+        "mapTrackingAcquisitions": 1022.0,
+        "expectedTargetSwitchesPerTrackingSec": 0.014897000362065174,
+        "expectedTrackingLossesPerTrackingSec": 0.21180204313339107,
+        "expectedTrackingAcquisitionsPerNontrackingSec": 1.980726771304102,
+        "mapTargetSwitchesPerTrackingSec": 0.05294537403573695,
+        "mapTrackingLossesPerTrackingSec": 0.339310788385549,
+        "mapTrackingAcquisitionsPerNontrackingSec": 2.9122036492165924
+      },
+      {
+        "groupIndex": 1,
+        "label": "v=0.6",
+        "background": 1.0,
+        "visibility": 0.6,
+        "coherence": 1.0,
+        "nTrials": 43,
+        "nEligiblePairs": 22406.0,
+        "pairElapsedSec": 748.5940017700195,
+        "expectedTrackingOriginSec": 593.7684825884216,
+        "expectedNontrackingOriginSec": 154.82551918159788,
+        "expectedTargetSwitches": 10.23194659946069,
+        "expectedTrackingLosses": 84.42222913766136,
+        "expectedTrackingAcquisitions": 110.39987047542662,
+        "mapTrackingOriginSec": 592.8150007724762,
+        "mapNontrackingOriginSec": 155.77900099754333,
+        "mapTargetSwitches": 36.0,
+        "mapTrackingLosses": 189.0,
+        "mapTrackingAcquisitions": 243.0,
+        "expectedTargetSwitchesPerTrackingSec": 0.01723221575327887,
+        "expectedTrackingLossesPerTrackingSec": 0.14218038109675102,
+        "expectedTrackingAcquisitionsPerNontrackingSec": 0.7130599080758544,
+        "mapTargetSwitchesPerTrackingSec": 0.06072720824049607,
+        "mapTrackingLossesPerTrackingSec": 0.3188178432626044,
+        "mapTrackingAcquisitionsPerNontrackingSec": 1.5599021591095719
+      },
+      {
+        "groupIndex": 2,
+        "label": "v=0.8",
+        "background": 1.0,
+        "visibility": 0.8,
+        "coherence": 1.0,
+        "nTrials": 44,
+        "nEligiblePairs": 22931.0,
+        "pairElapsedSec": 766.1729997396469,
+        "expectedTrackingOriginSec": 656.4482944829447,
+        "expectedNontrackingOriginSec": 109.7247052567023,
+        "expectedTargetSwitches": 5.31251000115948,
+        "expectedTrackingLosses": 122.71569011128295,
+        "expectedTrackingAcquisitions": 204.65826825447434,
+        "mapTrackingOriginSec": 656.3190007209778,
+        "mapNontrackingOriginSec": 109.85399901866913,
+        "mapTargetSwitches": 25.0,
+        "mapTrackingLosses": 213.0,
+        "mapTrackingAcquisitions": 315.0,
+        "expectedTargetSwitchesPerTrackingSec": 0.008092807987785099,
+        "expectedTrackingLossesPerTrackingSec": 0.18693885130426102,
+        "expectedTrackingAcquisitionsPerNontrackingSec": 1.8651977034312721,
+        "mapTargetSwitchesPerTrackingSec": 0.03809123303231671,
+        "mapTrackingLossesPerTrackingSec": 0.3245373054353383,
+        "mapTrackingAcquisitionsPerNontrackingSec": 2.867442267135558
+      },
+      {
+        "groupIndex": 3,
+        "label": "v=1",
+        "background": 1.0,
+        "visibility": 1.0,
+        "coherence": 1.0,
+        "nTrials": 45,
+        "nEligiblePairs": 23490.0,
+        "pairElapsedSec": 784.8260003328323,
+        "expectedTrackingOriginSec": 706.8972580908631,
+        "expectedNontrackingOriginSec": 77.92874224196922,
+        "expectedTargetSwitches": 15.954739078530947,
+        "expectedTrackingLosses": 188.27147303831828,
+        "expectedTrackingAcquisitions": 285.9765746719641,
+        "mapTrackingOriginSec": 707.1590020656586,
+        "mapNontrackingOriginSec": 77.66699826717377,
+        "mapTargetSwitches": 53.0,
+        "mapTrackingLosses": 262.0,
+        "mapTrackingAcquisitions": 364.0,
+        "expectedTargetSwitchesPerTrackingSec": 0.022570096143278796,
+        "expectedTrackingLossesPerTrackingSec": 0.2663349884066437,
+        "expectedTrackingAcquisitionsPerNontrackingSec": 3.6697188539756627,
+        "mapTargetSwitchesPerTrackingSec": 0.07494778380135651,
+        "mapTrackingLossesPerTrackingSec": 0.3704965916218001,
+        "mapTrackingAcquisitionsPerNontrackingSec": 4.686675269048552
+      },
+      {
+        "groupIndex": 4,
+        "label": "No bg",
+        "background": -1.0,
+        "visibility": 1.0,
+        "coherence": 1.0,
+        "nTrials": 13,
+        "nEligiblePairs": 6686.0,
+        "pairElapsedSec": 223.39400017261505,
+        "expectedTrackingOriginSec": 215.65745226458992,
+        "expectedNontrackingOriginSec": 7.736547908025133,
+        "expectedTargetSwitches": 0.8685819557310941,
+        "expectedTrackingLosses": 64.78804801171486,
+        "expectedTrackingAcquisitions": 92.64653206921234,
+        "mapTrackingOriginSec": 215.7570025920868,
+        "mapNontrackingOriginSec": 7.636997580528259,
+        "mapTargetSwitches": 1.0,
+        "mapTrackingLosses": 73.0,
+        "mapTrackingAcquisitions": 100.0,
+        "expectedTargetSwitchesPerTrackingSec": 0.004027600004591688,
+        "expectedTrackingLossesPerTrackingSec": 0.3004210952665177,
+        "expectedTrackingAcquisitionsPerNontrackingSec": 11.975177194095826,
+        "mapTargetSwitchesPerTrackingSec": 0.004634843773254554,
+        "mapTrackingLossesPerTrackingSec": 0.3383435954475824,
+        "mapTrackingAcquisitionsPerNontrackingSec": 13.094151064675719
+      }
+    ],
+    "bouts": [
+      {
+        "representation": "three_state",
+        "state": "L",
+        "nBouts": 867,
+        "medianObservedSec": 1.2000060081481934,
+        "meanObservedSec": 1.417451175438904,
+        "nEdgeCensored": 426
+      },
+      {
+        "representation": "three_state",
+        "state": "N",
+        "nBouts": 1320,
+        "medianObservedSec": 0.06666851043701172,
+        "meanObservedSec": 0.27422162023457614,
+        "nEdgeCensored": 837
+      },
+      {
+        "representation": "three_state",
+        "state": "R",
+        "nBouts": 650,
+        "medianObservedSec": 1.224813461303711,
+        "meanObservedSec": 1.49324906202463,
+        "nEdgeCensored": 392
+      },
+      {
+        "representation": "tracking",
+        "state": "Nontracking",
+        "nBouts": 1320,
+        "medianObservedSec": 0.06666851043701172,
+        "meanObservedSec": 0.27422162023457614,
+        "nEdgeCensored": 837
+      },
+      {
+        "representation": "tracking",
+        "state": "Tracking",
+        "nBouts": 1402,
+        "medianObservedSec": 1.3000080585479736,
+        "meanObservedSec": 1.5688602420981022,
+        "nEdgeCensored": 812
+      }
+    ],
+    "replayTestRows": [
+      {
+        "fold": 1,
+        "conditionIndex": 1,
+        "test_rows": [
+          14,
+          118
+        ],
+        "trial_idx": [
+          18,
+          133
+        ]
+      },
+      {
+        "fold": 1,
+        "conditionIndex": 2,
+        "test_rows": [
+          33,
+          37,
+          44,
+          59,
+          82,
+          93,
+          108,
+          110,
+          125
+        ],
+        "trial_idx": [
+          39,
+          43,
+          50,
+          70,
+          96,
+          107,
+          123,
+          125,
+          140
+        ]
+      },
+      {
+        "fold": 1,
+        "conditionIndex": 3,
+        "test_rows": [
+          23,
+          43,
+          45,
+          76,
+          91,
+          109,
+          116,
+          127,
+          135
+        ],
+        "trial_idx": [
+          29,
+          49,
+          51,
+          89,
+          105,
+          124,
+          131,
+          143,
+          151
+        ]
+      },
+      {
+        "fold": 1,
+        "conditionIndex": 4,
+        "test_rows": [
+          7,
+          13,
+          38,
+          49,
+          53,
+          63,
+          72,
+          96,
+          136
+        ],
+        "trial_idx": [
+          11,
+          17,
+          44,
+          56,
+          62,
+          75,
+          85,
+          110,
+          152
+        ]
+      },
+      {
+        "fold": 2,
+        "conditionIndex": 1,
+        "test_rows": [
+          4,
+          73
+        ],
+        "trial_idx": [
+          8,
+          86
+        ]
+      },
+      {
+        "fold": 2,
+        "conditionIndex": 2,
+        "test_rows": [
+          12,
+          41,
+          50,
+          51,
+          56,
+          64,
+          80,
+          123,
+          139
+        ],
+        "trial_idx": [
+          16,
+          47,
+          58,
+          60,
+          65,
+          76,
+          94,
+          138,
+          155
+        ]
+      },
+      {
+        "fold": 2,
+        "conditionIndex": 3,
+        "test_rows": [
+          2,
+          8,
+          30,
+          40,
+          68,
+          97,
+          121,
+          130,
+          131
+        ],
+        "trial_idx": [
+          5,
+          12,
+          36,
+          46,
+          81,
+          111,
+          136,
+          146,
+          147
+        ]
+      },
+      {
+        "fold": 2,
+        "conditionIndex": 4,
+        "test_rows": [
+          18,
+          58,
+          66,
+          67,
+          86,
+          104,
+          113,
+          117,
+          126
+        ],
+        "trial_idx": [
+          22,
+          69,
+          79,
+          80,
+          100,
+          118,
+          128,
+          132,
+          141
+        ]
+      },
+      {
+        "fold": 3,
+        "conditionIndex": 1,
+        "test_rows": [
+          21,
+          95,
+          105
+        ],
+        "trial_idx": [
+          26,
+          109,
+          119
+        ]
+      },
+      {
+        "fold": 3,
+        "conditionIndex": 2,
+        "test_rows": [
+          17,
+          36,
+          48,
+          61,
+          77,
+          100,
+          114,
+          122,
+          140
+        ],
+        "trial_idx": [
+          21,
+          42,
+          55,
+          73,
+          90,
+          114,
+          129,
+          137,
+          156
+        ]
+      },
+      {
+        "fold": 3,
+        "conditionIndex": 3,
+        "test_rows": [
+          0,
+          28,
+          31,
+          35,
+          46,
+          129,
+          142,
+          144
+        ],
+        "trial_idx": [
+          2,
+          34,
+          37,
+          41,
+          52,
+          145,
+          158,
+          160
+        ]
+      },
+      {
+        "fold": 3,
+        "conditionIndex": 4,
+        "test_rows": [
+          16,
+          19,
+          32,
+          54,
+          78,
+          83,
+          99,
+          128,
+          138
+        ],
+        "trial_idx": [
+          20,
+          23,
+          38,
+          63,
+          92,
+          97,
+          113,
+          144,
+          154
+        ]
+      },
+      {
+        "fold": 4,
+        "conditionIndex": 1,
+        "test_rows": [
+          11,
+          29,
+          84
+        ],
+        "trial_idx": [
+          15,
+          35,
+          98
+        ]
+      },
+      {
+        "fold": 4,
+        "conditionIndex": 2,
+        "test_rows": [
+          24,
+          26,
+          62,
+          69,
+          89,
+          111,
+          119,
+          132,
+          137
+        ],
+        "trial_idx": [
+          30,
+          32,
+          74,
+          82,
+          103,
+          126,
+          134,
+          148,
+          153
+        ]
+      },
+      {
+        "fold": 4,
+        "conditionIndex": 3,
+        "test_rows": [
+          3,
+          5,
+          6,
+          10,
+          15,
+          55,
+          103,
+          115,
+          143
+        ],
+        "trial_idx": [
+          7,
+          9,
+          10,
+          14,
+          19,
+          64,
+          117,
+          130,
+          159
+        ]
+      },
+      {
+        "fold": 4,
+        "conditionIndex": 4,
+        "test_rows": [
+          34,
+          70,
+          79,
+          81,
+          87,
+          90,
+          92,
+          101
+        ],
+        "trial_idx": [
+          40,
+          83,
+          93,
+          95,
+          101,
+          104,
+          106,
+          115
+        ]
+      },
+      {
+        "fold": 5,
+        "conditionIndex": 1,
+        "test_rows": [
+          27,
+          71,
+          124
+        ],
+        "trial_idx": [
+          33,
+          84,
+          139
+        ]
+      },
+      {
+        "fold": 5,
+        "conditionIndex": 2,
+        "test_rows": [
+          1,
+          39,
+          42,
+          52,
+          57,
+          74,
+          106,
+          112,
+          134
+        ],
+        "trial_idx": [
+          4,
+          45,
+          48,
+          61,
+          68,
+          87,
+          121,
+          127,
+          150
+        ]
+      },
+      {
+        "fold": 5,
+        "conditionIndex": 3,
+        "test_rows": [
+          9,
+          47,
+          65,
+          75,
+          85,
+          88,
+          94,
+          98,
+          133
+        ],
+        "trial_idx": [
+          13,
+          53,
+          78,
+          88,
+          99,
+          102,
+          108,
+          112,
+          149
+        ]
+      },
+      {
+        "fold": 5,
+        "conditionIndex": 4,
+        "test_rows": [
+          20,
+          22,
+          25,
+          60,
+          102,
+          107,
+          120,
+          141
+        ],
+        "trial_idx": [
+          25,
+          28,
+          31,
+          72,
+          116,
+          122,
+          135,
+          157
+        ]
+      }
+    ],
+    "methods": {
+      "occupancy": "Posterior probabilities weighted by actual frame-step GO durations; native clock gap time and masked model observations remain separate.",
+      "transitions": "Authentic filtered pairwise joints at t: P(S[t-1],S[t]|observations through t), never products of marginals. Both adjacent saved steps must be scored; nonpositive times, step discontinuities and native tracker gaps break support. Valid delayed display steps are retained.",
+      "exposure": "Origin-state exposure is sum(pairwise origin probability times actual model-timestamp interval). Rates are expected events per corresponding origin-state second; row-normalized matrix uses expected origin-transition counts.",
+      "bouts": "Observed strict-MAP run fragments; missing/tied/gap/trial edges censor runs. Durations use displayed-step support. Not inferred from fitted p_switch and not saccade durations."
+    },
+    "provenance": [
+      {
+        "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/fit/4107e06f3b37c86ef056/sm3_model.joblib",
+        "sha256": "0b81422cacda36528103287aee4423f1636ccbe9d99c0c3314ffcd8ef2b4ee69"
+      },
+      {
+        "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/fit/4107e06f3b37c86ef056/fit_config.json",
+        "sha256": "578f93841f307e714d3201c14abe9b0efba8afeb012ca83d8320037294c9a669"
+      },
+      {
+        "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/fit/4107e06f3b37c86ef056/heldout_predictions.mat",
+        "sha256": "c09f1bc56b454784cb7ff31f430f413da4131e002ca49568e9d80efe0af59040"
+      },
+      {
+        "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t011/_scientific_cache/session_input/c24aa741c648bd6d125e/session_model_inputs.mat",
+        "sha256": "607d48b064817e79678922fddf57e122b3207e563a71769e4e07dca2320280e0"
+      },
+      {
+        "path": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t011/T011_2026.12.02/experimental/t011_15.14.t161_540-by-30Hz_steps_gs3_noiseMixNull-1-1-1-1-1.mat",
+        "sha256": "c947173aedfafb25dcfd782f3397b9c87820c74b0fd91ba382882c2ce1a13572"
+      },
+      {
+        "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/standard_report_states.py",
+        "sha256": "f16078b3be6fbe4a72c47f6d4a40028bd6c1191bc73ddc40800354a738b132eb"
+      },
+      {
+        "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/sm3_replay.py",
+        "sha256": "d9d202d1d0bfaf2c0c0cfb3d6ff1fd11f4a28fc1b95be183b6663f6ca36921bf"
+      },
+      {
+        "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/lqg-main/notebooks/tid.py",
+        "sha256": "3c5563cd4517a57359f807115f341887d4598e062437293b104d4dedd901a219"
+      }
+    ]
+  }
+}

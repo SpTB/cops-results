@@ -1,0 +1,9 @@
+variant,groupIndex,nTrialsRequested,nTrialsContributing
+sm3_filtered,1,29,29
+sm3_filtered,2,28,28
+sm3_filtered,3,24,24
+sm3_filtered,4,9,9
+sm3_smoothed,1,29,29
+sm3_smoothed,2,28,28
+sm3_smoothed,3,24,24
+sm3_smoothed,4,9,9

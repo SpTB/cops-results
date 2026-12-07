@@ -1,0 +1,289 @@
+{
+  "schema": "cops-standard-human-report-generation-v1",
+  "participant": "t005",
+  "analysis_date": "2026-12-07",
+  "python": "3.11.18 (main, Oct 26 2026, 18:15:19) [Clang 20.1.8 ]",
+  "sources": [
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/build_standard_human_report.py",
+      "sha256": "fc470f107287236c4d4fde37428c7ee43309c2bb3df25b5271c98e56d7689b7e"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/render_human_qc_pdf.py",
+      "sha256": "1a935883347bee2aa3a9a42d5d12da2e9c1efdb1dea86d8bb05a1ae94be66fe7"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/standard_report_data.py",
+      "sha256": "07f1aa22897f4a82ff73e3f3c6eba3a7e2aa64899c0681ca0753e8960367be37"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/standard_report_native_gaze.py",
+      "sha256": "d0dba7df7336bc5a75f7994e186404699f20e1614bf4c9b20d39ba2968c06933"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/standard_report_gaze_heatmap.py",
+      "sha256": "cecf4caebd5e4cf9679ae8ad5253b33b188e1eaf34d844795ce294f277a734a6"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/standard_report_behavior.py",
+      "sha256": "b3364c9ccc61e630b0ba08cd4874db46baaaabe6641525db452f755674f1f8ea"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/standard_report_directions.py",
+      "sha256": "22a8b54bf257d728734b84c49b91181587dc93734c3777dac8fcb37b64037c27"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/standard_report_selection_trends.py",
+      "sha256": "1ebe661f86daaae4cb08ce4ce2cb722b028a4c28e7285eb74e8b36d0e0b19322"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/standard_report_tracking_time.py",
+      "sha256": "2d6822e24bb7ff8d759c8262340afd8a158ace334869667361ccd18eb60f37b5"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/build_human_sm3_plots.py",
+      "sha256": "9db9c386652eb61aaed882b80e4f474519ab01cbdfa24f370f0a468cdbf30781"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/standard_report_states.py",
+      "sha256": "f16078b3be6fbe4a72c47f6d4a40028bd6c1191bc73ddc40800354a738b132eb"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/standard_report_performance.py",
+      "sha256": "25b3e3f811c433883f239656675e5181449b0e9b020b10eeb95a867e3f61a6c0"
+    }
+  ],
+  "bundle_sha256": "0e164423c211c380c41f75e5f82d5c4184bfcffd7313f658ad07f4d35e307c1a",
+  "reused_sm3_dir": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/fit/12a73bb43fde704c902e",
+  "scientific_stage_reuse": [
+    {
+      "stage": "qc",
+      "action": "compute",
+      "directory": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/qc/2d62172c22b995d76551"
+    },
+    {
+      "stage": "timing",
+      "action": "compute",
+      "directory": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/timing/c5e35b79bc8e74db84ae"
+    },
+    {
+      "stage": "session_input",
+      "action": "compute",
+      "directory": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/session_input/3f829c5764310050b331"
+    },
+    {
+      "stage": "fit",
+      "action": "compute",
+      "directory": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/fit/12a73bb43fde704c902e"
+    },
+    {
+      "stage": "ccg",
+      "action": "compute",
+      "directory": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/ccg/b033ee1ca30577ed7fba"
+    },
+    {
+      "stage": "figures",
+      "action": "compute",
+      "directory": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/figures/1f6bd90fa118db8def1c"
+    },
+    {
+      "stage": "behavior",
+      "action": "compute",
+      "directory": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/behavior/27da26915f8e49528e6c"
+    }
+  ],
+  "rendered": true,
+  "planned_page_count": 22,
+  "inputs": [
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/standard_report_data.py",
+      "sha256": "07f1aa22897f4a82ff73e3f3c6eba3a7e2aa64899c0681ca0753e8960367be37",
+      "bytes": 75185
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/qc/2d62172c22b995d76551/session_qc.json",
+      "sha256": "fa048b69ec3db3a260f1128af2b6f545601f1170aad51d38b9965ba71d1e52a8",
+      "bytes": 9694
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/qc/2d62172c22b995d76551/trials.csv",
+      "sha256": "fc6617d2353a8387905d04f820f095090638908f61a349599574ac7ef304596c",
+      "bytes": 18685
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/qc/2d62172c22b995d76551/calibration_validation.csv",
+      "sha256": "07cf315e529dc97947c4290460488ad71745f52041df62c9f920c59a137076b9",
+      "bytes": 7889
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t005/2026.11.30/experimental/t005_13.15.t170_540-by-30Hz_steps_gs2.25_noiseMixNull-1-1-1-1-1.mat",
+      "sha256": "1400afe474735b7fd5bd405cbbe7a3681452529c446f08aaaf5d821a3489fc79",
+      "bytes": 35516487
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t005/2026.11.30/t005_13.15.EyeCal/t005_13.15.EyeCal.mat",
+      "sha256": "708d4db03e47a745ed2e4166a628fd539963a6415510b77a9e1b61dcc10ba918",
+      "bytes": 614729
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/fit/12a73bb43fde704c902e/fit_config.json",
+      "sha256": "3c82bedc7b3e493f79a4cb0a0e5513d9e12a27b072594872711ed0a14ec58026",
+      "bytes": 2875
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/fit/12a73bb43fde704c902e/sm3_model.joblib",
+      "sha256": "afc1b2226a454dca240930323eea102eae55e496b3be9f8f4104a907212327a7",
+      "bytes": 6077024
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/fit/12a73bb43fde704c902e/folds.csv",
+      "sha256": "676da66551af9f8c2c99d642a6f9fb0422c560c5ffbf725b2d6c525200248034",
+      "bytes": 1801
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/fit/12a73bb43fde704c902e/all_trials/fit_config.json",
+      "sha256": "e100ee914fb74215609e6f00bdbcdd334fc719aa5d6be17509a0aa168e03cfa9",
+      "bytes": 2930
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/fit/12a73bb43fde704c902e/all_trials/sm3_model.joblib",
+      "sha256": "a23162e71be2016bd8b2a507ae62fb013e57ed59eb84dcdfa434c9f35fb58c67",
+      "bytes": 47146
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/fit/12a73bb43fde704c902e/all_trials/parameters_by_condition.csv",
+      "sha256": "8ddefd137ccc20c6bf1e7ac263296ff7e0f7f567392a25bce7cf71423a530c4d",
+      "bytes": 1650
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/fit/12a73bb43fde704c902e/all_trials/fit_diagnostics.json",
+      "sha256": "b36f33b198dea1df5a7e46e6bf185ca6782b089494dd87ba5adfa2d6d8641172",
+      "bytes": 6391
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/fit/12a73bb43fde704c902e/all_trials/optimization_history.json",
+      "sha256": "b363bed39bfa99546eccb864cff9d294861e203785d5238ac2910d0b2ec403f8",
+      "bytes": 12803
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/ccg/b033ee1ca30577ed7fba/sm3_ccg_summary.json",
+      "sha256": "4aef1252d7036924f62c54184b3ab387b191390af5f391754d6f6923b830a735",
+      "bytes": 10889
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/fit/12a73bb43fde704c902e/heldout_predictions.mat",
+      "sha256": "60f8d8b6117696571e3da9c4f1316b18093d78782625d2b83b375a147d5782b5",
+      "bytes": 2825943
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/session_input/3f829c5764310050b331/session_model_inputs.mat",
+      "sha256": "f3eff21d52679e40cd4c73ea4cd6dfbecef4d2a2ea798846daeb6e3e8071b936",
+      "bytes": 4864925
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/standard_report_states.py",
+      "sha256": "f16078b3be6fbe4a72c47f6d4a40028bd6c1191bc73ddc40800354a738b132eb",
+      "bytes": 25945
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/sm3_replay.py",
+      "sha256": "d9d202d1d0bfaf2c0c0cfb3d6ff1fd11f4a28fc1b95be183b6663f6ca36921bf",
+      "bytes": 4130
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/lqg-main/notebooks/tid.py",
+      "sha256": "3c5563cd4517a57359f807115f341887d4598e062437293b104d4dedd901a219",
+      "bytes": 152341
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/export_human_behavior.m",
+      "sha256": "bda896a00d3949740c0e72a6806ba79cd9a49fb5a12d81faecfeefb6f7348412",
+      "bytes": 9888
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/compute_human_behavior_trial.m",
+      "sha256": "d1244ceb2dfa0eb2e84e8d32bc4f5a2652dbe28c2d7b2ec285a86cc3cb7438e4",
+      "bytes": 9845
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/reconstructEyePx.m",
+      "sha256": "3e2e3a96061569af4bab4687ad0fd2e1e04a9e11e989af9728befe13a55cb256",
+      "bytes": 40052
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/mapTargetsByStep.m",
+      "sha256": "4f2865d9fe5a80fbf9c09c6c974a27512515ee168f5fc5bc5fbfc58a021b07af",
+      "bytes": 1297
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/computeStepIndices.m",
+      "sha256": "bb704b158da98aa95ac90b003a2d69cc00acd506ee1785cd94967a9779c89c0c",
+      "bytes": 24682
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/detectTrackingSaccadesCoPs.m",
+      "sha256": "edad016a810bbf958bf7a5458bde4d2e538bbdef11af38979981c6a425c20318",
+      "bytes": 2263
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/computeTrackedBiasMetricsCoPs.m",
+      "sha256": "68e569168d9810bd77799e08d39f182ad165a0267fc0f188ddb437104d3860b7",
+      "bytes": 6098
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/getGaussianCenterPx.m",
+      "sha256": "8e950776f85e235ccc636e361dc95e6ef32e1f7cde87cd62e3523b53f4edec66",
+      "bytes": 1070
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/helpers/px2deg.m",
+      "sha256": "80423c45715938474bd6c15c6c201ac4a4e28a5f9f71b1f68598214515b03f5a",
+      "bytes": 1491
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/behavior/27da26915f8e49528e6c/behavior_trial_metrics.csv",
+      "sha256": "a2fadde0aee1a4575abf9c95b06466b1e96b333f537149aeed1dfe077ce8d9cf",
+      "bytes": 19882
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/behavior/27da26915f8e49528e6c/behavior_step_metrics.csv",
+      "sha256": "268abe4922a026ab3f9d42d9cbd248ea2f08860d0e0c76acc12b15a688affc3e",
+      "bytes": 5507012
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/behavior/27da26915f8e49528e6c/behavior_saccades.csv",
+      "sha256": "1fadad3665c55e31ea9f452ae494ebd613469bbb83fbebf74ba479c0b66645eb",
+      "bytes": 417312
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/behavior/27da26915f8e49528e6c/behavior_metadata.json",
+      "sha256": "d624687f10d2596f396a040eefbec1a7b9852e121abf55f27cf9cb1d9d53717a",
+      "bytes": 6000
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/timing/c5e35b79bc8e74db84ae/target_first_onsets.csv",
+      "sha256": "de2b6d81c1dc6e3fe6a96ae375ac82054fecd480b20dbf58f2dd997f6b3bbc45",
+      "bytes": 8265090
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/timing/c5e35b79bc8e74db84ae/timing_summary.json",
+      "sha256": "507d029a654c4d07bb7d4d07851a5077797ef2673bf82f65baaf9f602f173959",
+      "bytes": 7432
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/figures/1f6bd90fa118db8def1c/sm3_ccg_bootstrap.csv",
+      "sha256": "f79d9476650eed880c82b7322bcb0749b248c7f376d703d8bb19ae6897e0048c",
+      "bytes": 91626
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/figures/1f6bd90fa118db8def1c/sm3_plot_summary.json",
+      "sha256": "2a17732c6417fce8deb4ae9fc291b57a8c1ff913a1e9aea4329ec069d450e71c",
+      "bytes": 26501
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/ccg/b033ee1ca30577ed7fba/condition_groups.csv",
+      "sha256": "76bedab88b0ede1cefad185624a0f69e4a025b64b36e1ae392f9ab95c706fe64",
+      "bytes": 302
+    }
+  ]
+}

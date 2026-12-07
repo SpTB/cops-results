@@ -1,0 +1,27 @@
+["/opt/anaconda3/envs/cops-report/bin/python", "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/fit_human_sm3.py", "--input", "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/session_input/aad2efffcf6260c5e01c/session_model_inputs.mat", "--raw-source", "/Users/grangerej/Desktop/Projects/CoPs/data/human/t009/T009_2026.12.01/experimental/t009_13.44.t121_540-by-30Hz_steps_gs3_noiseMixNull-1-1-1-1-1.mat", "--output", "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/fit/5ea71358619dd244ef85", "--folds", "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/fit/5ea71358619dd244ef85/planned_folds.csv", "--all-trial-fit", "--expected-trials", "90", "--expected-conditions", "4", "--n-folds", "5", "--seed", "20261124", "--cycles", "128", "--maxiter", "160", "--starts", "3", "--jobs", "3"]
+Initializing targetIDsens folds without independent fitting: 4 conditions x 5 folds
+Optimizing authentic SM3 start 1/3
+Fitting targetIDsens3 (distance-gated N): 5 outer folds; n_jobs=3
+Initializing targetIDsens folds without independent fitting: 4 conditions x 5 folds
+Optimizing authentic SM3 start 2/3
+Fitting targetIDsens3 (distance-gated N): 5 outer folds; n_jobs=3
+Initializing targetIDsens folds without independent fitting: 4 conditions x 5 folds
+Optimizing authentic SM3 start 3/3
+Fitting targetIDsens3 (distance-gated N): 5 outer folds; n_jobs=3
+{
+  "output": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/fit/5ea71358619dd244ef85",
+  "cv_metrics": {
+    "n_observations": 48233,
+    "nll_per_observation": 3.8926447425781965,
+    "mean_p_nontracking": 0.11959723611364032
+  },
+  "predicted_steps": 48233
+}
+Optimizing authentic SM3 all-trial start 1/3
+Initializing targetIDsens3 folds without independent fitting: 1 folds
+Initializing targetIDsens folds without independent fitting: 4 conditions x 5 folds
+Optimizing authentic SM3 all-trial start 2/3
+Initializing targetIDsens3 folds without independent fitting: 1 folds
+Initializing targetIDsens folds without independent fitting: 4 conditions x 5 folds
+Optimizing authentic SM3 all-trial start 3/3
+Initializing targetIDsens3 folds without independent fitting: 1 folds

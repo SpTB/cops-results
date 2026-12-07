@@ -1,0 +1,70 @@
+{
+  "files": [
+    {
+      "bytes": 167,
+      "path": "calibration_validation.csv",
+      "sha256": "2707dff4f7ea69167cc1eb4a2416d67c52cd255ef5d1db4beab4026cdafb27f8"
+    },
+    {
+      "bytes": 146191,
+      "path": "ccg_curves.csv",
+      "sha256": "26d4835713b52853cecf05db89729daa4f1cdb9691247a7de731b2bbde59c0d2"
+    },
+    {
+      "bytes": 20333,
+      "path": "ccg_trial_summary.csv",
+      "sha256": "ae0e4c9d11830ce6307341368f441d59a122804cadf9d534712f91a1fbd6fc06"
+    },
+    {
+      "bytes": 3481569,
+      "path": "ccg_trials.csv",
+      "sha256": "8f60d786350cd15fba6f8979e01b40d4fa4fe0067be9232ba8d91d22684f58b9"
+    },
+    {
+      "bytes": 847994,
+      "path": "compact_ccg.mat",
+      "sha256": "2362ef658e65290b7f288cf826a1198375ed3b62d07e2eedacb3d013726cf64b"
+    },
+    {
+      "bytes": 219,
+      "path": "condition_groups.csv",
+      "sha256": "377f59eae076e60c212894f6cbfd4c7e42f468c540a2965433ce04b2f14f11d3"
+    },
+    {
+      "bytes": 1011,
+      "path": "pipeline_export.m",
+      "sha256": "df486929dfa3c251436a429d24d443cd65d413e5515b752f7beb433637eb081b"
+    },
+    {
+      "bytes": 3599,
+      "path": "provenance.json",
+      "sha256": "54efee7015690283407de94071c6a3e884c81ef762bb3c8fba7d7c9021c24dfd"
+    },
+    {
+      "bytes": 2932599,
+      "path": "representative_gaze.csv",
+      "sha256": "199190d1d9549ac2e165e13c7d2d176bd907e0cb01fcb827f262485af3293763"
+    },
+    {
+      "bytes": 13424,
+      "path": "session_qc.json",
+      "sha256": "f3b16140337d30f22e61899ea1fb20733226643c6dbbb58e924cd0bb9f41952c"
+    },
+    {
+      "bytes": 47852,
+      "path": "trials.csv",
+      "sha256": "a54bb9cf1b0738285fc97e8703fe5a3982d5d1dedb63f95a4b3cba4dcf905080"
+    },
+    {
+      "bytes": 137,
+      "path": "validation.csv",
+      "sha256": "e4fe1945fd26de6eddd20c304790e47fc99df98b8ac51b5fc635d38791ddb0a2"
+    }
+  ],
+  "identity": {
+    "code": "05a81dc13169ed5695d36b6bc58ea23a993f5f5cf5e8cdf2d6c640b786382804",
+    "raw_sha256": "c947173aedfafb25dcfd782f3397b9c87820c74b0fd91ba382882c2ce1a13572"
+  },
+  "schema": "human-pipeline-stage-v1",
+  "stage": "qc"
+}

@@ -1,0 +1,155 @@
+{
+  "all_inner_optimizers_successful": true,
+  "all_starts_converged": true,
+  "convergence": {
+    "completed_cycles": 38,
+    "converged": true,
+    "last_cycle_improvement": 2.7139088474292805e-06,
+    "optimizer_success": true,
+    "reached_cycle_budget": false,
+    "stopping_threshold": 2.9492738827708413e-06
+  },
+  "heldOut": false,
+  "in_sample_metrics": {
+    "n_observations": 78714,
+    "nll_per_observation": 2.949271168861994
+  },
+  "nTrials": 146,
+  "optimizer_start_selection": {
+    "criterion": "minimum all-trial training objective; no held-out selection",
+    "selected_start": 2,
+    "training_objectives": [
+      2.9492720682816747,
+      2.949271168861994,
+      2.9492714089755734
+    ]
+  },
+  "parameters": [
+    {
+      "acquisition_rate_per_s": 7.474932611524818,
+      "backgroundNoiseLvl": -1.0,
+      "beta_velocity": 0.5768680772082907,
+      "condition_index": 1,
+      "in_sample_n_obs": 7009,
+      "in_sample_nll_per_obs": 1.7599378622534165,
+      "loss_rate_per_s": 0.13361784411400138,
+      "optimizer_nfev": 3450,
+      "optimizer_success": true,
+      "p_switch": 0.0006432070928975926,
+      "sensorimotor_latency_ms": 200.0,
+      "sensory_sd_zero_speed": 0.5976925006772915,
+      "sigma_motor": 0.32189683454984125,
+      "switch_rate_per_s": 0.019497329206490544,
+      "targetVisibility": 1.0,
+      "train_input_observations": 7009,
+      "train_nll_per_obs": 1.7599378622534165,
+      "train_trial_count": 13
+    },
+    {
+      "acquisition_rate_per_s": 3.6788227652875065,
+      "backgroundNoiseLvl": 1.0,
+      "beta_velocity": 0.5768680772082907,
+      "condition_index": 2,
+      "in_sample_n_obs": 24251,
+      "in_sample_nll_per_obs": 2.4792869262138186,
+      "loss_rate_per_s": 0.13388443879688103,
+      "optimizer_nfev": 3450,
+      "optimizer_success": true,
+      "p_switch": 0.0003909340806062055,
+      "sensorimotor_latency_ms": 200.0,
+      "sensory_sd_zero_speed": 1.7416932069077418,
+      "sigma_motor": 0.32189683454984125,
+      "switch_rate_per_s": 0.01184876342943548,
+      "targetVisibility": 1.0,
+      "train_input_observations": 24251,
+      "train_nll_per_obs": 2.4792869262138186,
+      "train_trial_count": 45
+    },
+    {
+      "acquisition_rate_per_s": 2.093407080957219,
+      "backgroundNoiseLvl": 1.0,
+      "beta_velocity": 0.5768680772082907,
+      "condition_index": 3,
+      "in_sample_n_obs": 23711,
+      "in_sample_nll_per_obs": 2.9338400212589657,
+      "loss_rate_per_s": 0.1826907298758848,
+      "optimizer_nfev": 3450,
+      "optimizer_success": true,
+      "p_switch": 0.001774166443226018,
+      "sensorimotor_latency_ms": 200.0,
+      "sensory_sd_zero_speed": 2.321379633025823,
+      "sigma_motor": 0.32189683454984125,
+      "switch_rate_per_s": 0.05381018595001592,
+      "targetVisibility": 0.8,
+      "train_input_observations": 23711,
+      "train_nll_per_obs": 2.9338400212589657,
+      "train_trial_count": 44
+    },
+    {
+      "acquisition_rate_per_s": 1.1912379275111218,
+      "backgroundNoiseLvl": 1.0,
+      "beta_velocity": 0.5768680772082907,
+      "condition_index": 4,
+      "in_sample_n_obs": 23743,
+      "in_sample_nll_per_obs": 3.7958159591284226,
+      "loss_rate_per_s": 0.24928888736067997,
+      "optimizer_nfev": 3450,
+      "optimizer_success": true,
+      "p_switch": 0.002076030689523029,
+      "sensorimotor_latency_ms": 200.0,
+      "sensory_sd_zero_speed": 4.040554469076899,
+      "sigma_motor": 0.32189683454984125,
+      "switch_rate_per_s": 0.0629752000490164,
+      "targetVisibility": 0.6,
+      "train_input_observations": 23743,
+      "train_nll_per_obs": 3.7958159591284226,
+      "train_trial_count": 44
+    }
+  ],
+  "schema": "human-sm3-all-trials-diagnostics-v1",
+  "selected_start": 2,
+  "starts": [
+    {
+      "convergence": {
+        "completed_cycles": 23,
+        "converged": true,
+        "last_cycle_improvement": 2.8992276104311543e-06,
+        "optimizer_success": true,
+        "reached_cycle_budget": false,
+        "stopping_threshold": 2.949274967509285e-06
+      },
+      "start": 1,
+      "training_objective": 2.9492720682816747
+    },
+    {
+      "convergence": {
+        "completed_cycles": 38,
+        "converged": true,
+        "last_cycle_improvement": 2.7139088474292805e-06,
+        "optimizer_success": true,
+        "reached_cycle_budget": false,
+        "stopping_threshold": 2.9492738827708413e-06
+      },
+      "start": 2,
+      "training_objective": 2.949271168861994
+    },
+    {
+      "convergence": {
+        "completed_cycles": 45,
+        "converged": true,
+        "last_cycle_improvement": 2.5922201301042946e-06,
+        "optimizer_success": true,
+        "reached_cycle_budget": false,
+        "stopping_threshold": 2.9492740011957035e-06
+      },
+      "start": 3,
+      "training_objective": 2.9492714089755734
+    }
+  ],
+  "training_objective": 2.949271168861994,
+  "training_objectives": [
+    2.9492720682816747,
+    2.949271168861994,
+    2.9492714089755734
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 372.49229595897486,
+  "exit_reason": "success",
+  "measurement": "Sum of simultaneous parent/recursive-child RSS; shared pages can be counted twice; short spikes can be missed.",
+  "peak_process_count": 6,
+  "process_tree_peak_rss_bytes": 1737605120,
+  "sample_interval_seconds": 0.1,
+  "samples": 3227
+}

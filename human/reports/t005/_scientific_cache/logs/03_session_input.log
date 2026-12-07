@@ -1,0 +1,5 @@
+["/Applications/MATLAB_R2025a.app/bin/matlab", "-batch", "run('/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t005/_scientific_cache/session_input/3f829c5764310050b331/pipeline_export.m');"]
+CoPs analysis: /Users/grangerej/Desktop/Projects/CoPs/cops-analysis
+WARNING: package sun.awt.X11 not in java.desktop
+WARNING: package sun.awt.X11 not in java.desktop
+Frozen SM3 input: 65 original main trials, 540 steps, 0 masked positions.

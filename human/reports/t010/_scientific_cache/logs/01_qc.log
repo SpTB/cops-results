@@ -1,0 +1,9 @@
+["/Applications/MATLAB_R2025a.app/bin/matlab", "-batch", "run('/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t010/_scientific_cache/qc/e50d15acca5248a5561b/pipeline_export.m');"]
+CoPs analysis: /Users/grangerej/Desktop/Projects/CoPs/cops-analysis
+WARNING: package sun.awt.X11 not in java.desktop
+WARNING: package sun.awt.X11 not in java.desktop
+Computing closest_2hz for 146 selected main trials.
+Computing initial_left_2hz for 146 selected main trials.
+Computing initial_right_2hz for 146 selected main trials.
+Computing closest_unfiltered for 146 selected main trials.
+Export complete: 146 completed main trials, 4 CCG conditions.

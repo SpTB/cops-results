@@ -1,0 +1,13 @@
+{
+  "files": {
+    "fit_config.json": "8f2b1d13a16b46e401c152b75ee46af677763ae1e693a8e4b03a857a4fde100c",
+    "fit_diagnostics.json": "9014919b0876b4759fb9de387e4a730b2a4b3f05952c51c0daf58186992e2223",
+    "optimization_history.json": "124d87344c16cea058d51b47ff62b3215415dc677c19cb3ba8b00f3590506920",
+    "parameters_by_condition.csv": "124eebe4cf1561a8c34c7896145feefc0d8fc1521d6ddd7b17f18f9b746fafa7",
+    "sm3_model.joblib": "9609e04983f24e3d8d0b1b100c604b572dbd8bfed059ba7dabb1c04c0d9aa750",
+    "start_01.joblib": "71e18b0860db6022fb3b1a19458309f9d5ee5d21461cd1bd6d9f3fa7a0173db3",
+    "start_02.joblib": "bc173c5c2d151aa10e67a6029ea781189f98c209bda67391da5295af33275ca8",
+    "start_03.joblib": "ea92eb6d1e115506eb5afa7d4bbb77dced9f742ddaf0dfea22d425ead1d5f45e"
+  },
+  "schema": "human-sm3-all-trials-completion-v1"
+}

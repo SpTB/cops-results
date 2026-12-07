@@ -1,0 +1,209 @@
+{
+  "schema": "cops-human-recorded-timing-v1",
+  "nSavedTrials": 161,
+  "nCompletedMainTrials": 160,
+  "scopes": {
+    "allSavedSyncActive": {
+      "intervals": 346622,
+      "lateIntervals": 469,
+      "lateIntervalPercent": 0.13530589518264854,
+      "missedRefreshSlots": 500,
+      "expectedRefreshSlots": 347122,
+      "nonpositiveIntervals": 0,
+      "intervalMsQuantiles": {
+        "n": 346622,
+        "min": 8.283853530883789,
+        "p01": 8.327484130859375,
+        "p05": 8.328676223754883,
+        "p25": 8.331298828125,
+        "median": 8.333444595336914,
+        "p75": 8.335351943969727,
+        "p95": 8.337974548339844,
+        "p99": 8.339405059814453,
+        "max": 66.6656494140625
+      },
+      "lateOnlyIntervalMsQuantiles": {
+        "n": 469,
+        "min": 16.65973663330078,
+        "p01": 16.66156768798828,
+        "p05": 16.663074493408203,
+        "p25": 16.665935516357422,
+        "median": 16.668319702148438,
+        "p75": 16.67022705078125,
+        "p95": 16.67332649230957,
+        "p99": 33.33287239074707,
+        "max": 66.6656494140625
+      }
+    },
+    "completedMainSyncActive": {
+      "intervals": 344484,
+      "lateIntervals": 457,
+      "lateIntervalPercent": 0.13266218460073617,
+      "missedRefreshSlots": 482,
+      "expectedRefreshSlots": 344966,
+      "nonpositiveIntervals": 0,
+      "intervalMsQuantiles": {
+        "n": 344484,
+        "min": 8.283853530883789,
+        "p01": 8.327484130859375,
+        "p05": 8.328676223754883,
+        "p25": 8.331298828125,
+        "median": 8.333444595336914,
+        "p75": 8.335351943969727,
+        "p95": 8.337974548339844,
+        "p99": 8.339405059814453,
+        "max": 66.66374206542969
+      },
+      "lateOnlyIntervalMsQuantiles": {
+        "n": 457,
+        "min": 16.65973663330078,
+        "p01": 16.66153907775879,
+        "p05": 16.663074493408203,
+        "p25": 16.665935516357422,
+        "median": 16.668319702148438,
+        "p75": 16.67022705078125,
+        "p95": 16.67332649230957,
+        "p99": 33.32930564880371,
+        "max": 66.66374206542969
+      }
+    },
+    "completedMainGoOnly": {
+      "intervals": 344484,
+      "lateIntervals": 457,
+      "lateIntervalPercent": 0.13266218460073617,
+      "missedRefreshSlots": 482,
+      "expectedRefreshSlots": 344966,
+      "nonpositiveIntervals": 0,
+      "intervalMsQuantiles": {
+        "n": 344484,
+        "min": 8.283853530883789,
+        "p01": 8.327484130859375,
+        "p05": 8.328676223754883,
+        "p25": 8.331298828125,
+        "median": 8.333444595336914,
+        "p75": 8.335351943969727,
+        "p95": 8.337974548339844,
+        "p99": 8.339405059814453,
+        "max": 66.66374206542969
+      },
+      "lateOnlyIntervalMsQuantiles": {
+        "n": 457,
+        "min": 16.65973663330078,
+        "p01": 16.66153907775879,
+        "p05": 16.663074493408203,
+        "p25": 16.665935516357422,
+        "median": 16.668319702148438,
+        "p75": 16.67022705078125,
+        "p95": 16.67332649230957,
+        "p99": 33.32930564880371,
+        "max": 66.66374206542969
+      }
+    },
+    "completedMainGoAndSyncActive": {
+      "intervals": 344484,
+      "lateIntervals": 457,
+      "lateIntervalPercent": 0.13266218460073617,
+      "missedRefreshSlots": 482,
+      "expectedRefreshSlots": 344966,
+      "nonpositiveIntervals": 0,
+      "intervalMsQuantiles": {
+        "n": 344484,
+        "min": 8.283853530883789,
+        "p01": 8.327484130859375,
+        "p05": 8.328676223754883,
+        "p25": 8.331298828125,
+        "median": 8.333444595336914,
+        "p75": 8.335351943969727,
+        "p95": 8.337974548339844,
+        "p99": 8.339405059814453,
+        "max": 66.66374206542969
+      },
+      "lateOnlyIntervalMsQuantiles": {
+        "n": 457,
+        "min": 16.65973663330078,
+        "p01": 16.66153907775879,
+        "p05": 16.663074493408203,
+        "p25": 16.665935516357422,
+        "median": 16.668319702148438,
+        "p75": 16.67022705078125,
+        "p95": 16.67332649230957,
+        "p99": 33.32930564880371,
+        "max": 66.66374206542969
+      }
+    }
+  },
+  "mainTargetTiming": {
+    "nInteriorOnsetIntervals": 86080,
+    "nominalTargetHz": [
+      30.0
+    ],
+    "uniqueGoSteps": [
+      540
+    ],
+    "skippedStepJumps": 0,
+    "nonmonotonicSteps": 0,
+    "intervalMsQuantiles": {
+      "n": 86080,
+      "min": 8.331298828125,
+      "p01": 33.327341079711914,
+      "p05": 33.32877159118652,
+      "p25": 33.33163261413574,
+      "median": 33.333539962768555,
+      "p75": 33.33544731140137,
+      "p95": 33.338308334350586,
+      "p99": 33.339738845825195,
+      "max": 91.67003631591797
+    },
+    "interiorEffectiveTargetHzQuantiles": {
+      "n": 160,
+      "min": 29.971965622716983,
+      "p01": 29.985856060002416,
+      "p05": 29.999768866490424,
+      "p25": 29.999809148914203,
+      "median": 29.99981523117076,
+      "p75": 29.999819219537052,
+      "p95": 29.999825999762187,
+      "p99": 29.99982792215599,
+      "max": 29.999829190457426
+    },
+    "finalScheduleDriftMsQuantiles": {
+      "n": 160,
+      "min": 0.10210673014299232,
+      "p01": 0.10286490122453529,
+      "p05": 0.10401407877580482,
+      "p25": 0.10806719462053138,
+      "median": 0.110451380411547,
+      "p75": 0.11408726374284583,
+      "p95": 0.13816754023210362,
+      "p99": 8.458921114603442,
+      "max": 16.774002710977953
+    },
+    "maximumPositiveScheduleDriftMs": 58.42472712198976,
+    "nShorterThanNominalHalfRefresh": 626,
+    "nLongerThanNominalHalfRefresh": 628
+  },
+  "definitions": {
+    "syncActive": "Both endpoints have frameSyncPhase>0; all adjacent finite flip timestamps; matches saved cadence diagnostic.",
+    "goOnly": "Both adjacent frameState codes equal the trial's saved GO code; distinct from sync-active scope.",
+    "late": "Flip interval>1.5*that trial's saved sync.refreshIntervalSec.",
+    "missedRefreshSlots": "sum(max(0,round(interval/IFI)-1)); software cadence diagnostic, not lost target-step count.",
+    "targetOnset": "First GO frame logging each distinct saved target step; firstLoggedAnyPhase is also retained.",
+    "interiorTargetIntervals": "Intervals beginning at the first newly advanced GO target (step2 here); excludes the initial carried-over step1 boundary interval.",
+    "effectiveTargetHz": "(lastStep-anchorStep)/(lastFirstOnset-anchorFirstOnset); an average across interior updates, not uniformity.",
+    "scheduleDrift": "Observed onset elapsed minus (step-anchorStep)/nominalHz, anchored to first newly advanced GO step.",
+    "repeatedHolds": "Unchanged frameStep on consecutive GO frames is normal while one target step spans several display refreshes.",
+    "physicalTiming": "PTB/VBL timestamps only; a flat photodiode recording cannot independently validate physical onset."
+  },
+  "provenance": {
+    "rawPath": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t010/T010_2026.12.02/experimental/t010_13.41.t161_540-by-30Hz_steps_gs3_noiseMixNull-1-1-1-1-1.mat",
+    "rawSha256": "dfb534aaf912d57cd9c0c3e298b4446eb0dda354a326c34752d131c23e7fa56d",
+    "rawBytes": 79587441,
+    "codePath": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/build_human_timing_report.py",
+    "codeSha256": "b806b8ee56fc3282f093dd7a9a8824d3a5f42747b38472c1935de7ea069a7fb2",
+    "versions": {
+      "numpy": "2.4.6",
+      "pandas": "3.0.3"
+    },
+    "sourcePolicy": "Read-only original; timing/indices only exported; no eye samples, feedback or free text copied."
+  }
+}

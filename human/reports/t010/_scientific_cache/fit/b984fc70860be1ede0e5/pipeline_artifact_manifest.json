@@ -1,0 +1,181 @@
+{
+  "files": [
+    {
+      "bytes": 826,
+      "path": "all_trials/completion_manifest.json",
+      "sha256": "6d6b70847c0fe0c6a40d143425bf9d1e562a6ef60b3ac102a874b811ef1e72ae"
+    },
+    {
+      "bytes": 2931,
+      "path": "all_trials/fit_config.json",
+      "sha256": "d101d10e0d5586caad3ce2cf45d64c357abb40909efd99cf18e1ad333515774b"
+    },
+    {
+      "bytes": 4957,
+      "path": "all_trials/fit_diagnostics.json",
+      "sha256": "a0ae98d8e05093d95d505b9482928f0e593b3e0a8d5e36e6fbbc1c08f0f30a09"
+    },
+    {
+      "bytes": 13806,
+      "path": "all_trials/optimization_history.json",
+      "sha256": "590dcb49503f538fe7c94d2d6309e8622200b29acdf7dabc4b05e86c6399f592"
+    },
+    {
+      "bytes": 1211,
+      "path": "all_trials/parameters_by_condition.csv",
+      "sha256": "ce0a715fc1d5c318be11d0cda5da290c834bb22d78e608420a551b23ecc58eed"
+    },
+    {
+      "bytes": 47807,
+      "path": "all_trials/sm3_model.joblib",
+      "sha256": "be37d5d884a24ad61e5cbf55c9d5cc3f3d7c95f67256eb35142aa2af1a643796"
+    },
+    {
+      "bytes": 46516,
+      "path": "all_trials/start_01.joblib",
+      "sha256": "dad845d7575555bec41470ff03a086ea8689e94dfe1ed653e5c5b886a12e3f0a"
+    },
+    {
+      "bytes": 47704,
+      "path": "all_trials/start_02.joblib",
+      "sha256": "4ddcf5401dab74c082cbcbaa7b114cedbfe7976bd2af5ef2f9e4c0e38b24f396"
+    },
+    {
+      "bytes": 48219,
+      "path": "all_trials/start_03.joblib",
+      "sha256": "14e04e5bc32c3c5b95c7660ae0f7098dc6fda89f2ac0ef52e710cf9b882d3bf8"
+    },
+    {
+      "bytes": 2876,
+      "path": "fit_config.json",
+      "sha256": "efb1cf61ccc03bf2ea15e044ff8b5fca206567a12f5a5e6699b4483cc6004f67"
+    },
+    {
+      "bytes": 19336,
+      "path": "fit_diagnostics.json",
+      "sha256": "02b4a39f8bb4292b1367a9bc6281e423cd97f6d366b03eeaf0d31b2d595db85d"
+    },
+    {
+      "bytes": 328,
+      "path": "fit_resources.json",
+      "sha256": "8fda9c5f4524ca3d83bda2438fed61b530bdee02847ad3f846aa103b9624d76b"
+    },
+    {
+      "bytes": 3497,
+      "path": "folds.csv",
+      "sha256": "a88a1b66898ee95726867e03e0fcb4e249a6ad2c7c1dcd4983e090c0ba3e4e51"
+    },
+    {
+      "bytes": 25075070,
+      "path": "heldout_predictions.csv",
+      "sha256": "f280b660e9bbe292b8a10442c3357a329b506efbcc573a50f5c9a7316eb09dfc"
+    },
+    {
+      "bytes": 6523864,
+      "path": "heldout_predictions.mat",
+      "sha256": "1d0a7199d26c2bd6daa5db19d62eec49f0075673eca8a58989d04cf012ed8f57"
+    },
+    {
+      "bytes": 5120743,
+      "path": "initialized_base.joblib",
+      "sha256": "2f0e6cd35292cada3a6076fdd05e14eaac641d34221cc9ec5761b7594b4848b8"
+    },
+    {
+      "bytes": 60578,
+      "path": "optimization_history.json",
+      "sha256": "951264edac2cfe26d2613df784c546130ca34f02a4bd3fbaefb5d5dbc4a50548"
+    },
+    {
+      "bytes": 5675,
+      "path": "parameters_by_fold_condition.csv",
+      "sha256": "55ae3b39c4a8d0b2649c0a5db393319a4c49789c3216a2ed19219b036c3f572b"
+    },
+    {
+      "bytes": 3497,
+      "path": "planned_folds.csv",
+      "sha256": "a88a1b66898ee95726867e03e0fcb4e249a6ad2c7c1dcd4983e090c0ba3e4e51"
+    },
+    {
+      "bytes": 13659990,
+      "path": "sm3_model.joblib",
+      "sha256": "f72ea413ecb113238e35e61bdaeac0a34a3c36e75968de98197e62dd966f761d"
+    },
+    {
+      "bytes": 13656074,
+      "path": "start_01.joblib",
+      "sha256": "eb9ddf6728a89d8d0a63262d99ef9a991bc275aea65165b0e1a42f958cdd5830"
+    },
+    {
+      "bytes": 13660540,
+      "path": "start_02.joblib",
+      "sha256": "a7ecad1827d48e11f207eb3c53de76de077affb3153e5549d267e5be215a2ac3"
+    },
+    {
+      "bytes": 13664432,
+      "path": "start_03.joblib",
+      "sha256": "1907f3e97dad28e72c37d50e04e6912eed775a3095fa45d187b5551de657d0dd"
+    }
+  ],
+  "identity": {
+    "cycles": 128,
+    "fold_policy": "condition_balanced",
+    "input_sha256": "246d22b11958d206c012fce6968ea124a675a6c3fb932e30f549807aec9f6654",
+    "maxiter": 160,
+    "model": {
+      "all_trial_helper_sha256": "d46aa2f4b57a29e65395d35014e097f7e14e506bae6d39738faf3eda8a25d3bc",
+      "base_defaults": {
+        "beta_velocity_bounds": [
+          0.0,
+          3.0
+        ],
+        "initial_sensory_sd": 0.001,
+        "p_switch_bounds": [
+          0.0001,
+          0.5
+        ],
+        "sensorimotor_latency_bounds_ms": [
+          60.0,
+          200.0
+        ],
+        "sensory_sd_bounds": [
+          0.001,
+          30.0
+        ],
+        "sigma_bounds": [
+          0.001,
+          15.0
+        ]
+      },
+      "sm3_defaults": {
+        "difficulty_slope_bounds": [
+          0.0,
+          3.0
+        ],
+        "exclusion_radius": 4.0,
+        "hazard_rate_bounds": [
+          0.001,
+          20.0
+        ],
+        "initial_acquisition_rate": 2.0,
+        "initial_loss_rate": 0.1,
+        "initial_tracking_probability": 0.99,
+        "integration_step": 0.2,
+        "near_target_floor": 0.01,
+        "transition_width": 0.5
+      },
+      "source_hashes": {
+        "human/fit_human_sm3.py": "6eaa56ae33ce84db9a457e8efd357a97eb95f95b141bb3347d194e480994a446",
+        "human/sm3_full_fit.py": "d46aa2f4b57a29e65395d35014e097f7e14e506bae6d39738faf3eda8a25d3bc",
+        "lqg-main/notebooks/cops_eye.py": "52271416d3e2f7103073bcb63124a474d9d19f75f3a96d6d9d9b8ea4b92768c1",
+        "lqg-main/notebooks/sm.py": "e803b8cb3cdfb3d011740cb42c154d27958cdbfb937439b0ef376cfcfe84c23b",
+        "lqg-main/notebooks/tid.py": "3c5563cd4517a57359f807115f341887d4598e062437293b104d4dedd901a219"
+      }
+    },
+    "n_folds": 5,
+    "seed": 20261124,
+    "source_sha256": "dfb534aaf912d57cd9c0c3e298b4446eb0dda354a326c34752d131c23e7fa56d",
+    "starts": 3
+  },
+  "schema": "human-pipeline-stage-v1",
+  "stage": "fit"
+}

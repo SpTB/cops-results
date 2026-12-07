@@ -1,0 +1,820 @@
+{
+  "schema": "cops-human-heldout-state-statistics-v1",
+  "estimate": "filtered",
+  "nTrials": 146,
+  "occupancy": [
+    {
+      "groupIndex": 0,
+      "label": "Overall",
+      "background": null,
+      "visibility": null,
+      "coherence": null,
+      "nTrials": 146,
+      "rawGoSec": 2640.3303546905518,
+      "scoredSec": 2636.130331516266,
+      "maskedSec": 4.200023174285889,
+      "nativeGapSec": 0.0,
+      "unmappedFrameSec": 0.0,
+      "expectedLeftSec": 1442.6325740064551,
+      "expectedRightSec": 949.1371102070468,
+      "expectedNontrackingSec": 244.36064730276388,
+      "mapLeftSec": 1443.4133613109589,
+      "mapRightSec": 949.0912230014801,
+      "mapNontrackingSec": 243.6257472038269,
+      "mapTieSec": 0.0,
+      "nScoredSteps": 78714.0,
+      "nMaskedSteps": 126.0,
+      "nNativeGaps": 0.0,
+      "expectedTrackingSec": 2391.769684213502,
+      "mapTrackingSec": 2392.504584312439,
+      "posteriorTrackingFraction": 0.9073032754180211,
+      "posteriorNontrackingFraction": 0.09269672458197885,
+      "mapTrackingFraction": 0.9075820552985722,
+      "mapNontrackingFraction": 0.09241794470142785
+    },
+    {
+      "groupIndex": 1,
+      "label": "v=0.6",
+      "background": 1.0,
+      "visibility": 0.6,
+      "coherence": 1.0,
+      "nTrials": 44,
+      "rawGoSec": 795.724639415741,
+      "scoredSec": 795.157970905304,
+      "maskedSec": 0.5666685104370117,
+      "nativeGapSec": 0.0,
+      "unmappedFrameSec": 0.0,
+      "expectedLeftSec": 385.29700400489094,
+      "expectedRightSec": 266.18133931950274,
+      "expectedNontrackingSec": 143.6796275809102,
+      "mapLeftSec": 385.8457570075989,
+      "mapRightSec": 266.0471284389496,
+      "mapNontrackingSec": 143.2650854587555,
+      "mapTieSec": 0.0,
+      "nScoredSteps": 23743.0,
+      "nMaskedSteps": 17.0,
+      "nNativeGaps": 0.0,
+      "expectedTrackingSec": 651.4783433243937,
+      "mapTrackingSec": 651.8928854465485,
+      "posteriorTrackingFraction": 0.8193068134406953,
+      "posteriorNontrackingFraction": 0.1806931865593046,
+      "mapTrackingFraction": 0.8198281464805727,
+      "mapNontrackingFraction": 0.18017185351942736
+    },
+    {
+      "groupIndex": 2,
+      "label": "v=0.8",
+      "background": 1.0,
+      "visibility": 0.8,
+      "coherence": 1.0,
+      "nTrials": 44,
+      "rawGoSec": 795.7064957618713,
+      "scoredSec": 794.0731558799744,
+      "maskedSec": 1.6333398818969727,
+      "nativeGapSec": 0.0,
+      "unmappedFrameSec": 0.0,
+      "expectedLeftSec": 370.1349380219134,
+      "expectedRightSec": 362.2573531846107,
+      "expectedNontrackingSec": 61.68086467345022,
+      "mapLeftSec": 370.3420283794403,
+      "mapRightSec": 362.3088126182556,
+      "mapNontrackingSec": 61.42231488227844,
+      "mapTieSec": 0.0,
+      "nScoredSteps": 23711.0,
+      "nMaskedSteps": 49.0,
+      "nNativeGaps": 0.0,
+      "expectedTrackingSec": 732.3922912065241,
+      "mapTrackingSec": 732.6508409976959,
+      "posteriorTrackingFraction": 0.922323448139867,
+      "posteriorNontrackingFraction": 0.07767655186013289,
+      "mapTrackingFraction": 0.9226490476003919,
+      "mapNontrackingFraction": 0.07735095239960806
+    },
+    {
+      "groupIndex": 3,
+      "label": "v=1",
+      "background": 1.0,
+      "visibility": 1.0,
+      "coherence": 1.0,
+      "nTrials": 45,
+      "rawGoSec": 813.8080525398254,
+      "scoredSec": 812.1747076511383,
+      "maskedSec": 1.6333448886871338,
+      "nativeGapSec": 0.0,
+      "unmappedFrameSec": 0.0,
+      "expectedLeftSec": 558.5048762880306,
+      "expectedRightSec": 219.0544341476106,
+      "expectedNontrackingSec": 34.615397215497175,
+      "mapLeftSec": 558.5390763282776,
+      "mapRightSec": 219.13064217567444,
+      "mapNontrackingSec": 34.50498914718628,
+      "mapTieSec": 0.0,
+      "nScoredSteps": 24251.0,
+      "nMaskedSteps": 49.0,
+      "nNativeGaps": 0.0,
+      "expectedTrackingSec": 777.5593104356412,
+      "mapTrackingSec": 777.669718503952,
+      "posteriorTrackingFraction": 0.9573793706090564,
+      "posteriorNontrackingFraction": 0.04262062939094365,
+      "mapTrackingFraction": 0.9575153118877872,
+      "mapNontrackingFraction": 0.04248468811221287
+    },
+    {
+      "groupIndex": 4,
+      "label": "No bg",
+      "background": -1.0,
+      "visibility": 1.0,
+      "coherence": 1.0,
+      "nTrials": 13,
+      "rawGoSec": 235.091166973114,
+      "scoredSec": 234.72449707984924,
+      "maskedSec": 0.3666698932647705,
+      "nativeGapSec": 0.0,
+      "unmappedFrameSec": 0.0,
+      "expectedLeftSec": 128.69575569162023,
+      "expectedRightSec": 101.64398355532275,
+      "expectedNontrackingSec": 4.384757832906318,
+      "mapLeftSec": 128.6864995956421,
+      "mapRightSec": 101.60463976860046,
+      "mapNontrackingSec": 4.4333577156066895,
+      "mapTieSec": 0.0,
+      "nScoredSteps": 7009.0,
+      "nMaskedSteps": 11.0,
+      "nNativeGaps": 0.0,
+      "expectedTrackingSec": 230.339739246943,
+      "mapTrackingSec": 230.29113936424255,
+      "posteriorTrackingFraction": 0.9813195559583429,
+      "posteriorNontrackingFraction": 0.018680444041657477,
+      "mapTrackingFraction": 0.9811125052103167,
+      "mapNontrackingFraction": 0.018887494789683316
+    }
+  ],
+  "transitions": [
+    {
+      "groupIndex": 0,
+      "label": "Overall",
+      "background": null,
+      "visibility": null,
+      "coherence": null,
+      "nTrials": 146,
+      "nEligiblePairs": 78521.0,
+      "pairElapsedSec": 2623.3299998044968,
+      "expectedTrackingOriginSec": 2378.907151195861,
+      "expectedNontrackingOriginSec": 244.42284860863626,
+      "expectedTargetSwitches": 26.183576882757954,
+      "expectedTrackingLosses": 190.87736914487328,
+      "expectedTrackingAcquisitions": 296.12388678845247,
+      "mapTrackingOriginSec": 2381.7890018224716,
+      "mapNontrackingOriginSec": 241.54099798202515,
+      "mapTargetSwitches": 102.0,
+      "mapTrackingLosses": 447.0,
+      "mapTrackingAcquisitions": 488.0,
+      "expectedTargetSwitchesPerTrackingSec": 0.011006556884574348,
+      "expectedTrackingLossesPerTrackingSec": 0.0802374187024998,
+      "expectedTrackingAcquisitionsPerNontrackingSec": 1.2115229344315457,
+      "mapTargetSwitchesPerTrackingSec": 0.04282495213553877,
+      "mapTrackingLossesPerTrackingSec": 0.18767405494691988,
+      "mapTrackingAcquisitionsPerNontrackingSec": 2.0203609493917702
+    },
+    {
+      "groupIndex": 1,
+      "label": "v=0.6",
+      "background": 1.0,
+      "visibility": 0.6,
+      "coherence": 1.0,
+      "nTrials": 44,
+      "nEligiblePairs": 23693.0,
+      "pairElapsedSec": 791.5620005130768,
+      "expectedTrackingOriginSec": 648.0490880143316,
+      "expectedNontrackingOriginSec": 143.51291249874535,
+      "expectedTargetSwitches": 12.741053972392823,
+      "expectedTrackingLosses": 58.12315833380204,
+      "expectedTrackingAcquisitions": 88.8029109690096,
+      "mapTrackingOriginSec": 649.3160012960434,
+      "mapNontrackingOriginSec": 142.2459992170334,
+      "mapTargetSwitches": 44.0,
+      "mapTrackingLosses": 179.0,
+      "mapTrackingAcquisitions": 184.0,
+      "expectedTargetSwitchesPerTrackingSec": 0.019660630973854645,
+      "expectedTrackingLossesPerTrackingSec": 0.08968943774289619,
+      "expectedTrackingAcquisitionsPerNontrackingSec": 0.6187799370999871,
+      "mapTargetSwitchesPerTrackingSec": 0.06776361573128556,
+      "mapTrackingLossesPerTrackingSec": 0.27567470945227535,
+      "mapTrackingAcquisitionsPerNontrackingSec": 1.293533744448306
+    },
+    {
+      "groupIndex": 2,
+      "label": "v=0.8",
+      "background": 1.0,
+      "visibility": 0.8,
+      "coherence": 1.0,
+      "nTrials": 44,
+      "nEligiblePairs": 23652.0,
+      "pairElapsedSec": 790.1949998140335,
+      "expectedTrackingOriginSec": 728.2644135884815,
+      "expectedNontrackingOriginSec": 61.93058622555228,
+      "expectedTargetSwitches": 9.377291950675064,
+      "expectedTrackingLosses": 51.18886260091566,
+      "expectedTrackingAcquisitions": 85.58303438777847,
+      "mapTrackingOriginSec": 729.1440011262894,
+      "mapNontrackingOriginSec": 61.05099868774414,
+      "mapTargetSwitches": 41.0,
+      "mapTrackingLosses": 133.0,
+      "mapTrackingAcquisitions": 148.0,
+      "expectedTargetSwitchesPerTrackingSec": 0.01287621882342018,
+      "expectedTrackingLossesPerTrackingSec": 0.07028884241190017,
+      "expectedTrackingAcquisitionsPerNontrackingSec": 1.381918686771082,
+      "mapTargetSwitchesPerTrackingSec": 0.05623031930135664,
+      "mapTrackingLossesPerTrackingSec": 0.18240566992879106,
+      "mapTrackingAcquisitionsPerNontrackingSec": 2.424202767869065
+    },
+    {
+      "groupIndex": 3,
+      "label": "v=1",
+      "background": 1.0,
+      "visibility": 1.0,
+      "coherence": 1.0,
+      "nTrials": 45,
+      "nEligiblePairs": 24184.0,
+      "pairElapsedSec": 807.9869993925095,
+      "expectedTrackingOriginSec": 773.3797015861875,
+      "expectedNontrackingOriginSec": 34.60729780632196,
+      "expectedTargetSwitches": 3.086619727440726,
+      "expectedTrackingLosses": 58.04926277353054,
+      "expectedTrackingAcquisitions": 95.4281480282136,
+      "mapTrackingOriginSec": 774.0700001716614,
+      "mapNontrackingOriginSec": 33.91699922084808,
+      "mapTargetSwitches": 11.0,
+      "mapTrackingLosses": 105.0,
+      "mapTrackingAcquisitions": 126.0,
+      "expectedTargetSwitchesPerTrackingSec": 0.003991079312154335,
+      "expectedTrackingLossesPerTrackingSec": 0.07505920139159662,
+      "expectedTrackingAcquisitionsPerNontrackingSec": 2.757457359493149,
+      "mapTargetSwitchesPerTrackingSec": 0.014210601105275477,
+      "mapTrackingLossesPerTrackingSec": 0.1356466469139932,
+      "mapTrackingAcquisitionsPerNontrackingSec": 3.714951289751789
+    },
+    {
+      "groupIndex": 4,
+      "label": "No bg",
+      "background": -1.0,
+      "visibility": 1.0,
+      "coherence": 1.0,
+      "nTrials": 13,
+      "nEligiblePairs": 6992.0,
+      "pairElapsedSec": 233.586000084877,
+      "expectedTrackingOriginSec": 229.21394800686036,
+      "expectedNontrackingOriginSec": 4.372052078016669,
+      "expectedTargetSwitches": 0.9786112322493418,
+      "expectedTrackingLosses": 23.516085436625048,
+      "expectedTrackingAcquisitions": 26.30979340345081,
+      "mapTrackingOriginSec": 229.25899922847748,
+      "mapNontrackingOriginSec": 4.327000856399536,
+      "mapTargetSwitches": 6.0,
+      "mapTrackingLosses": 30.0,
+      "mapTrackingAcquisitions": 30.0,
+      "expectedTargetSwitchesPerTrackingSec": 0.004269422697697489,
+      "expectedTrackingLossesPerTrackingSec": 0.10259447839501117,
+      "expectedTrackingAcquisitionsPerNontrackingSec": 6.01772186926601,
+      "mapTargetSwitchesPerTrackingSec": 0.026171273625863006,
+      "mapTrackingLossesPerTrackingSec": 0.13085636812931503,
+      "mapTrackingAcquisitionsPerNontrackingSec": 6.933208704045131
+    }
+  ],
+  "bouts": [
+    {
+      "representation": "three_state",
+      "state": "L",
+      "nBouts": 396,
+      "medianObservedSec": 2.4500153064727783,
+      "meanObservedSec": 3.6449832356337346,
+      "nEdgeCensored": 138
+    },
+    {
+      "representation": "three_state",
+      "state": "N",
+      "nBouts": 532,
+      "medianObservedSec": 0.23333430290222168,
+      "meanObservedSec": 0.45794313384177987,
+      "nEdgeCensored": 129
+    },
+    {
+      "representation": "three_state",
+      "state": "R",
+      "nBouts": 302,
+      "medianObservedSec": 1.800012230873108,
+      "meanObservedSec": 3.1426861688790733,
+      "nEdgeCensored": 103
+    },
+    {
+      "representation": "tracking",
+      "state": "Nontracking",
+      "nBouts": 532,
+      "medianObservedSec": 0.23333430290222168,
+      "meanObservedSec": 0.45794313384177987,
+      "nEdgeCensored": 129
+    },
+    {
+      "representation": "tracking",
+      "state": "Tracking",
+      "nBouts": 596,
+      "medianObservedSec": 2.7666817903518677,
+      "meanObservedSec": 4.014269436765837,
+      "nEdgeCensored": 239
+    }
+  ],
+  "replayTestRows": [
+    {
+      "fold": 1,
+      "conditionIndex": 1,
+      "test_rows": [
+        18,
+        129
+      ],
+      "trial_idx": [
+        23,
+        145
+      ]
+    },
+    {
+      "fold": 1,
+      "conditionIndex": 2,
+      "test_rows": [
+        19,
+        25,
+        35,
+        59,
+        86,
+        93,
+        104,
+        105,
+        132
+      ],
+      "trial_idx": [
+        24,
+        31,
+        41,
+        68,
+        98,
+        105,
+        118,
+        119,
+        148
+      ]
+    },
+    {
+      "fold": 1,
+      "conditionIndex": 3,
+      "test_rows": [
+        40,
+        70,
+        74,
+        87,
+        94,
+        99,
+        106,
+        113,
+        131
+      ],
+      "trial_idx": [
+        46,
+        80,
+        84,
+        99,
+        107,
+        113,
+        120,
+        129,
+        147
+      ]
+    },
+    {
+      "fold": 1,
+      "conditionIndex": 4,
+      "test_rows": [
+        2,
+        4,
+        28,
+        32,
+        36,
+        49,
+        51,
+        71,
+        102
+      ],
+      "trial_idx": [
+        4,
+        7,
+        34,
+        38,
+        42,
+        56,
+        58,
+        81,
+        116
+      ]
+    },
+    {
+      "fold": 2,
+      "conditionIndex": 1,
+      "test_rows": [
+        7,
+        78
+      ],
+      "trial_idx": [
+        11,
+        89
+      ]
+    },
+    {
+      "fold": 2,
+      "conditionIndex": 2,
+      "test_rows": [
+        1,
+        29,
+        41,
+        44,
+        50,
+        67,
+        76,
+        128,
+        140
+      ],
+      "trial_idx": [
+        3,
+        35,
+        48,
+        51,
+        57,
+        76,
+        86,
+        144,
+        156
+      ]
+    },
+    {
+      "fold": 2,
+      "conditionIndex": 3,
+      "test_rows": [
+        13,
+        26,
+        54,
+        65,
+        83,
+        96,
+        107,
+        122,
+        124
+      ],
+      "trial_idx": [
+        18,
+        32,
+        62,
+        74,
+        94,
+        109,
+        121,
+        138,
+        140
+      ]
+    },
+    {
+      "fold": 2,
+      "conditionIndex": 4,
+      "test_rows": [
+        9,
+        46,
+        52,
+        56,
+        111,
+        117,
+        125,
+        138,
+        144
+      ],
+      "trial_idx": [
+        13,
+        53,
+        59,
+        65,
+        126,
+        133,
+        141,
+        154,
+        160
+      ]
+    },
+    {
+      "fold": 3,
+      "conditionIndex": 1,
+      "test_rows": [
+        34,
+        114,
+        126
+      ],
+      "trial_idx": [
+        40,
+        130,
+        142
+      ]
+    },
+    {
+      "fold": 3,
+      "conditionIndex": 2,
+      "test_rows": [
+        3,
+        21,
+        39,
+        64,
+        72,
+        101,
+        118,
+        127,
+        142
+      ],
+      "trial_idx": [
+        6,
+        27,
+        45,
+        73,
+        82,
+        115,
+        134,
+        143,
+        158
+      ]
+    },
+    {
+      "fold": 3,
+      "conditionIndex": 3,
+      "test_rows": [
+        8,
+        47,
+        58,
+        63,
+        79,
+        115,
+        134,
+        141
+      ],
+      "trial_idx": [
+        12,
+        54,
+        67,
+        72,
+        90,
+        131,
+        150,
+        157
+      ]
+    },
+    {
+      "fold": 3,
+      "conditionIndex": 4,
+      "test_rows": [
+        5,
+        11,
+        43,
+        60,
+        73,
+        85,
+        119,
+        121,
+        133
+      ],
+      "trial_idx": [
+        8,
+        16,
+        50,
+        69,
+        83,
+        96,
+        135,
+        137,
+        149
+      ]
+    },
+    {
+      "fold": 4,
+      "conditionIndex": 1,
+      "test_rows": [
+        10,
+        42,
+        89
+      ],
+      "trial_idx": [
+        15,
+        49,
+        101
+      ]
+    },
+    {
+      "fold": 4,
+      "conditionIndex": 2,
+      "test_rows": [
+        6,
+        17,
+        66,
+        68,
+        88,
+        110,
+        123,
+        135,
+        137
+      ],
+      "trial_idx": [
+        9,
+        22,
+        75,
+        78,
+        100,
+        124,
+        139,
+        151,
+        153
+      ]
+    },
+    {
+      "fold": 4,
+      "conditionIndex": 3,
+      "test_rows": [
+        14,
+        20,
+        23,
+        33,
+        38,
+        81,
+        98,
+        100,
+        139
+      ],
+      "trial_idx": [
+        19,
+        26,
+        29,
+        39,
+        44,
+        92,
+        111,
+        114,
+        155
+      ]
+    },
+    {
+      "fold": 4,
+      "conditionIndex": 4,
+      "test_rows": [
+        22,
+        24,
+        53,
+        61,
+        62,
+        75,
+        77,
+        91
+      ],
+      "trial_idx": [
+        28,
+        30,
+        60,
+        70,
+        71,
+        85,
+        87,
+        103
+      ]
+    },
+    {
+      "fold": 5,
+      "conditionIndex": 1,
+      "test_rows": [
+        37,
+        55,
+        143
+      ],
+      "trial_idx": [
+        43,
+        64,
+        159
+      ]
+    },
+    {
+      "fold": 5,
+      "conditionIndex": 2,
+      "test_rows": [
+        0,
+        27,
+        30,
+        45,
+        57,
+        69,
+        103,
+        116,
+        136
+      ],
+      "trial_idx": [
+        2,
+        33,
+        36,
+        52,
+        66,
+        79,
+        117,
+        132,
+        152
+      ]
+    },
+    {
+      "fold": 5,
+      "conditionIndex": 3,
+      "test_rows": [
+        31,
+        80,
+        82,
+        84,
+        90,
+        92,
+        95,
+        97,
+        130
+      ],
+      "trial_idx": [
+        37,
+        91,
+        93,
+        95,
+        102,
+        104,
+        108,
+        110,
+        146
+      ]
+    },
+    {
+      "fold": 5,
+      "conditionIndex": 4,
+      "test_rows": [
+        12,
+        15,
+        16,
+        48,
+        108,
+        109,
+        112,
+        120,
+        145
+      ],
+      "trial_idx": [
+        17,
+        20,
+        21,
+        55,
+        122,
+        123,
+        128,
+        136,
+        161
+      ]
+    }
+  ],
+  "methods": {
+    "occupancy": "Posterior probabilities weighted by actual frame-step GO durations; native clock gap time and masked model observations remain separate.",
+    "transitions": "Authentic filtered pairwise joints at t: P(S[t-1],S[t]|observations through t), never products of marginals. Both adjacent saved steps must be scored; nonpositive times, step discontinuities and native tracker gaps break support. Valid delayed display steps are retained.",
+    "exposure": "Origin-state exposure is sum(pairwise origin probability times actual model-timestamp interval). Rates are expected events per corresponding origin-state second; row-normalized matrix uses expected origin-transition counts.",
+    "bouts": "Observed strict-MAP run fragments; missing/tied/gap/trial edges censor runs. Durations use displayed-step support. Not inferred from fitted p_switch and not saccade durations."
+  },
+  "provenance": [
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t010/_scientific_cache/fit/b984fc70860be1ede0e5/sm3_model.joblib",
+      "sha256": "f72ea413ecb113238e35e61bdaeac0a34a3c36e75968de98197e62dd966f761d"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t010/_scientific_cache/fit/b984fc70860be1ede0e5/fit_config.json",
+      "sha256": "efb1cf61ccc03bf2ea15e044ff8b5fca206567a12f5a5e6699b4483cc6004f67"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t010/_scientific_cache/fit/b984fc70860be1ede0e5/heldout_predictions.mat",
+      "sha256": "1d0a7199d26c2bd6daa5db19d62eec49f0075673eca8a58989d04cf012ed8f57"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t010/_scientific_cache/session_input/f1e7a229f0ad318e9426/session_model_inputs.mat",
+      "sha256": "246d22b11958d206c012fce6968ea124a675a6c3fb932e30f549807aec9f6654"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/data/human/t010/T010_2026.12.02/experimental/t010_13.41.t161_540-by-30Hz_steps_gs3_noiseMixNull-1-1-1-1-1.mat",
+      "sha256": "dfb534aaf912d57cd9c0c3e298b4446eb0dda354a326c34752d131c23e7fa56d"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/standard_report_states.py",
+      "sha256": "f16078b3be6fbe4a72c47f6d4a40028bd6c1191bc73ddc40800354a738b132eb"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/human/sm3_replay.py",
+      "sha256": "d9d202d1d0bfaf2c0c0cfb3d6ff1fd11f4a28fc1b95be183b6663f6ca36921bf"
+    },
+    {
+      "path": "/Users/grangerej/Desktop/Projects/CoPs/cops-analysis/lqg-main/notebooks/tid.py",
+      "sha256": "3c5563cd4517a57359f807115f341887d4598e062437293b104d4dedd901a219"
+    }
+  ]
+}

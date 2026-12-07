@@ -1,0 +1,7 @@
+["/Applications/MATLAB_R2025a.app/bin/matlab", "-batch", "run('/Users/grangerej/Desktop/Projects/CoPs/cops-results/human/reports/t009/_scientific_cache/ccg/92717d426c4d7eede240/pipeline_export.m');"]
+CoPs analysis: /Users/grangerej/Desktop/Projects/CoPs/cops-analysis
+WARNING: package sun.awt.X11 not in java.desktop
+WARNING: package sun.awt.X11 not in java.desktop
+Computing sm3_filtered with verified held-out three-state probabilities.
+Computing sm3_smoothed with verified held-out three-state probabilities.
+State CCG export complete for 90 original main trials.
