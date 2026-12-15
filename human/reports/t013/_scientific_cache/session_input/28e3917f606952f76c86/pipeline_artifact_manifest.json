@@ -1,0 +1,46 @@
+{
+  "files": [
+    {
+      "bytes": 2844,
+      "path": "model_input_trials.csv",
+      "sha256": "aadeb856fe2795aab8b3c8506f650301ff7c46e42d6f06a4955efb73f3c8e9c6"
+    },
+    {
+      "bytes": 450,
+      "path": "pipeline_export.m",
+      "sha256": "b7816d2463be69c7faf35653c7a85e0aa7601c015d8410292cda54b8d3c116be"
+    },
+    {
+      "bytes": 4827919,
+      "path": "session_model_inputs.mat",
+      "sha256": "d3aee07663d80ee73717e3638ac02a1978a989716115e8169ec203ab5a3f1352"
+    },
+    {
+      "bytes": 36581,
+      "path": "session_model_inputs_metadata.json",
+      "sha256": "1793027e9dd7f6cf890b014326394d6a3c60a2438ddb929e6c91e7a3c331105d"
+    }
+  ],
+  "identity": {
+    "code": "a590b13ba0b50b3bb43fe5476bee98ddfcfbe98092eb7d6aae969d93a691e18f",
+    "options": {
+      "canonicalizeTargets": true,
+      "eyeSelection": "mean",
+      "gazeAgg": "median",
+      "inBoundsPadPx": 0,
+      "includePreTrials": false,
+      "interpBlinkSec": 0.15,
+      "lowpassHz": 5,
+      "mainOnly": true,
+      "minFiniteFrac": 0,
+      "modelType": "two",
+      "nSteps": null,
+      "onlyGoState": true,
+      "timebase": "step",
+      "useEyeTime": true
+    },
+    "raw_sha256": "d25a82e0d1f2fe5e2e6eea2851cb26427d48726ad6fffb34367b784904eba42a"
+  },
+  "schema": "human-pipeline-stage-v1",
+  "stage": "session_input"
+}

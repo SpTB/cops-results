@@ -1,0 +1,94 @@
+{
+  "background_noise_gt": null,
+  "base_defaults": {
+    "beta_velocity_bounds": [
+      0.0,
+      3.0
+    ],
+    "initial_sensory_sd": 0.001,
+    "p_switch_bounds": [
+      0.0001,
+      0.5
+    ],
+    "sensorimotor_latency_bounds_ms": [
+      60.0,
+      200.0
+    ],
+    "sensory_sd_bounds": [
+      0.001,
+      30.0
+    ],
+    "sigma_bounds": [
+      0.001,
+      15.0
+    ]
+  },
+  "block_cycles": 128,
+  "block_tol": 1e-06,
+  "engine": "Existing tid.py CPU/Numba + SciPy L-BFGS-B; no JAX/GPU",
+  "evaluation_scope": "In-sample training data only; no held-out states exported",
+  "fit_role": "all_trials",
+  "held_out": false,
+  "input_export_sha256": "d3aee07663d80ee73717e3638ac02a1978a989716115e8169ec203ab5a3f1352",
+  "maxiter": 160,
+  "n_trials": 145,
+  "numba_available": true,
+  "parent_cv_fit_config_sha256": "09ac3eadd648ed9253b24d71c8d4e4a55ea87957c7056d64cd048b0b22449ae8",
+  "platform": "macOS-15.8.3-arm64-arm-64bit",
+  "python": "3.11.18 (main, Oct 26 2026, 18:15:19) [Clang 20.1.8 ]",
+  "raw_source_sha256": "d25a82e0d1f2fe5e2e6eea2851cb26427d48726ad6fffb34367b784904eba42a",
+  "schema": "human-direct-sm3-all-trials-v1",
+  "scientific_note": "All-2T joint sensory/motor/latency pilot fit without one-target calibration. Condition speed/process-Q scaling uses only known target motion across the export.",
+  "seed": 20261124,
+  "sm3_defaults": {
+    "difficulty_slope_bounds": [
+      0.0,
+      3.0
+    ],
+    "exclusion_radius": 4.0,
+    "hazard_rate_bounds": [
+      0.001,
+      20.0
+    ],
+    "initial_acquisition_rate": 2.0,
+    "initial_loss_rate": 0.1,
+    "initial_tracking_probability": 0.99,
+    "integration_step": 0.2,
+    "near_target_floor": 0.01,
+    "transition_width": 0.5
+  },
+  "source_hashes": {
+    "human/fit_human_sm3.py": "6eaa56ae33ce84db9a457e8efd357a97eb95f95b141bb3347d194e480994a446",
+    "human/sm3_full_fit.py": "d46aa2f4b57a29e65395d35014e097f7e14e506bae6d39738faf3eda8a25d3bc",
+    "lqg-main/notebooks/cops_eye.py": "52271416d3e2f7103073bcb63124a474d9d19f75f3a96d6d9d9b8ea4b92768c1",
+    "lqg-main/notebooks/sm.py": "e803b8cb3cdfb3d011740cb42c154d27958cdbfb937439b0ef376cfcfe84c23b",
+    "lqg-main/notebooks/tid.py": "3c5563cd4517a57359f807115f341887d4598e062437293b104d4dedd901a219"
+  },
+  "starts": [
+    {
+      "initial_sensorimotor_latency_ms": 130.0,
+      "start_beta_velocity": 0.15,
+      "start_sensory_sd": 1.0,
+      "start_sigma": 2.5
+    },
+    {
+      "initial_sensorimotor_latency_ms": 90.0,
+      "start_beta_velocity": 0.05,
+      "start_sensory_sd": 0.5,
+      "start_sigma": 1.0
+    },
+    {
+      "initial_sensorimotor_latency_ms": 180.0,
+      "start_beta_velocity": 0.4,
+      "start_sensory_sd": 2.0,
+      "start_sigma": 5.0
+    }
+  ],
+  "training_scope": "All original exported trials in every condition; one joint parameter estimate",
+  "versions": {
+    "joblib": "1.5.3",
+    "numba": "0.66.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  }
+}

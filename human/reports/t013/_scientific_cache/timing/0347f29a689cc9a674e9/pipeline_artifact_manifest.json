@@ -1,0 +1,70 @@
+{
+  "files": [
+    {
+      "bytes": 409,
+      "path": "active_flip_refresh_multiples.csv",
+      "sha256": "1164097c129458e5cd0f4181b940df66a855fd822189ffd05259eb783690116d"
+    },
+    {
+      "bytes": 74219825,
+      "path": "flip_intervals.csv",
+      "sha256": "39e7c1d2f365d97a873073aa2774e66df38e99a0fd678729a748d07075e108c4"
+    },
+    {
+      "bytes": 34841731,
+      "path": "go_step_transitions.csv",
+      "sha256": "cac23e441a7fdb6c7a5a91f9a330bc779545873827edd044c4c4be0f89461cca"
+    },
+    {
+      "bytes": 18412155,
+      "path": "target_first_onsets.csv",
+      "sha256": "ee81e76febcbc3ee5d5eee4b25a7872b2eab22d935c60cc808d0ea966b94e25f"
+    },
+    {
+      "bytes": 353,
+      "path": "target_interval_refresh_multiples.csv",
+      "sha256": "e7b5d108dedca163bbc00c2959bd66b67883d7198da70d26bdece50dc141c3e3"
+    },
+    {
+      "bytes": 52880,
+      "path": "timing_by_trial.csv",
+      "sha256": "00ca9603d0f5aa71659965627f969101bfaa284a22fc9660b1215cb67b6ed835"
+    },
+    {
+      "bytes": 245774,
+      "path": "timing_distributions.png",
+      "sha256": "9b6beaba3c4fb99aa8f5ee1ec3b40bc407b7600fdac19887cf504c74d8421eb2"
+    },
+    {
+      "bytes": 180530,
+      "path": "timing_distributions.svg",
+      "sha256": "d9e60794e661652837c47ff23782d50e3670d1102c1c92a03d58e504723561da"
+    },
+    {
+      "bytes": 567856,
+      "path": "timing_localization.png",
+      "sha256": "ea16e974fc0c6e0bd606196549f5547051c9d1a4dd2c6e1d4a6838ce6f43a9db"
+    },
+    {
+      "bytes": 469734,
+      "path": "timing_localization.svg",
+      "sha256": "fa89157247a8685329bc426a7e92b1c7535957b1d90929bf2848ad844932652c"
+    },
+    {
+      "bytes": 8085,
+      "path": "timing_quantiles.csv",
+      "sha256": "2f76e2593faba700e0d2f3c8d85fb1340879f908e01fa470adb7ab321a3ec8a8"
+    },
+    {
+      "bytes": 7458,
+      "path": "timing_summary.json",
+      "sha256": "56eae563a562226076cd7848283a6496db6fb8a1b86d101321a25ceb2215e5ec"
+    }
+  ],
+  "identity": {
+    "code": "b806b8ee56fc3282f093dd7a9a8824d3a5f42747b38472c1935de7ea069a7fb2",
+    "raw_sha256": "d25a82e0d1f2fe5e2e6eea2851cb26427d48726ad6fffb34367b784904eba42a"
+  },
+  "schema": "human-pipeline-stage-v1",
+  "stage": "timing"
+}

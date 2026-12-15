@@ -1,0 +1,47 @@
+{
+  "files": [
+    {
+      "bytes": 5998,
+      "path": "behavior_metadata.json",
+      "sha256": "195eb9eb714ea63bd03d2649c42b74e7c3f53b50fb81563aaa105f67b1a7fb0a"
+    },
+    {
+      "bytes": 1366631,
+      "path": "behavior_saccades.csv",
+      "sha256": "33ec398cdb127b6ce70b52956d5645fa37f8f52ad871b88071c7c11ce3e57bec"
+    },
+    {
+      "bytes": 11751242,
+      "path": "behavior_step_metrics.csv",
+      "sha256": "fc6e4220fafe16259f9d27c377100078d3c179313a4dc0615d25f4a99a5b1f66"
+    },
+    {
+      "bytes": 44067,
+      "path": "behavior_trial_metrics.csv",
+      "sha256": "d5ab337d25c52faa679517016b7014b3d05612eb452628ca7297b60bfb817667"
+    },
+    {
+      "bytes": 734,
+      "path": "pipeline_export.m",
+      "sha256": "8f51d40cfda296fa79c1d93533cfc94d24fa5f75cd7eebcf8a44be79bdd26007"
+    }
+  ],
+  "identity": {
+    "code": {
+      "helpers/computeStepIndices.m": "bb704b158da98aa95ac90b003a2d69cc00acd506ee1785cd94967a9779c89c0c",
+      "helpers/computeTrackedBiasMetricsCoPs.m": "68e569168d9810bd77799e08d39f182ad165a0267fc0f188ddb437104d3860b7",
+      "helpers/detectTrackingSaccadesCoPs.m": "edad016a810bbf958bf7a5458bde4d2e538bbdef11af38979981c6a425c20318",
+      "helpers/getGaussianCenterPx.m": "8e950776f85e235ccc636e361dc95e6ef32e1f7cde87cd62e3523b53f4edec66",
+      "helpers/mapTargetsByStep.m": "4f2865d9fe5a80fbf9c09c6c974a27512515ee168f5fc5bc5fbfc58a021b07af",
+      "helpers/px2deg.m": "80423c45715938474bd6c15c6c201ac4a4e28a5f9f71b1f68598214515b03f5a",
+      "helpers/reconstructEyePx.m": "3e2e3a96061569af4bab4687ad0fd2e1e04a9e11e989af9728befe13a55cb256",
+      "human/compute_human_behavior_trial.m": "d1244ceb2dfa0eb2e84e8d32bc4f5a2652dbe28c2d7b2ec285a86cc3cb7438e4",
+      "human/export_human_behavior.m": "bda896a00d3949740c0e72a6806ba79cd9a49fb5a12d81faecfeefb6f7348412"
+    },
+    "input_sha256": "d3aee07663d80ee73717e3638ac02a1978a989716115e8169ec203ab5a3f1352",
+    "sidecar_sha256": "fd672a9cac02003aee3c560d021ac8c8d8a64bdd125510de2d22597f8f21faac",
+    "source_sha256": "d25a82e0d1f2fe5e2e6eea2851cb26427d48726ad6fffb34367b784904eba42a"
+  },
+  "schema": "human-pipeline-stage-v1",
+  "stage": "behavior"
+}
